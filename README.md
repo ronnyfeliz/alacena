@@ -13,6 +13,7 @@
 Desarrollada por **Innovatech** · [innovatech1801.netlify.app](https://innovatech1801.netlify.app/)
 
 [![Versión](https://img.shields.io/badge/versión-1.0.0%2B1-5A8F3D)]()
+[![Licencia](https://img.shields.io/badge/licencia-Apache--2.0-blue)](LICENSE)
 [![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Flutter-0077B6)]()
 [![Idiomas](https://img.shields.io/badge/idiomas-22-D97724)]()
 [![Privacidad](https://img.shields.io/badge/modo-100%25%20Offline-2E6F40)]()
@@ -183,6 +184,8 @@ Los artefactos resultantes se generan en `build/app/outputs/flutter-apk/app-rele
 
 ## Documentación adicional y créditos
 
+* Licencia de código abierto: [LICENSE](LICENSE) (`Apache License 2.0`)
+* Aviso obligatorio de atribución: [NOTICE](NOTICE)
 * Guía para colaboradores: [CONTRIBUTING.md](CONTRIBUTING.md)
 * Política de privacidad local y reporte de seguridad: [SECURITY.md](SECURITY.md)
 * Historial de cambios: [CHANGELOG.md](CHANGELOG.md)
@@ -195,4 +198,13 @@ Los artefactos resultantes se generan en `build/app/outputs/flutter-apk/app-rele
 
 ---
 
-© Innovatech. El código fuente y los activos propios pertenecen a **Innovatech**; los recursos visuales, recetas y efectos de audio de terceros mantienen las atribuciones indicadas en sus respectivos archivos de créditos.
+## Licencia y atribución obligatoria
+
+El código fuente de **Alacena** es **Open Source** y se distribuye bajo la **[Apache License 2.0](LICENSE)** (`Copyright 2026 Innovatech`).
+
+Puedes usar, estudiar, modificar, redistribuir o tomar este proyecto como **base para desarrollar un proyecto nuevo o derivado**, siempre que cumplas con las condiciones establecidas en `LICENSE` y [NOTICE](NOTICE):
+
+1. **Atribución obligatoria:** debes otorgar crédito claro y visible a **Innovatech** como autor original de **Alacena** (`https://github.com/ronnyfeliz/alacena` · `https://innovatech1801.netlify.app/`) e incluir copia íntegra de los archivos [LICENSE](LICENSE) y [NOTICE](NOTICE).
+2. **Registro de modificaciones:** en cualquier archivo que modifiques debes indicar de forma visible que realizaste cambios respecto al proyecto original.
+3. **Protección de marca:** la licencia de código no autoriza utilizar el nombre comercial, logotipos oficiales o identidad visual de **Innovatech** o **Alacena** para respaldar o promocionar proyectos derivados (Apache-2.0, Sección 6).
+4. **Recursos de terceros:** las fotografías, recetas, sonidos y fuentes de terceros mantienen sus propias licencias y créditos documentados en `assets/`.

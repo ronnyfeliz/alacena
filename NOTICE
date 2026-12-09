@@ -1,0 +1,26 @@
+Alacena
+Copyright 2026 Innovatech (https://innovatech1801.netlify.app/)
+
+Este producto incluye software desarrollado originalmente por Innovatech
+(https://innovatech1801.netlify.app/ | innovatech.1801@gmail.com | +1 809-756-0288).
+
+REQUISITOS DE ATRIBUCIÓN Y USO COMO BASE (APACHE LICENSE 2.0 - SECCIÓN 4):
+Si redistribuyes este software o utilizas el código fuente de Alacena como base
+para crear un proyecto derivado o una nueva aplicación, debes cumplir con:
+1. Conservar una copia íntegra del archivo LICENSE y de este archivo NOTICE.
+2. Otorgar crédito visible y explícito a Innovatech como autor original de Alacena,
+   incluyendo la referencia al proyecto original: https://github.com/ronnyfeliz/alacena
+   y al sitio oficial de Innovatech: https://innovatech1801.netlify.app/.
+3. Indicar de forma clara y visible en cualquier archivo modificado que realizaste cambios
+   sobre el código original.
+4. No utilizar el nombre, logotipos ni marcas comerciales de Innovatech o Alacena para
+   respaldar o promocionar proyectos derivados sin autorización expresa por escrito
+   (Apache License 2.0, Sección 6).
+
+EXCEPCIONES DE ACTIVOS DE TERCEROS Y MARCA:
+Los recursos visuales, recetas, fotografías y efectos de sonido de terceros incluidos
+en el directorio `assets/` conservan sus respectivas atribuciones y licencias indicadas en
+`assets/food/_sources/CREDITOS.txt`, `assets/dishes/SOURCES.md`,
+`assets/dishes/catalog/CREDITS.txt`, `assets/appliances/CREDITS.txt` y
+`assets/sounds/CREDITS.txt`. Los logotipos oficiales de Alacena e Innovatech en
+`assets/branding/` permanecen protegidos como identidad visual de marca.
