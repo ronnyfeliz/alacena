@@ -1,0 +1,513 @@
+{
+  "@@locale": "ar",
+  "appName": "Alacena",
+  "home": "الرئيسية",
+  "pantry": "المخزن",
+  "shopping": "التسوق",
+  "dishes": "الأطباق",
+  "settings": "الإعدادات",
+  "addItem": "إضافة عنصر",
+  "emptyPantry": "مخزنك فارغ.",
+  "randomDish": "طبق عشوائي",
+  "available": "متوفر",
+  "missing": "ناقص",
+  "addMissing": "أضف المكونات الناقصة إلى قائمتي",
+  "theme": "المظهر",
+  "language": "اللغة",
+  "system": "النظام",
+  "light": "فاتح",
+  "dark": "داكن",
+  "save": "حفظ",
+  "cancel": "إلغاء",
+  "delete": "حذف",
+  "undo": "تراجع",
+  "shareDiagnosticLog": "مشاركة سجل الأخطاء",
+  "bought": "تم الشراء",
+  "itemName": "الاسم",
+  "inputNameRequired": "أدخل اسمًا.",
+  "inputNameMin": "يجب ألا يقل الاسم عن {min} أحرف.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "يجب ألا يزيد الاسم عن {max} حرفًا.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "أدخل اسمًا صالحًا يحتوي على حرف واحد على الأقل.",
+  "inputQuantityRequired": "أدخل الكمية.",
+  "inputQuantityInvalid": "أدخل رقمًا صالحًا، مثل 2 أو 2.5.",
+  "inputQuantityPositive": "يجب أن تكون الكمية أكبر من 0.",
+  "inputQuantityMax": "يجب ألا تتجاوز الكمية {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "تسمح هذه الوحدة بما يصل إلى {n} منازل عشرية.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "اختر وحدة.",
+  "inputUnitUnsupported": "الوحدة {unit} غير متوافقة مع هذا المنتج.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "لا يمكن أن يتجاوز التاريخ 10 سنوات من الآن.",
+  "inputExpiredWarning": "انتهت صلاحية هذا المنتج.",
+  "inputIntegerRange": "أدخل رقمًا بين {min} و{max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "تنسيق غير مدعوم. استخدم JPG أو PNG أو WebP.",
+  "inputPhotoTooLarge": "يتجاوز حجم الصورة الحد الأقصى وهو {max} ميغابايت.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "تعذرت قراءة الصورة. اختر صورة أخرى.",
+  "inputReviewFields": "راجع الحقول المحددة.",
+  "duplicateTitle": "يوجد منتج بالعبوة نفسها بالفعل.",
+  "duplicateSum": "أضف إلى الموجود",
+  "duplicateSeparate": "أنشئ عنصرًا منفصلًا",
+  "openSettings": "افتح الإعدادات",
+  "inputPhotoPermission": "الإذن معطّل. افتح الإعدادات للسماح بالوصول.",
+  "category": "الفئة",
+  "quantity": "الكمية",
+  "location": "الموقع",
+  "faq": "الأسئلة الشائعة",
+  "terms": "الشروط والأحكام",
+  "privacy": "سياسة الخصوصية",
+  "aboutAlacena": "حول Alacena",
+  "aboutInnovatech": "حول Innovatech",
+  "noRecipes": "لا توجد أطباق لهذا الوقت من اليوم.",
+  "freeOffline": "مجاني، بلا إعلانات، ويعمل دون اتصال.",
+  "homeSummary": "مطبخك منظم بطريقتك. لديك {count} عناصر في المنزل.",
+  "pantryDescription": "تصفّح أطعمتك ونظّمها.",
+  "shoppingDescription": "دوّن ما تحتاج إليه وأضفه إلى المخزن.",
+  "dishIdeasDescription": "أفكار لأطباق دومينيكانية مما لديك في المنزل.",
+  "informationDescription": "معلومات ومساعدة وشروط.",
+  "quickRegistration": "إدخال سريع",
+  "unitOptional": "الوحدة",
+  "chooseGallery": "الاختيار من المعرض",
+  "takePhoto": "التقاط صورة",
+  "addPhoto": "إضافة صورة",
+  "addPhotoOptional": "إضافة صورة (اختياري)",
+  "photoSelected": "تم اختيار الصورة",
+  "expirationDate": "تنتهي الصلاحية في {date}",
+  "addExpirationOptional": "إضافة تاريخ انتهاء الصلاحية (اختياري)",
+  "emptyShopping": "قائمة التسوق فارغة.",
+  "assumedBasicsTitle": "أساسيات مفترضة",
+  "assumedBasicsDescription": "تُعد المكونات المفعّلة متوفرة في اقتراحات الأطباق حتى إن لم تكن مسجلة في المخزن.",
+  "dishTimeDescription": "حسب المكونات ووقت اليوم",
+  "onlyOneMissing": "ينقص مكوّن واحد فقط",
+  "matchPercentage": "تطابق {percent}%",
+  "optionalIngredient": "اختياري",
+  "expirationNotificationTitle": "Alacena: تحقّق من أطعمتك",
+  "expirationNotificationBody": "تنتهي صلاحية {name} اليوم.",
+  "expirationChannelName": "تذكيرات انتهاء الصلاحية",
+  "expirationChannelDescription": "تذكيرات محلية بمواعيد انتهاء صلاحية الطعام.",
+  "loadingFailed": "{error, select, other{}}تعذر تحميل هذه المعلومات. يُرجى المحاولة مرة أخرى.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "مواد غذائية",
+  "categoryMeat": "لحوم",
+  "categoryDairy": "ألبان",
+  "categoryGrains": "حبوب",
+  "categorySpices": "توابل",
+  "categoryCondiments": "منكّهات",
+  "categoryBeverages": "مشروبات",
+  "categoryCleaning": "مواد تنظيف",
+  "categoryOther": "أخرى",
+  "backupCopy": "استعادة نسخة احتياطية\nالتاريخ: [%date%] - المخطط: [%schema%] - [%photoSummary%] سيؤدي هذا إلى استبدال بيانات Alacena الحالية. إذا فشل التحقق النهائي، فستُستعاد قاعدة البيانات السابقة إن أمكن.\nالصور المضمنة: [%count%].\nهذه النسخة الأقدم لا تحتوي على صور.\nالنسخ الاحتياطية\nتُنشأ النسخ وتحفظ محلياً. تبقى النسخة التلقائية في التخزين الخاص للتطبيق؛ صدّر نسخة لحفظها خارج الجهاز. يحدد نظام Android وقت تشغيل المهام التلقائية.\nنسخ احتياطي تلقائي\nآخر نسخة تلقائية\nخطأ: [%error%]\nلم تكتمل أي نسخة احتياطية تلقائية بعد.\nالتكرار\nيومياً\nأسبوعياً\nالنسخ التلقائية المحفوظة\nإنشاء وتصدير نسخة\nاستعادة نسخة\nتشمل النسخ قاعدة البيانات والصور المحفوظة بالتطبيق. تُحفظ النسخ التلقائية وفق الحد المختار، إلى جانب ما يصل إلى خمس عمليات تصدير يدوية. قد يؤدي إلغاء التثبيت إلى حذف جميع النسخ المحلية.\nالملف غير صالح أو يتجاوز 64 ميجابايت.\nتعذر فتح منتقي الملفات: [%error%]\nتعذرت قراءة الملف: [%error%]\nالنسخة الاحتياطية غير صالحة: [%error%]\nتعذرت استعادة النسخة الاحتياطية: [%error%]\nتمت استعادة النسخة الاحتياطية بنجاح.\nتعذر إنشاء النسخة الاحتياطية: [%error%]\nتم إنشاء النسخة. احفظها في مكان آمن.\nتعذر تحديث الجدولة التلقائية: [%error%]\nاستعادة\nنسخة Alacena الاحتياطية",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "تعذر تحميل إعدادات الصوت.\nالمؤثرات الصوتية\nتعذر الحفظ: [%error%]\nمستوى صوت المؤثرات",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "تطوير Innovatech\nشعار Alacena الرسمي\nالمعلومات القانونية\nاستخدام الذكاء الاصطناعي\nالشكر والمصادر\nتراخيص المصادر المفتوحة\nعرض التراخيص المضمنة\nاطلع على تراخيص Flutter وDart والحزم المضمنة في Alacena.\nإظهار التراخيص\nالإصدار 1.0.0 - تطوير Innovatech\nفي حال وجود تعارض تسود النسخة الإسبانية.\nقراءة النسخة الكاملة على الويب\nالشكر والمصادر",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "ما هو تطبيق Alacena\nتطبيق Alacena هو تطبيق مجاني بدون إعلانات ويعمل دون اتصال لتنظيم مخزن المنزل وقائمة التسوق والأطباق الدومينيكية على جهازك.\nالهدف\nمساعدة العائلات على متابعة المتوفر لديها وتقليل الهدر وتخطيط التسوق والوجبات بسهولة.\nالميزات الرئيسية\nجرد المخزن، قائمة التسوق، السجل، الوصفات والأطباق، الإشعارات المحلية، النسخ الاحتياطي المحلي، وإعدادات اللغة والمظهر والأصوات.\nالمزايا\nتبقى بياناتك على جهازك، ويعمل التطبيق دون إنترنت، ويساعدك على اتخاذ قرار سريع بشأن ما تشتريه أو تطبخه.\nالإصدار\nالإصدار 1.0.0 - تطوير Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "من نحن\nتطوّر شركة Innovatech تطبيقات ومنصات وحلولاً رقمية انطلاقاً من باني، بيرافيا، جمهورية الدومينيكان.\nالرسالة\nابتكار حلول رقمية مفيدة وسهلة الوصول وموثوقة تسهّل المهام اليومية.\nالرؤية\nتقريب التكنولوجيا من مزيد من الناس عبر منتجات بسيطة تركز على احتياجاتهم.\nالخدمات\nتطوير البرمجيات، تطبيقات الهواتف، منصات الويب والحلول الرقمية.\nالتواصل\nالبريد الإلكتروني: innovatech.1801@gmail.com | الموقع: https://innovatech1801.netlify.app/\nالإصدارات والدعم\nزر الموقع الرسمي للاطلاع على الإصدارات والدعم وقنوات التواصل. الرخصة التجارية المرتبطة هي تعريف تجاري غير رسمي ولا تُعد ترخيصاً حكومياً أو سجلاً تجارياً.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "الموقع الرسمي\nسياسة الخصوصية\nالشروط\nالإشعار القانوني\nالرخصة التجارية (تعريف غير رسمي)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "ملاحظة",
+  "noteOptional": "اختياري",
+  "noteSemanticLabel": "ملاحظة، اختياري",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "لا يمكن أن تتجاوز الملاحظة {max} حرفًا.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "تحرير العنصر",
+  "shareShoppingList": "مشاركة قائمة التسوق",
+  "quickAddWithNote": "إضافة مع ملاحظة",
+  "addNote": "إضافة ملاحظة",
+  "faqCopy": "كيف أضيف منتجات؟\nمن المخزن اضغط إضافة وأدخل الاسم والفئة والكمية والوحدة.\nكيف أسجل المشتريات؟\nمن التسوق حدد العناصر المشتراة أو استخدم السجل لمراجعة مشترياتك.\nكيف أنشئ فئات؟\nعند إنشاء منتج أو تعديله، اختر الفئة المتاحة الأنسب لوصفه.\nكيف أنقل المنتجات؟\nعدّل المنتج وحدّث الموقع أو الكمية، أو راجع الحركات في المخزن.\nكيف أستعيد البيانات؟\nاذهب إلى الإعدادات > النسخ الاحتياطية واستخدم استعادة نسخة لاستيراد ملف .alacena.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "إدارة المخزون\nيحفظ Alacena مخزونك ومشترياتك وملاحظاتك محلياً لإدارة مطبخك.\nالبيانات المحفوظة\nقد يحفظ التطبيق على الجهاز أسماء المنتجات والكميات والفئات والصور والملاحظات والتفضيلات.\nالنسخ الاحتياطية\nيمكنك إنشاء نسخ .alacena محلياً، ولا تغادر الجهاز إلا عند تصديرها بنفسك.\nالمزامنة\nلا توجد مزامنة تلقائية أو إرسال بيانات إلى خوادم Innovatech في هذا الإصدار.\nموقع ودعم Innovatech\nعند التواصل مع Innovatech عبر الويب أو البريد الإلكتروني تنطبق سياسة خصوصية تلك القناة.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "استخدام التطبيق\nيُوفّر تطبيق Alacena للاستخدام الشخصي والمحلي لإدارة المخزون والمشتريات والوصفات بشكل قانوني ومسؤول.\nالتخزين المحلي\nتُحفظ البيانات محلياً على جهازك، وأنت مسؤول عن حماية الجهاز والنسخ المُصدّرة.\nالمزامنة\nالإصدار الحالي لا يزامن البيانات سحابياً ولا يرسل مخزونك تلقائياً.\nمسؤولية البيانات\nتحقق دائماً من تواريخ الانتهاء والحساسية وسلامة الطعام وجودته قبل الاستهلاك أو الطهي.\nالملكية الفكرية والتغييرات\nتعود العلامة والتصميم وبرمجيات Alacena إلى Innovatech أو مرخصيها، ويمكن لـ Innovatech تحديث التطبيق وهذه الشروط.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "لا يشغّل تطبيق Alacena نماذج ذكاء اصطناعي ولا يرسل بيانات المخزون إلى خدمات ذكاء اصطناعي. تُحسب اقتراحات الأطباق محلياً بمقارنة المكونات المتوفرة بوقت اليوم.\nاستُخدمت أدوات ذكاء اصطناعي أثناء التطوير للمساعدة في البرمجة والصياغة. وتظل Innovatech مسؤولة عن مراجعة البرمجيات والمحتوى المنشور. الوصفات إرشادية؛ يُرجى التحقق من المكونات والحساسية وتواريخ الانتهاء وسلامة التحضير.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "تعذر فتح الرابط: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "الإشعارات",
+  "noPendingNotifications": "لا توجد تنبيهات صلاحية معلقة.",
+  "expiredDate": "انتهى في {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "تكرار النسخ الاحتياطية",
+  "backupNever": "أبدًا",
+  "backupDaily": "يوميًا",
+  "backupWeekly": "أسبوعيًا",
+  "backupMonthly": "شهريًا",
+  "backupEveryThreeMonths": "كل 3 أشهر",
+  "backupEveryNDays": "كل {days} يوم",
+  "backupCustomDays": "الأيام بين النسخ",
+  "backupLast": "آخر نسخة",
+  "backupNext": "النسخة التالية",
+  "retry": "إعادة المحاولة",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "الوصف",
+  "dishIngredientsTitle": "المكونات",
+  "dishRecipeTitle": "الوصفة",
+  "locrioVariantsTitle": "أنواع اللوكريو",
+  "baseRecipeTitle": "الوصفة الأساسية",
+  "relatedRecipesTitle": "وصفات ذات صلة",
+  "variantLabel": "نسخة",
+  "backupCustomRange": "أدخل رقمًا من 1 إلى 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "عند الوصول إلى الحد، سيتم حذف أقدم نسخة احتياطية تلقائية تلقائياً.",
+  "backupRetentionDeleteConfirm": "توجد {count} نسخ تلقائية صالحة تتجاوز الحد الجديد. هل تريد حذف أقدم {count}؟ لن تتأثر التصدير اليدوية ونسخ الأمان السابقة للاستعادة.",
+  "backupRetentionEvent": "تم حذف نسخة بتاريخ {date} بسبب الحد البالغ {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "مشاركة الوصفة",
+  "purchaseHistory": "سجل المشتريات",
+  "purchaseHistoryEmpty": "لا توجد مشتريات في السجل بعد.",
+  "purchaseReversalPrompt": "هل تريد التراجع عن هذه العملية وإعادة المنتج إلى قائمتك؟",
+  "purchaseReversalConflict": "تعذر التراجع: تغيّر المخزون بعد هذه العملية. لم يتم تغيير أي بيانات.",
+  "purchaseReversalSuccess": "تم التراجع عن الشراء وأعيد المنتج إلى القائمة.",
+  "deletePurchasePrompt": "هل تريد حذف سجل الشراء هذا؟",
+  "newRecipe": "وصفة جديدة",
+  "recipeNameSemantic": "اسم الوصفة، مطلوب",
+  "recipeDescriptionLimit": "حتى 500 حرف",
+  "recipeMealTypes": "وقت الوجبة",
+  "recipeServings": "الحصص",
+  "recipePrepTime": "التحضير (دقيقة)",
+  "recipeCookTime": "الطهي (دقيقة)",
+  "recipeDifficulty": "الصعوبة",
+  "recipeEasy": "سهلة",
+  "recipeMedium": "متوسطة",
+  "recipeHard": "صعبة",
+  "favoriteRecipe": "مفضلة",
+  "recipeFindIngredient": "ابحث عن مكون",
+  "recipeIngredientQuantity": "الكمية",
+  "recipeAtTaste": "حسب الرغبة",
+  "recipeStepLimit": "يجب أن تحتوي كل خطوة على 1 إلى 500 حرف.",
+  "recipeNoteLimit": "حتى 1000 حرف",
+  "recipeBreakfast": "فطور",
+  "recipeLunch": "غداء",
+  "recipeDinner": "عشاء",
+  "recipeAnytime": "في أي وقت",
+  "recipeDraftQuestion": "تم العثور على مسودة محفوظة. هل تريد متابعة تعديلها؟",
+  "recipeContinueDraft": "متابعة التعديل",
+  "recipeDiscardDraft": "حذف المسودة",
+  "recipeDiscardChanges": "تجاهل التغييرات؟",
+  "recipeSimilarPrompt": "هل تقصد «{name}»؟",
+  "recipeNameDuplicatePrompt": "لديك بالفعل وصفة بهذا الاسم. حفظ على أي حال؟",
+  "recipeSaveFailed": "تعذر حفظ الوصفة. حاول مرة أخرى.",
+  "recipeLoadFailed": "تعذر تحميل الوصفة.",
+  "recipeIngredientLimit": "الحد الأقصى 60 مكوناً.",
+  "moveUp": "تحريك لأعلى",
+  "moveDown": "تحريك لأسفل",
+  "recipeAliases": "أسماء بديلة مفصولة بفواصل",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "تم حفظ الوصفة.",
+  "recipeDraftTitle": "مسودة وصفة",
+  "recipeCreateIngredient": "إنشاء مكون",
+  "recipeDefaultUnit": "الوحدة الافتراضية",
+  "recipeNameDuplicate": "اسم الوصفة موجود بالفعل",
+  "recipeAddIngredient": "إضافة مكون",
+  "recipeAddStep": "إضافة خطوة",
+  "recipeUnsavedQuestion": "سيتم حفظ تغييراتك كمسودة محلية.",
+  "recipeEdit": "تعديل الوصفة",
+  "favoritesOnly": "المفضلة فقط",
+  "noFavoriteDishes": "ليس لديك أطباق مفضلة بعد.",
+  "allFilter": "الكل",
+  "breakfastFilter": "الفطور",
+  "lunchFilter": "الغداء",
+  "snackFilter": "وجبة خفيفة",
+  "dinnerFilter": "العشاء",
+  "drinksFilter": "المشروبات",
+  "dessertsFilter": "الحلويات",
+  "snacksFilter": "مقبلات خفيفة",
+  "close": "إغلاق",
+  "edit": "تعديل",
+  "expirationLabel": "تاريخ الانتهاء",
+  "pantrySingleProduct": "منتج واحد مسجل",
+  "pantryMultipleProducts": "{count} منتجات مسجلة",
+  "pantryFilteredCount": "عرض {shown} من {total}",
+  "pantrySearchHint": "ابحث بالاسم أو الفئة أو الموقع أو الملاحظة",
+  "clearSearch": "مسح البحث",
+  "filtersLabel": "الفلاتر",
+  "clearFilters": "مسح الفلاتر",
+  "filterExpired": "منتهي الصلاحية",
+  "filterExpiringSoon": "ينتهي قريباً",
+  "filterNoExpiration": "بدون تاريخ انتهاء",
+  "quantityAvailable": "متوفر (> 1)",
+  "quantityLow": "كمية منخفضة (≤ 1)",
+  "quantityOut": "نفد",
+  "noFilterResults": "لا توجد منتجات تطابق معايير البحث أو الفلاتر الحالية.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "عرض الصورة",
+  "zoomReset": "إعادة ضبط التكبير",
+  "imageLoadFailed": "تعذر تحميل الصورة.",
+  "recommendedDrinkTitle": "مشروب موصى به",
+  "recommendedDishTitle": "طبق موصى به",
+  "pairingReasonCitrusSavory": "الحموضة الحمضية المنعشة توازن الأطباق الغنية والمقلية.",
+  "pairingReasonCitrusSeafood": "النكهات الحمضية تبرز طزاجة الأسماك والمأكولات البحرية.",
+  "pairingReasonWarmBreakfast": "النكهات الدافئة والمحمصة تناسب الفطور والوجبات الخفيفة.",
+  "pairingReasonWarmDessert": "القوام الدافئ والكريمي ينسجم مع الحلويات التقليدية.",
+  "pairingReasonHerbalLight": "النكهات العشبية اللطيفة تكمل الوجبات الخفيفة والحساء الدافئ.",
+  "pairingReasonSmoothieSavory": "القوام الكريمي وحلاوة الفواكه يصنعان تبايناً لذيذاً مع الموالح.",
+  "pairingReasonEarthyBalanced": "يمنح انتعاشاً طبيعياً وتوازناً لطيفاً للوجبات اليومية.",
+  "pairingReasonFestiveRoast": "النكهات المتبلة تعزز الحلويات التقليدية واللحوم المشوية.",
+  "pairingReasonGeneral": "توليفة منعشة ومتوازنة ترافق هذا الطبق.",
+  "recipeMinutesShort": "{minutes} د",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "الطبق المثالي",
+  "idealDishSubtitle": "أفضل تطابق مع مخزنك",
+  "randomDishTitle": "طبق عشوائي",
+  "randomDishSubtitle": "فاجئ نفسك باختيار عشوائي",
+  "toastMarkedBought": "تم تحديد العنصر كمُشترى",
+  "toastShoppingDeleted": "تم حذف العنصر",
+  "toastPantryAdded": "تمت إضافة العنصر إلى المخزن",
+  "toastPantryDeleted": "تمت إزالة العنصر من المخزن",
+  "toastChangesSaved": "تم حفظ التغييرات",
+  "toastShoppingAdded": "تمت إضافة العنصر إلى قائمة التسوق",
+  "toastIngredientsAdded": "تمت إضافة المكونات إلى قائمة التسوق",
+  "toastMarkedOutOfStock": "تم تحديد العنصر كنفد",
+  "toastRecipeDeleted": "تم حذف الوصفة",
+  "toastActionFailed": "تعذر إتمام الإجراء",
+  "contextViewDetails": "عرض التفاصيل",
+  "contextEditInfo": "تعديل المعلومات",
+  "contextEditQuantity": "تعديل الكمية",
+  "contextUpdateInfo": "تحديث المعلومات",
+  "contextMarkOutOfStock": "تحديد كنفد",
+  "contextMarkBought": "تحديد كمُشترى",
+  "contextAddToShopping": "إضافة إلى قائمة التسوق",
+  "contextAddToPantry": "إضافة إلى المخزن",
+  "contextViewRecipe": "عرض الوصفة الكاملة",
+  "contextAddFavorite": "إضافة إلى المفضلة",
+  "contextRemoveFavorite": "إزالة من المفضلة",
+  "contextAddIngredientsToShopping": "إضافة المكونات إلى القائمة",
+  "contextShare": "مشاركة",
+  "contextViewInfo": "عرض المعلومات",
+  "variantsTitle": "الأنواع",
+  "shoppingSearchHint": "ابحث بالاسم أو الفئة أو الوحدة أو الملاحظة",
+  "filterPending": "المعلقة",
+  "filterBought": "المشتراة",
+  "filterToday": "اليوم",
+  "filterLast7Days": "آخر 7 أيام",
+  "filterOlder": "الأقدم",
+  "noShoppingFilterResults": "لا توجد عناصر تطابق البحث أو الفلاتر النشطة.",
+  "shoppingSingleItem": "عنصر واحد في القائمة",
+  "shoppingMultipleItems": "{count} عناصر في القائمة",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "الإعدادات العامة",
+  "legalAndSupport": "المعلومات القانونية والدعم",
+  "appliancesTitle": "أجهزة المطبخ",
+  "appliancesDescription": "أدِر أجهزة مطبخك للحصول على اقتراحات وصفات مخصصة.",
+  "soundsTitle": "الأصوات",
+  "creditsTitle": "الشكر والمصادر",
+  "legalHubTitle": "المركز القانوني والحقوق",
+  "openSourceLicensesTitle": "تراخيص المصادر المفتوحة",
+  "usageGuideTitle": "دليل الاستخدام",
+  "contactSupportTitle": "التواصل والدعم",
+  "backupsTitle": "النسخ الاحتياطية",
+  "innovatechTermsTitle": "شروط Innovatech",
+  "innovatechPrivacyTitle": "خصوصية Innovatech",
+  "deviceDataPrivacyNote": "تبقى بياناتك على الجهاز. يمكنك تصدير قاعدة البيانات والصور المرتبطة بها.",
+  "searchFoodHint": "ابحث عن طعام...",
+  "withPhotoFilter": "بصورة",
+  "missingFirstSort": "الناقص أولاً",
+  "noResultsLabel": "لا توجد نتائج",
+  "selectOptionLabel": "اختر خياراً",
+  "searchOptionHint": "ابحث عن خيار..."
+}

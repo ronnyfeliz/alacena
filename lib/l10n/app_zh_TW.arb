@@ -1,0 +1,513 @@
+{
+  "@@locale": "zh_TW",
+  "appName": "Alacena",
+  "home": "首頁",
+  "pantry": "食品儲藏室",
+  "shopping": "購物清單",
+  "dishes": "菜餚",
+  "settings": "設定",
+  "addItem": "新增項目",
+  "emptyPantry": "儲藏室是空的。",
+  "randomDish": "隨機菜餚",
+  "available": "已有",
+  "missing": "缺少",
+  "addMissing": "將缺少的食材加入清單",
+  "theme": "主題",
+  "language": "語言",
+  "system": "系統",
+  "light": "淺色",
+  "dark": "深色",
+  "save": "儲存",
+  "cancel": "取消",
+  "delete": "刪除",
+  "undo": "復原",
+  "shareDiagnosticLog": "分享錯誤記錄",
+  "bought": "已購買",
+  "itemName": "名稱",
+  "inputNameRequired": "請輸入名稱。",
+  "inputNameMin": "名稱至少需要 {min} 個字元。",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "名稱不可超過 {max} 個字元。",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "請輸入至少包含一個字母的有效名稱。",
+  "inputQuantityRequired": "請輸入數量。",
+  "inputQuantityInvalid": "請輸入有效數字，例如 2 或 2.5。",
+  "inputQuantityPositive": "數量必須大於 0。",
+  "inputQuantityMax": "數量不可超過 {max}。",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "此單位最多允許 {n} 位小數。",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "請選擇單位。",
+  "inputUnitUnsupported": "單位 {unit} 不適用於此商品。",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "日期不可超過十年後。",
+  "inputExpiredWarning": "此商品已過期。",
+  "inputIntegerRange": "請輸入 {min} 到 {max} 之間的數字。",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "不支援此格式。請使用 JPG、PNG 或 WebP。",
+  "inputPhotoTooLarge": "圖片超過最大大小 {max} MB。",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "無法讀取圖片，請選擇其他圖片。",
+  "inputReviewFields": "請檢查標示的欄位。",
+  "duplicateTitle": "已存在相同規格的商品。",
+  "duplicateSum": "加入現有商品",
+  "duplicateSeparate": "另外建立",
+  "openSettings": "開啟設定",
+  "inputPhotoPermission": "權限已關閉。請開啟設定以允許存取。",
+  "category": "類別",
+  "quantity": "數量",
+  "location": "位置",
+  "faq": "常見問題",
+  "terms": "條款與條件",
+  "privacy": "隱私權政策",
+  "aboutAlacena": "關於 Alacena",
+  "aboutInnovatech": "關於 Innovatech",
+  "noRecipes": "此時段沒有菜餚。",
+  "freeOffline": "免費、無廣告，可離線使用。",
+  "homeSummary": "依照你的方式整理廚房。家中有 {count} 項物品。",
+  "pantryDescription": "查看並整理食品。",
+  "shoppingDescription": "記下需要購買的物品並加入食品櫃。",
+  "dishIdeasDescription": "運用家中現有食材製作多明尼加料理的靈感。",
+  "informationDescription": "資訊、說明與條款。",
+  "quickRegistration": "快速登錄",
+  "unitOptional": "單位（選填）",
+  "chooseGallery": "從相簿選取",
+  "takePhoto": "拍照",
+  "addPhoto": "新增照片",
+  "addPhotoOptional": "新增照片（選填）",
+  "photoSelected": "已選取照片",
+  "expirationDate": "到期日：{date}",
+  "addExpirationOptional": "新增到期日（選填）",
+  "emptyShopping": "購物清單是空的。",
+  "assumedBasicsTitle": "預設視為已有的基本食材",
+  "assumedBasicsDescription": "啟用的食材會在料理建議中視為已有，即使尚未登錄於食品櫃。",
+  "dishTimeDescription": "依現有食材與時段推薦",
+  "onlyOneMissing": "只缺少一種食材",
+  "matchPercentage": "{percent}% 符合",
+  "optionalIngredient": "選填",
+  "expirationNotificationTitle": "Alacena：檢查你的食品",
+  "expirationNotificationBody": "{name} 今天到期。",
+  "expirationChannelName": "到期提醒",
+  "expirationChannelDescription": "在本機提醒食品到期日期。",
+  "loadingFailed": "{error, select, other{}}無法載入此資訊，請再試一次。",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "食品雜貨",
+  "categoryMeat": "肉類",
+  "categoryDairy": "乳製品",
+  "categoryGrains": "穀物",
+  "categorySpices": "香料",
+  "categoryCondiments": "調味料",
+  "categoryBeverages": "飲料",
+  "categoryCleaning": "清潔用品",
+  "categoryOther": "其他",
+  "backupCopy": "還原備份\n日期：[%date%] - 架構：[%schema%] - [%photoSummary%] 這將會取代目前的 Alacena 資料。若最終驗證失敗，系統將盡可能還原先前的資料庫。\n包含照片：[%count%] 張。\n此舊版備份不包含照片。\n資料備份\n備份會建立並儲存在本機。自動備份保存在應用程式私有空間；請匯出檔案以備份至裝置外。Android 會決定自動任務的執行時機。\n自動備份\n上次自動備份\n錯誤：[%error%]\n尚未完成任何自動備份。\n頻率\n每日\n每週\n保留的自動備份數量\n建立並匯出備份\n還原備份\n備份包含資料庫與應用程式內儲存的照片。系統依所選上限保留自動備份，並可保留最多五份手動匯出。解除安裝可能會清除所有本機備份。\n檔案無效或大於 64 MB。\n無法開啟檔案選擇器：[%error%]\n無法讀取檔案：[%error%]\n備份檔案無效：[%error%]\n無法還原備份：[%error%]\n備份還原成功。\n無法建立備份：[%error%]\n備份已建立，請妥善保存。\n無法更新自動備份排程：[%error%]\n還原\nAlacena 備份",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "無法載入音效設定。\n聲音效果\n無法儲存：[%error%]\n音效音量",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "由 Innovatech 開發\nAlacena 官方標誌\n法律資訊\n人工智慧使用說明\n誌謝\n開放原始碼授權\n檢視包含的授權\n查看 Flutter、Dart 及 Alacena 所使用相依套件的授權條款。\n顯示授權\n版本 1.0.0 - 由 Innovatech 開發\n如有任何歧義，以西班牙文版本為準。\n於網頁閱讀完整版本\n誌謝與來源",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "關於 Alacena\nAlacena 是一款免費、無廣告的離線應用程式，協助您在裝置上輕鬆管理儲藏室、採購清單與多明尼加料理。\n目標\n協助家庭掌握庫存狀況、減少食物浪費，並輕鬆規劃採購與餐點。\n主要功能\n儲藏室庫存、購物清單、購買紀錄、食譜與料理、本機通知、本機備份，以及語言、外觀與音效設定。\n優點\n資料保留在您的裝置上，無需網路即可使用，幫助您快速決定要買或要煮什麼。\n版本\n版本 1.0.0 - 由 Innovatech 開發",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "關於我們\nInnovatech 立足多明尼加共和國佩拉維亞省巴尼市，開發應用程式、平台與數位解決方案。\n使命\n打造實用、易用且可靠的數位工具，簡化日常工作。\n願景\n透過簡潔且貼近需求的產品，讓科技走近更多人。\n服務項目\n軟體開發、行動應用程式、網頁平台與數位解決方案。\n聯絡我們\n電子郵件：innovatech.1801@gmail.com | 網站：https://innovatech1801.netlify.app/\n版本與支援\n請造訪官方網站了解版本、支援與聯絡管道。連結的商業許可屬於非正式商業識別，並不構成政府核准或商業登記。",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "官方網站\n隱私權政策\n條款\n法律聲明\n商業許可（非正式識別）",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "備註",
+  "noteOptional": "選填",
+  "noteSemanticLabel": "備註，選填",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "備註不得超過 {max} 個字元。",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "編輯項目",
+  "shareShoppingList": "分享購物清單",
+  "quickAddWithNote": "新增備註",
+  "addNote": "新增備註",
+  "faqCopy": "如何新增產品？\n在儲藏室點擊新增，並填寫名稱、分類、數量與單位。\n如何記錄採購？\n在購物清單勾選已購品項，或利用紀錄功能檢視已購買清單。\n如何建立分類？\n新增或編輯產品時，請選擇最符合該品項的可用分類。\n如何移動產品？\n編輯產品並更新位置或數量，或在儲藏室檢視庫存異動。\n如何還原資料？\n前往 設定 > 資料備份，使用還原備份匯入 .alacena 檔案。",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "庫存管理\nAlacena 會將您的庫存、購物清單與備註儲存在本機，方便管理儲藏室。\n儲存的資訊\n本應用程式可能在裝置上儲存產品名稱、數量、分類、照片、備註與偏好設定。\n備份\n您可在本機建立 .alacena 備份，僅在您選擇匯出時才會離開裝置。\n同步\n此版本不提供自動同步，也不會傳送資料至 Innovatech 伺服器。\nInnovatech 網站與支援\n若您透過網頁或電子郵件聯絡 Innovatech，將適用該聯絡管道的隱私權政策。",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "應用程式使用\nAlacena 僅供個人與本機依法並負責任地管理庫存、採購與食譜。\n本機儲存\n資料儲存在您的裝置本機。您須負責保護裝置與匯出的備份檔案。\n同步\n目前版本不會將資料同步至雲端，亦不會自動傳輸您的庫存。\n資料責任\n食用或烹調前請務必確認保存期限、過敏原、食物狀態與安全。\n智慧財產權與變更\nAlacena 的品牌、設計與軟體歸 Innovatech 或其授權人所有。Innovatech 得隨時更新本應用程式及條款。",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena 不執行人工智慧模型，也不會將庫存資料傳送至 AI 服務。料理推薦皆於本機比對現有食材與當前時段計算產生。\n開發期間曾使用 AI 工具協助程式設計與文字撰寫。Innovatech 仍負責審查軟體與發布內容。食譜僅供參考，使用或烹調前請自行確認食材、過敏原、保存期限與食品安全。",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "無法開啟連結：{url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "通知",
+  "noPendingNotifications": "目前沒有待處理的到期提醒。",
+  "expiredDate": "已於 {date} 到期",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "自動備份頻率",
+  "backupNever": "從不",
+  "backupDaily": "每天",
+  "backupWeekly": "每週",
+  "backupMonthly": "每月",
+  "backupEveryThreeMonths": "每 3 個月",
+  "backupEveryNDays": "每 {days} 天",
+  "backupCustomDays": "備份間隔天數",
+  "backupLast": "上次備份",
+  "backupNext": "下次備份",
+  "retry": "重試",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "說明",
+  "dishIngredientsTitle": "食材",
+  "dishRecipeTitle": "食譜",
+  "locrioVariantsTitle": "Locrio 變化做法",
+  "baseRecipeTitle": "基礎食譜",
+  "relatedRecipesTitle": "相關食譜",
+  "variantLabel": "變化",
+  "backupCustomRange": "請輸入 1 到 365 之間的數字。",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "達到上限時，最舊的自動備份將會自動刪除。",
+  "backupRetentionDeleteConfirm": "目前有 {count} 份有效的自動備份超出新上限。要刪除最舊的 {count} 份嗎？手動匯出與還原前保護備份不會受影響。",
+  "backupRetentionEvent": "因數量上限 {count}，已刪除 {date} 的備份。",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "分享食譜",
+  "purchaseHistory": "購買紀錄",
+  "purchaseHistoryEmpty": "目前沒有購買紀錄。",
+  "purchaseReversalPrompt": "要還原此次購買並將商品放回清單嗎？",
+  "purchaseReversalConflict": "無法還原：購買後庫存已變更。資料未遭修改。",
+  "purchaseReversalSuccess": "已還原購買，商品已放回清單。",
+  "deletePurchasePrompt": "要刪除這筆購買紀錄嗎？",
+  "newRecipe": "新增食譜",
+  "recipeNameSemantic": "食譜名稱，必填",
+  "recipeDescriptionLimit": "最多 500 個字元",
+  "recipeMealTypes": "用餐時段",
+  "recipeServings": "份數",
+  "recipePrepTime": "備料時間（分）",
+  "recipeCookTime": "烹調時間（分）",
+  "recipeDifficulty": "難度",
+  "recipeEasy": "簡單",
+  "recipeMedium": "中等",
+  "recipeHard": "困難",
+  "favoriteRecipe": "最愛",
+  "recipeFindIngredient": "尋找食材",
+  "recipeIngredientQuantity": "數量",
+  "recipeAtTaste": "適量",
+  "recipeStepLimit": "每個步驟必須包含 1 至 500 個字元。",
+  "recipeNoteLimit": "最多 1000 個字元",
+  "recipeBreakfast": "早餐",
+  "recipeLunch": "午餐",
+  "recipeDinner": "晚餐",
+  "recipeAnytime": "任何時候",
+  "recipeDraftQuestion": "找到已儲存的草稿。要繼續編輯嗎？",
+  "recipeContinueDraft": "繼續編輯",
+  "recipeDiscardDraft": "捨棄草稿",
+  "recipeDiscardChanges": "放棄變更？",
+  "recipeSimilarPrompt": "您是指 «{name}» 嗎？",
+  "recipeNameDuplicatePrompt": "您已經有同名食譜了。仍要儲存嗎？",
+  "recipeSaveFailed": "無法儲存食譜，請再試一次。",
+  "recipeLoadFailed": "無法載入食譜。",
+  "recipeIngredientLimit": "最多 60 項食材。",
+  "moveUp": "上移",
+  "moveDown": "下移",
+  "recipeAliases": "別名，以逗號分隔",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "食譜已儲存。",
+  "recipeDraftTitle": "食譜草稿",
+  "recipeCreateIngredient": "建立食材",
+  "recipeDefaultUnit": "預設單位",
+  "recipeNameDuplicate": "食譜名稱已存在",
+  "recipeAddIngredient": "新增食材",
+  "recipeAddStep": "新增步驟",
+  "recipeUnsavedQuestion": "您的變更將會儲存為本機草稿。",
+  "recipeEdit": "編輯食譜",
+  "favoritesOnly": "僅顯示最愛",
+  "noFavoriteDishes": "您目前還沒有收藏任何料理。",
+  "allFilter": "全部",
+  "breakfastFilter": "早餐",
+  "lunchFilter": "午餐",
+  "snackFilter": "點心",
+  "dinnerFilter": "晚餐",
+  "drinksFilter": "飲品",
+  "dessertsFilter": "甜點",
+  "snacksFilter": "小點",
+  "close": "關閉",
+  "edit": "編輯",
+  "expirationLabel": "有效期限",
+  "pantrySingleProduct": "已登錄 1 項產品",
+  "pantryMultipleProducts": "已登錄 {count} 項產品",
+  "pantryFilteredCount": "顯示 {shown} / {total}",
+  "pantrySearchHint": "依名稱、分類、位置或備註搜尋",
+  "clearSearch": "清除搜尋",
+  "filtersLabel": "篩選",
+  "clearFilters": "清除篩選",
+  "filterExpired": "已過期",
+  "filterExpiringSoon": "即將到期",
+  "filterNoExpiration": "無保存期限",
+  "quantityAvailable": "庫存充足 (> 1)",
+  "quantityLow": "庫存偏低 (≤ 1)",
+  "quantityOut": "缺貨",
+  "noFilterResults": "沒有符合目前條件的產品。",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "查看照片",
+  "zoomReset": "重設縮放",
+  "imageLoadFailed": "無法載入圖片。",
+  "recommendedDrinkTitle": "推薦飲品",
+  "recommendedDishTitle": "推薦料理",
+  "pairingReasonCitrusSavory": "清爽的柑橘酸度可平衡濃郁與油炸料理。",
+  "pairingReasonCitrusSeafood": "柑橘香氣能襯托魚類與海鮮的鮮甜滋味。",
+  "pairingReasonWarmBreakfast": "溫潤烘烤的香氣非常適合早餐與茶點。",
+  "pairingReasonWarmDessert": "溫熱濃郁的口感與傳統甜點相得益彰。",
+  "pairingReasonHerbalLight": "草本舒緩的風味適合搭配清爽料理與熱湯。",
+  "pairingReasonSmoothieSavory": "滑順果香的甜度與鹹香點心及早餐形成絕佳對比。",
+  "pairingReasonEarthyBalanced": "為日常均衡餐點帶來自然清新與柔和層次。",
+  "pairingReasonFestiveRoast": "香料氣息讓傳統甜點與烤肉風味更上一層樓。",
+  "pairingReasonGeneral": "清新且均衡的佐餐搭配。",
+  "recipeMinutesShort": "{minutes} 分鐘",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "理想料理",
+  "idealDishSubtitle": "與您儲藏室最相符",
+  "randomDishTitle": "隨機料理",
+  "randomDishSubtitle": "隨機挑選一道驚喜料理",
+  "toastMarkedBought": "品項已標記為購買",
+  "toastShoppingDeleted": "已刪除品項",
+  "toastPantryAdded": "已加入儲藏室",
+  "toastPantryDeleted": "已從儲藏室移除",
+  "toastChangesSaved": "已儲存變更",
+  "toastShoppingAdded": "已加入購物清單",
+  "toastIngredientsAdded": "已將食材加入購物清單",
+  "toastMarkedOutOfStock": "品項已標記為缺貨",
+  "toastRecipeDeleted": "已刪除食譜",
+  "toastActionFailed": "無法完成操作",
+  "contextViewDetails": "檢視詳細資訊",
+  "contextEditInfo": "編輯資訊",
+  "contextEditQuantity": "編輯數量",
+  "contextUpdateInfo": "更新資訊",
+  "contextMarkOutOfStock": "標記為缺貨",
+  "contextMarkBought": "標記為已購買",
+  "contextAddToShopping": "加入購物清單",
+  "contextAddToPantry": "加入儲藏室",
+  "contextViewRecipe": "查看完整食譜",
+  "contextAddFavorite": "加入最愛",
+  "contextRemoveFavorite": "從最愛移除",
+  "contextAddIngredientsToShopping": "將食材加入購物清單",
+  "contextShare": "分享",
+  "contextViewInfo": "檢視資訊",
+  "variantsTitle": "變化做法",
+  "shoppingSearchHint": "依名稱、分類、單位或備註搜尋",
+  "filterPending": "待處理",
+  "filterBought": "已購買",
+  "filterToday": "今天",
+  "filterLast7Days": "最近 7 天",
+  "filterOlder": "較早之前",
+  "noShoppingFilterResults": "沒有品項符合目前的搜尋或篩選。",
+  "shoppingSingleItem": "清單中有 1 個品項",
+  "shoppingMultipleItems": "清單中有 {count} 個品項",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "一般設定",
+  "legalAndSupport": "法律資訊與支援",
+  "appliancesTitle": "廚房電器",
+  "appliancesDescription": "管理您的廚房電器，獲取專屬食譜推薦。",
+  "soundsTitle": "音效",
+  "creditsTitle": "誌謝",
+  "legalHubTitle": "法律與誌謝中心",
+  "openSourceLicensesTitle": "開放原始碼授權",
+  "usageGuideTitle": "使用指南",
+  "contactSupportTitle": "聯絡與支援",
+  "backupsTitle": "資料備份",
+  "innovatechTermsTitle": "Innovatech 條款",
+  "innovatechPrivacyTitle": "Innovatech 隱私權",
+  "deviceDataPrivacyNote": "您的資料保留在裝置上。您可以匯出資料庫及相關照片。",
+  "searchFoodHint": "搜尋食物...",
+  "withPhotoFilter": "有照片",
+  "missingFirstSort": "缺貨優先",
+  "noResultsLabel": "無結果",
+  "selectOptionLabel": "選擇選項",
+  "searchOptionHint": "搜尋選項..."
+}

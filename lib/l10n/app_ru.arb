@@ -1,0 +1,513 @@
+{
+  "@@locale": "ru",
+  "appName": "Alacena",
+  "home": "Главная",
+  "pantry": "Кладовая",
+  "shopping": "Покупки",
+  "dishes": "Блюда",
+  "settings": "Настройки",
+  "addItem": "Добавить продукт",
+  "emptyPantry": "В кладовой пока пусто.",
+  "randomDish": "Случайное блюдо",
+  "available": "Есть",
+  "missing": "Не хватает",
+  "addMissing": "Добавить недостающие продукты в список",
+  "theme": "Тема",
+  "language": "Язык",
+  "system": "Система",
+  "light": "Светлая",
+  "dark": "Тёмная",
+  "save": "Сохранить",
+  "cancel": "Отмена",
+  "delete": "Удалить",
+  "undo": "Отменить",
+  "shareDiagnosticLog": "Поделиться журналом ошибок",
+  "bought": "Куплено",
+  "itemName": "Название",
+  "inputNameRequired": "Введите название.",
+  "inputNameMin": "Название должно содержать не менее {min} символов.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Название не может быть длиннее {max} символов.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Введите допустимое название хотя бы с одной буквой.",
+  "inputQuantityRequired": "Введите количество.",
+  "inputQuantityInvalid": "Введите число, например 2 или 2,5.",
+  "inputQuantityPositive": "Количество должно быть больше 0.",
+  "inputQuantityMax": "Количество не может превышать {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Для этой единицы допускается не более {n} знаков после запятой.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Выберите единицу измерения.",
+  "inputUnitUnsupported": "Единица {unit} не подходит для этого продукта.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Дата не может быть позже чем через 10 лет.",
+  "inputExpiredWarning": "Срок годности этого продукта уже истёк.",
+  "inputIntegerRange": "Введите число от {min} до {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Формат не поддерживается. Используйте JPG, PNG или WebP.",
+  "inputPhotoTooLarge": "Размер изображения превышает {max} МБ.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Не удалось прочитать изображение. Выберите другое.",
+  "inputReviewFields": "Проверьте выделенные поля.",
+  "duplicateTitle": "Продукт в такой же упаковке уже есть.",
+  "duplicateSum": "Добавить к существующему",
+  "duplicateSeparate": "Создать отдельно",
+  "openSettings": "Открыть настройки",
+  "inputPhotoPermission": "Разрешение отключено. Откройте настройки, чтобы разрешить доступ.",
+  "category": "Категория",
+  "quantity": "Количество",
+  "location": "Место хранения",
+  "faq": "Частые вопросы",
+  "terms": "Условия использования",
+  "privacy": "Политика конфиденциальности",
+  "aboutAlacena": "О приложении Alacena",
+  "aboutInnovatech": "Об Innovatech",
+  "noRecipes": "Нет блюд для этого времени суток.",
+  "freeOffline": "Бесплатно, без рекламы и работает офлайн.",
+  "homeSummary": "Порядок на кухне по-вашему. Дома: {count} предметов.",
+  "pantryDescription": "Просматривайте продукты и упорядочивайте их.",
+  "shoppingDescription": "Запишите, что нужно купить, и добавьте в кладовую.",
+  "dishIdeasDescription": "Доминиканские блюда из того, что есть дома.",
+  "informationDescription": "Информация, помощь и условия.",
+  "quickRegistration": "Быстрое добавление",
+  "unitOptional": "Единица измерения",
+  "chooseGallery": "Выбрать из галереи",
+  "takePhoto": "Сделать фото",
+  "addPhoto": "Добавить фото",
+  "addPhotoOptional": "Добавить фото (необязательно)",
+  "photoSelected": "Фото выбрано",
+  "expirationDate": "Срок истекает: {date}",
+  "addExpirationOptional": "Добавить срок годности (необязательно)",
+  "emptyShopping": "Список покупок пуст.",
+  "assumedBasicsTitle": "Предполагаемые основные продукты",
+  "assumedBasicsDescription": "Включённые ингредиенты считаются доступными для рекомендаций, даже если их нет в кладовой.",
+  "dishTimeDescription": "С учётом ингредиентов и времени суток",
+  "onlyOneMissing": "Не хватает только одного ингредиента",
+  "matchPercentage": "Совпадение: {percent}%",
+  "optionalIngredient": "По желанию",
+  "expirationNotificationTitle": "Alacena: проверьте продукты",
+  "expirationNotificationBody": "Срок хранения «{name}» истекает сегодня.",
+  "expirationChannelName": "Напоминания о сроке хранения",
+  "expirationChannelDescription": "Локальные напоминания о сроках хранения продуктов.",
+  "loadingFailed": "{error, select, other{}}Не удалось загрузить информацию. Попробуйте ещё раз.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Продукты",
+  "categoryMeat": "Мясо",
+  "categoryDairy": "Молочные продукты",
+  "categoryGrains": "Крупы",
+  "categorySpices": "Специи",
+  "categoryCondiments": "Приправы",
+  "categoryBeverages": "Напитки",
+  "categoryCleaning": "Уборка",
+  "categoryOther": "Другое",
+  "backupCopy": "Восстановить копию\nДата: [%date%] - Схема: [%schema%] - [%photoSummary%] Это заменит текущие данные Alacena. Если финальная проверка не удастся, предыдущая база данных будет по возможности восстановлена.\nВключено фото: [%count%].\nЭта старая копия не содержит фотографий.\nРезервные копии\nКопии создаются и хранятся локально. Автокопия сохраняется во внутреннем хранилище приложения; экспортируйте её для хранения вне устройства. Android сам определяет время выполнения фоновых задач.\nАвтоматическая копия\nПоследняя автокопия\nОшибка: [%error%]\nАвтоматическое копирование ещё не выполнялось.\nПериодичность\nЕжедневно\nЕженедельно\nСохраняемых автокопий\nСоздать и экспортировать копию\nВосстановить копию\nКопии включают базу данных и сохранённые фото. Автокопии хранятся до выбранного лимита, а также до пяти ручных экспортов. Удаление приложения может стереть все локальные копии.\nФайл повреждён или превышает 64 МБ.\nНе удалось открыть выбор файла: [%error%]\nНе удалось прочитать файл: [%error%]\nРезервная копия недействительна: [%error%]\nНе удалось восстановить копию: [%error%]\nРезервная копия успешно восстановлена.\nНе удалось создать копию: [%error%]\nКопия создана. Сохраните её в надёжном месте.\nНе удалось обновить расписание автокопий: [%error%]\nВосстановить\nРезервная копия Alacena",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Не удалось загрузить настройки звука.\nЗвуковые эффекты\nНе удалось сохранить: [%error%]\nГромкость эффектов",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Разработано Innovatech\nОфициальный логотип Alacena\nПравовая информация\nИспользование ИИ\nБлагодарности\nЛицензии открытого ПО\nПосмотреть лицензии\nОзнакомьтесь с лицензиями Flutter, Dart и библиотек, используемых в Alacena.\nПоказать лицензии\nВерсия 1.0.0 - Разработано Innovatech\nВ случае расхождений приоритет имеет испанская версия.\nЧитать полную версию в сети\nБлагодарности и источники",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Что такое Alacena\nAlacena — это бесплатное офлайн-приложение без рекламы для организации кладовой, покупок и доминиканских блюд прямо на вашем устройстве.\nЦель\nПомочь семьям контролировать запасы, сокращать пищевые отходы и легко планировать покупки и питание.\nОсновные функции\nУчёт кладовой, список покупок, история, рецепты и блюда, локальные уведомления, локальные резервные копии и настройки языка, темы и звуков.\nПреимущества\nВаши данные остаются на устройстве, приложение работает без интернета и помогает быстро решить, что купить или приготовить.\nВерсия\nВерсия 1.0.0 - Разработано Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "О нас\nInnovatech разрабатывает приложения, платформы и цифровые решения из Бани, Перавия, Доминиканская Республика.\nМиссия\nСоздавать полезные, доступные и надёжные цифровые решения, упрощающие повседневные задачи.\nВидение\nСделать технологии ближе к людям с помощью простых продуктов, ориентированных на их потребности.\nУслуги\nРазработка ПО, мобильных приложений, веб-платформ и цифровых решений.\nКонтакты\nЭл. почта: innovatech.1801@gmail.com | Сайт: https://innovatech1801.netlify.app/\nВерсии и поддержка\nПосетите официальный сайт для просмотра версий, поддержки и каналов связи. Привязанная коммерческая лицензия является неформальным деловым обозначением и не представляет государственную лицензию или торговый реестр.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Официальный сайт\nПолитика конфиденциальности\nУсловия использования\nПравовое уведомление\nКоммерческая лицензия (неформальная идентификация)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Заметка",
+  "noteOptional": "Необязательно",
+  "noteSemanticLabel": "Заметка, необязательно",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Заметка не может превышать {max} символов.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Изменить товар",
+  "shareShoppingList": "Поделиться списком покупок",
+  "quickAddWithNote": "Добавить с заметкой",
+  "addNote": "Добавить заметку",
+  "faqCopy": "Как добавить продукты?\nВ Кладовой нажмите Добавить и укажите название, категорию, количество и единицу.\nКак отметить покупки?\nВ Покупках отметьте купленные товары или используйте историю покупок.\nКак создавать категории?\nПри создании или изменении продукта выберите подходящую доступную категорию.\nКак переместить продукты?\nИзмените продукт, обновив место или количество, или откройте Движения в Кладовой.\nКак восстановить данные?\nОткройте Настройки > Резервные копии и выберите Восстановить копию для файла .alacena.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Управление запасами\nAlacena сохраняет запасы, покупки и заметки локально, чтобы вы могли управлять кладовой.\nХранимые данные\nПриложение может хранить на устройстве названия, количество, категории, фото, заметки и настройки.\nРезервные копии\nВы можете создавать локальные копии .alacena. Они покидают устройство только при ручном экспорте.\nСинхронизация\nВ этой версии нет облачной синхронизации или отправки данных на серверы Innovatech.\nСайт и поддержка Innovatech\nПри обращении в Innovatech через сайт или почту действует политика конфиденциальности выбранного канала.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Использование приложения\nAlacena предоставляется для личного локального управления запасами, покупками и рецептами законным и ответственным образом.\nЛокальное хранение\nДанные хранятся локально на вашем устройстве. Вы отвечаете за защиту устройства и экспортированных копий.\nСинхронизация\nТекущая версия не синхронизирует данные с облаком и не передаёт ваши запасы автоматически.\nОтветственность за данные\nВсегда проверяйте сроки годности, аллергены, свежесть и безопасность продуктов перед приготовлением.\nИнтеллектуальная собственность и изменения\nБренд, дизайн и ПО Alacena принадлежат Innovatech или её лицензиарам. Innovatech может обновлять приложение и настоящие условия.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena не запускает модели искусственного интеллекта и не отправляет данные об остатках в сервисы ИИ. Подбор блюд вычисляется локально путём сопоставления доступных продуктов со временем суток.\nПри разработке использовались инструменты ИИ для помощи в программировании и составлении текстов. Innovatech несёт ответственность за проверку ПО и публикуемых материалов. Рецепты носят информационный характер; проверяйте состав, аллергены, сроки годности и безопасность приготовления.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Не удалось открыть ссылку: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Уведомления",
+  "noPendingNotifications": "Нет ожидающих напоминаний о сроке годности.",
+  "expiredDate": "Истёк {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Частота автоматического резервного копирования",
+  "backupNever": "Никогда",
+  "backupDaily": "Ежедневно",
+  "backupWeekly": "Еженедельно",
+  "backupMonthly": "Ежемесячно",
+  "backupEveryThreeMonths": "Каждые 3 месяца",
+  "backupEveryNDays": "Каждые {days} дн.",
+  "backupCustomDays": "Дней между копиями",
+  "backupLast": "Последняя копия",
+  "backupNext": "Следующая копия",
+  "retry": "Повторить",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Описание",
+  "dishIngredientsTitle": "Ингредиенты",
+  "dishRecipeTitle": "Рецепт",
+  "locrioVariantsTitle": "Варианты локрио",
+  "baseRecipeTitle": "Базовый рецепт",
+  "relatedRecipesTitle": "Похожие рецепты",
+  "variantLabel": "Вариант",
+  "backupCustomRange": "Введите число от 1 до 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "При достижении лимита самая старая автокопия будет удалена автоматически.",
+  "backupRetentionDeleteConfirm": "Сверх нового лимита есть {count} действительных автокопий. Удалить {count} самых старых? Ручные экспорты и копии перед восстановлением затронуты не будут.",
+  "backupRetentionEvent": "Копия от {date} была удалена из-за лимита {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Поделиться рецептом",
+  "purchaseHistory": "История покупок",
+  "purchaseHistoryEmpty": "В истории пока нет покупок.",
+  "purchaseReversalPrompt": "Отменить эту покупку и вернуть товар в список?",
+  "purchaseReversalConflict": "Покупку нельзя отменить: после неё изменились запасы. Данные не изменены.",
+  "purchaseReversalSuccess": "Покупка отменена, товар возвращён в список.",
+  "deletePurchasePrompt": "Удалить эту запись о покупке?",
+  "newRecipe": "Новый рецепт",
+  "recipeNameSemantic": "Название рецепта, обязательно",
+  "recipeDescriptionLimit": "До 500 символов",
+  "recipeMealTypes": "Время приёма пищи",
+  "recipeServings": "Порции",
+  "recipePrepTime": "Подготовка (мин)",
+  "recipeCookTime": "Готовка (мин)",
+  "recipeDifficulty": "Сложность",
+  "recipeEasy": "Лёгкая",
+  "recipeMedium": "Средняя",
+  "recipeHard": "Сложная",
+  "favoriteRecipe": "Избранное",
+  "recipeFindIngredient": "Найти ингредиент",
+  "recipeIngredientQuantity": "Количество",
+  "recipeAtTaste": "По вкусу",
+  "recipeStepLimit": "Каждый шаг должен содержать от 1 до 500 символов.",
+  "recipeNoteLimit": "До 1000 символов",
+  "recipeBreakfast": "Завтрак",
+  "recipeLunch": "Обед",
+  "recipeDinner": "Ужин",
+  "recipeAnytime": "В любое время",
+  "recipeDraftQuestion": "Найден сохранённый черновик. Продолжить редактирование?",
+  "recipeContinueDraft": "Продолжить редактирование",
+  "recipeDiscardDraft": "Удалить черновик",
+  "recipeDiscardChanges": "Отменить изменения?",
+  "recipeSimilarPrompt": "Возможно, вы имели в виду «{name}»?",
+  "recipeNameDuplicatePrompt": "У вас уже есть рецепт с таким названием. Сохранить всё равно?",
+  "recipeSaveFailed": "Не удалось сохранить рецепт. Попробуйте снова.",
+  "recipeLoadFailed": "Не удалось загрузить рецепт.",
+  "recipeIngredientLimit": "Максимум 60 ингредиентов.",
+  "moveUp": "Переместить вверх",
+  "moveDown": "Переместить вниз",
+  "recipeAliases": "Синонимы через запятую",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Рецепт сохранён.",
+  "recipeDraftTitle": "Черновик рецепта",
+  "recipeCreateIngredient": "Создать ингредиент",
+  "recipeDefaultUnit": "Единица по умолчанию",
+  "recipeNameDuplicate": "Такое название рецепта уже есть",
+  "recipeAddIngredient": "Добавить ингредиент",
+  "recipeAddStep": "Добавить шаг",
+  "recipeUnsavedQuestion": "Изменения будут сохранены как локальный черновик.",
+  "recipeEdit": "Редактировать рецепт",
+  "favoritesOnly": "Только избранное",
+  "noFavoriteDishes": "У вас пока нет избранных блюд.",
+  "allFilter": "Все",
+  "breakfastFilter": "Завтрак",
+  "lunchFilter": "Обед",
+  "snackFilter": "Перекус",
+  "dinnerFilter": "Ужин",
+  "drinksFilter": "Напитки",
+  "dessertsFilter": "Десерты",
+  "snacksFilter": "Закуски",
+  "close": "Закрыть",
+  "edit": "Редактировать",
+  "expirationLabel": "Срок годности",
+  "pantrySingleProduct": "1 продукт зарегистрирован",
+  "pantryMultipleProducts": "Зарегистрировано продуктов: {count}",
+  "pantryFilteredCount": "Показано {shown} из {total}",
+  "pantrySearchHint": "Поиск по названию, категории, месту или заметке",
+  "clearSearch": "Очистить поиск",
+  "filtersLabel": "Фильтры",
+  "clearFilters": "Сбросить фильтры",
+  "filterExpired": "Просроченные",
+  "filterExpiringSoon": "Скоро истечёт",
+  "filterNoExpiration": "Без срока годности",
+  "quantityAvailable": "В наличии (> 1)",
+  "quantityLow": "Мало (≤ 1)",
+  "quantityOut": "Нет в наличии",
+  "noFilterResults": "Нет продуктов, подходящих под текущие фильтры.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Открыть фото",
+  "zoomReset": "Сбросить масштаб",
+  "imageLoadFailed": "Не удалось загрузить изображение.",
+  "recommendedDrinkTitle": "Рекомендуемый напиток",
+  "recommendedDishTitle": "Рекомендуемое блюдо",
+  "pairingReasonCitrusSavory": "Яркая цитрусовая кислинка освежает и уравновешивает насыщенные и жареные блюда.",
+  "pairingReasonCitrusSeafood": "Свежие цитрусовые ноты подчёркивают вкус рыбы и морепродуктов.",
+  "pairingReasonWarmBreakfast": "Тёплые обжаренные ноты гармонируют с завтраками и закусками.",
+  "pairingReasonWarmDessert": "Тёплый сливочный вкус идеально подходит к традиционным десертам.",
+  "pairingReasonHerbalLight": "Травяные мягкие ноты отлично дополняют лёгкие блюда и тёплые супы.",
+  "pairingReasonSmoothieSavory": "Нежная фруктовая сладость приятно контрастирует с солёными закусками.",
+  "pairingReasonEarthyBalanced": "Дарит естественную свежесть и мягкий баланс повседневным блюдам.",
+  "pairingReasonFestiveRoast": "Пряные ноты прекрасно дополняют традиционные десерты и запечённое мясо.",
+  "pairingReasonGeneral": "Освежающее и гармоничное сочетание для этого блюда.",
+  "recipeMinutesShort": "{minutes} мин",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Идеальное блюдо",
+  "idealDishSubtitle": "Лучшее совпадение с вашей кладовой",
+  "randomDishTitle": "Случайное блюдо",
+  "randomDishSubtitle": "Удивите себя случайным выбором",
+  "toastMarkedBought": "Отмечено как купленное",
+  "toastShoppingDeleted": "Позиция удалена",
+  "toastPantryAdded": "Добавлено в кладовую",
+  "toastPantryDeleted": "Удалено из кладовой",
+  "toastChangesSaved": "Изменения сохранены",
+  "toastShoppingAdded": "Добавлено в список покупок",
+  "toastIngredientsAdded": "Ингредиенты добавлены в список покупок",
+  "toastMarkedOutOfStock": "Отмечено как закончилось",
+  "toastRecipeDeleted": "Рецепт удалён",
+  "toastActionFailed": "Не удалось выполнить действие",
+  "contextViewDetails": "Подробнее",
+  "contextEditInfo": "Редактировать данные",
+  "contextEditQuantity": "Изменить количество",
+  "contextUpdateInfo": "Обновить данные",
+  "contextMarkOutOfStock": "Отметить как закончилось",
+  "contextMarkBought": "Отметить как купленное",
+  "contextAddToShopping": "Добавить в список покупок",
+  "contextAddToPantry": "Добавить в кладовую",
+  "contextViewRecipe": "Открыть полный рецепт",
+  "contextAddFavorite": "Добавить в избранное",
+  "contextRemoveFavorite": "Удалить из избранного",
+  "contextAddIngredientsToShopping": "Добавить ингредиенты в список",
+  "contextShare": "Поделиться",
+  "contextViewInfo": "Показать информацию",
+  "variantsTitle": "Варианты",
+  "shoppingSearchHint": "Поиск по названию, категории, единице или заметке",
+  "filterPending": "Ожидают",
+  "filterBought": "Купленные",
+  "filterToday": "Сегодня",
+  "filterLast7Days": "За 7 дней",
+  "filterOlder": "Ранее",
+  "noShoppingFilterResults": "Нет товаров, соответствующих поиску или фильтрам.",
+  "shoppingSingleItem": "1 позиция в списке",
+  "shoppingMultipleItems": "{count} поз. в списке",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Общие настройки",
+  "legalAndSupport": "Правовая информация и поддержка",
+  "appliancesTitle": "Кухонная техника",
+  "appliancesDescription": "Управляйте кухонной техникой для персональных рекомендаций рецептов.",
+  "soundsTitle": "Звуки",
+  "creditsTitle": "Благодарности",
+  "legalHubTitle": "Юридический центр и источники",
+  "openSourceLicensesTitle": "Лицензии открытого ПО",
+  "usageGuideTitle": "Руководство пользователя",
+  "contactSupportTitle": "Контакты и поддержка",
+  "backupsTitle": "Резервные копии",
+  "innovatechTermsTitle": "Условия Innovatech",
+  "innovatechPrivacyTitle": "Конфиденциальность Innovatech",
+  "deviceDataPrivacyNote": "Ваши данные остаются на устройстве. Вы можете экспортировать базу данных и связанные фотографии.",
+  "searchFoodHint": "Поиск продукта...",
+  "withPhotoFilter": "С фото",
+  "missingFirstSort": "Сначала недостающие",
+  "noResultsLabel": "Нет результатов",
+  "selectOptionLabel": "Выбрать вариант",
+  "searchOptionHint": "Поиск варианта..."
+}

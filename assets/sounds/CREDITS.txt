@@ -1,0 +1,59 @@
+Audio credits for Alacena
+
+The following six assets are bundled and used by the app. Freesound license
+metadata was checked on 2026-03-19. Keep these attributions with redistributed
+copies of the app.
+
+- click.mp3 — "Click (2)" by 7778
+  https://freesound.org/people/7778/sounds/202313/
+  Freesound page grants commercial copying, modification, distribution, and
+  performance without requiring permission or attribution.
+- sucess.mp3 — "Level-up-01" by shinephoenixstormcrow
+  https://freesound.org/people/shinephoenixstormcrow/sounds/337049/
+  Creative Commons Attribution 4.0 International (CC BY 4.0); attribution
+  required.
+- error.mp3 — "Error.wav" by Deathscyp
+  https://freesound.org/people/Deathscyp/sounds/404021/
+  Creative Commons Zero 1.0 Universal (CC0).
+- delete.mp3 — "Delete" by nandoerni
+  https://freesound.org/people/nandoerni/sounds/871216/
+  Creative Commons Attribution 4.0 International (CC BY 4.0); attribution
+  required.
+- notification.mp3 — "Messenger Notification Sound Imitation" by
+  Daphne_in_Wonderland
+  https://freesound.org/people/Daphne_in_Wonderland/sounds/400697/
+  Creative Commons Attribution 4.0 International (CC BY 4.0); attribution
+  required. The source creator also credits these included samples:
+  - "Notification Pop" by elmasmalo1:
+    https://freesound.org/people/elmasmalo1/sounds/377017/
+  - Sample by mamamucodes:
+    https://freesound.org/people/mamamucodes/sounds/396287/
+  Both source pages returned HTTP 403 when checked on 2026-03-19; their exact
+  licenses could not be independently verified. Keep these credits and verify
+  the licenses before distribution.
+- pop_up.wav — "Message Pop Sound" by ImAFoley
+  https://freesound.org/people/ImAFoley/sounds/537061/
+  Freesound page grants commercial copying, modification, distribution, and
+  performance without requiring permission or attribution. Used for brief UI
+  feedback and dialogs.
+
+Not bundled: open-sound.mp3 — "Electro open sound" by Unlistenable
+(https://freesound.org/people/Unlistenable/sounds/391535/). Its Freesound page
+prohibits commercial use; obtain permission or replace it before including it
+in a commercial distribution.
+
+Freesound pages and license terms can change. Verify the current license and
+retain the original source record before publishing a new release.
+
+Other app resources
+
+- Typography: Nunito is bundled locally. TODO: verify and include the exact
+  font license and required attribution before release.
+- Recipe seed: 40 Dominican dish entries are bundled locally. Recipe sources,
+  permissions, and editorial review are not yet documented; see
+  assets/dishes/SOURCES.md. Do not present the recipes as independently
+  verified or reuse their text outside Alacena until that review is complete.
+- Flutter, Dart, and package licenses are available from the in-app open-source
+  licenses page.
+- Product and support contact: Innovatech,
+  https://innovatech1801.netlify.app/

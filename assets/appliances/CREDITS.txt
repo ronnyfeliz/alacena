@@ -1,0 +1,21 @@
+Alacena - Kitchen Appliances Photography Credits (Wikimedia Commons)
+All photographs normalized/resized for mobile offline display (max 900px, EXIF stripped).
+
+- air_fryer.jpg | File:Airfryer Convert.jpg | Author: Maurina Rara | License: CC BY 2.0 | Source: https://commons.wikimedia.org/wiki/File:Airfryer_Convert.jpg
+- blender.jpg | File:Waring Blender.JPG | Author: Patrick Pelletier | License: CC BY-SA 3.0 | Source: https://commons.wikimedia.org/wiki/File:Waring_Blender.JPG
+- coffee_maker.jpg | File:Hamilton Beach coffee maker 2022.jpg | Author: Puddin Tain | License: CC BY-SA 2.0 | Source: https://commons.wikimedia.org/wiki/File:Hamilton_Beach_coffee_maker_2022.jpg
+- dehydrator.jpg | File:Homestead food dehydrator.jpg | Author: Maatpublishing | License: CC BY-SA 4.0 | Source: https://commons.wikimedia.org/wiki/File:Homestead_food_dehydrator.jpg
+- electric_grill.jpg | File:Ninja Foodi MAX Health Grill & Air Fryer AG551EU.jpg | Author: בר | License: CC BY-SA 4.0 | Source: https://commons.wikimedia.org/wiki/File:Ninja_Foodi_MAX_Health_Grill_%26_Air_Fryer_AG551EU.jpg
+- electric_kettle.jpg | File:2023 Czajnik elektryczny Bosch (1).jpg | Author: Jacek Halicki | License: CC BY-SA 4.0 | Source: https://commons.wikimedia.org/wiki/File:2023_Czajnik_elektryczny_Bosch_(1).jpg
+- electric_oven.jpg | File:Hamilton Beach Easy Reach Sure-Crisp Toaster Oven - 04.jpg | Author: Infrogmation of New Orleans | License: CC BY-SA 4.0 | Source: https://commons.wikimedia.org/wiki/File:Hamilton_Beach_Easy_Reach_Sure-Crisp_Toaster_Oven_-_04.jpg
+- food_processor.jpg | File:Hamilton Beach Food Processor.jpg | Author: Warren Layton | License: CC BY-SA 2.0 | Source: https://commons.wikimedia.org/wiki/File:Hamilton_Beach_Food_Processor.jpg
+- microwave.jpg | File:Silver Sharp Carousel Microwave.jpg | Author: Chris Kelly | License: CC BY 2.0 | Source: https://commons.wikimedia.org/wiki/File:Silver_Sharp_Carousel_Microwave.jpg
+- mixer.jpg | File:White KitchenAid mixer (KSM150PSWH).jpg | Author: Your Best Digs | License: CC BY 2.0 | Source: https://commons.wikimedia.org/wiki/File:White_KitchenAid_mixer_(KSM150PSWH).jpg
+- pressure_cooker.jpg | File:Instant Pot DUO60 pressure cooker.jpg | Author: Your Best Digs | License: CC BY 2.0 | Source: https://commons.wikimedia.org/wiki/File:Instant_Pot_DUO60_pressure_cooker.jpg
+- rice_cooker.jpg | File:Panasonic RICE COOKER SR-L15H8.jpg | Author: Dinkun Chen | License: CC BY-SA 4.0 | Source: https://commons.wikimedia.org/wiki/File:Panasonic_RICE_COOKER_SR-L15H8.jpg
+- sandwich_maker.jpg | File:Sandwich press for panini-1.jpg | Author: IngaMun | License: CC BY 2.0 | Source: https://commons.wikimedia.org/wiki/File:Sandwich_press_for_panini-1.jpg
+- slow_cooker.jpg | File:Crock pot.jpg | Author: Janine from Mililani, Hawaii, United States | License: CC BY 2.0 | Source: https://commons.wikimedia.org/wiki/File:Crock_pot.jpg
+- toaster.jpg | File:Dualit toaster.JPG | Author: SimonTrew | License: CC BY-SA 3.0 | Source: https://commons.wikimedia.org/wiki/File:Dualit_toaster.JPG
+- waffle_maker.jpg | File:Un appareil électrique à gaufres en France en décembre 2021.jpg | Author: Benoît Prieur | License: CC0 | Source: https://commons.wikimedia.org/wiki/File:Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg
+- freezer.jpg | File:Frigidaire by Electrolux Model ffu20fc4cw0.JPG | Author: Muundahweed | License: CC0 | Source: https://commons.wikimedia.org/wiki/File:Frigidaire_by_Electrolux_Model_ffu20fc4cw0.JPG
+- water_dispenser.jpg | File:Bottom load water dispenser.jpg | Author: Home appliance247 | License: CC BY-SA 4.0 | Source: https://commons.wikimedia.org/wiki/File:Bottom_load_water_dispenser.jpg

@@ -1,0 +1,157 @@
+Créditos de imágenes de alimentos
+Fuentes utilizadas para las imágenes del catálogo de Alacena. Cada entrada indica el alimento y el enlace de origen.
+
+Auyama: https://www.pricesmart.com/es-do/producto/fresca-auyama-zapallo-381684/381684
+Arroz: https://imagenproductos.blob.core.windows.net/fotoproductos-550px/183127.webp
+Arenque: https://www.garrido.com.do/p/arenque-entero-lb-186236
+Ají Verde (Cubanela): https://www.sirena.do/aji-cubanela-verde-lb-1001288/p
+Ají Rojo: https://bonviveur.com/es/noticias/aji-dulce
+Aguacate: https://www.frutasmontosa.com/es/nombres-una-misma-fruta/
+Agua: https://asi.do/producto/fardo-de-agua-planeta-azul-16-9-oz-20-botellas?srsltid=AY6E9627g6miyD9yirTlWePckzjSUOhcNhuqw0eowwrHP01OomM2Ds7U
+Aceite: https://mercasid.com.do/productos/crisol-soya-128oz/
+Avena: https://www.formacionengastronomia.com/wp-content/uploads/2024/11/AVENA1.jpg
+Azúcar: https://www.bsedulcorantes.com/wp-content/uploads/2021/12/Azúcar-Ecologico-1536x1024.jpg
+Batata: https://gruporamos.vtexassets.com/arquivos/ids/161917-800-800?v=639096165742200000&width=800&height=800&aspect=true
+Canela: https://gruporamos.vtexassets.com/arquivos/ids/161946-800-800?v=639096180051470000&width=800&height=800&aspect=true
+Cebolla Roja: https://gruporamos.vtexassets.com/arquivos/ids/175368-800-800?v=639155766010370000&width=800&height=800&aspect=true
+Cebolla: https://www.fondation-louisbonduelle.org/wp-content/uploads/2016/09/oignons_266332727.png
+Cerdo: https://gruporamos.vtexassets.com/arquivos/ids/161927-800-800?v=639096168005430000&width=800&height=800&aspect=true
+Chivo: https://gruporamos.vtexassets.com/arquivos/ids/163883-800-800?v=639101256025670000&width=800&height=800&aspect=true
+Cilantro: https://gruporamos.vtexassets.com/arquivos/ids/161910-800-800?v=639096165707430000&width=800&height=800&aspect=true
+Guandules: https://gruporamos.vtexassets.com/arquivos/ids/168975-800-800?v=639120713218330000&width=800&height=800&aspect=true
+Habichuelas Negras: https://gruporamos.vtexassets.com/arquivos/ids/167057-800-800?v=639114792390800000&width=800&height=800&aspect=true
+Habichuelas Rojas: https://gruporamos.vtexassets.com/arquivos/ids/167075-800-800?v=639114792465200000&width=800&height=800&aspect=true
+Harina de Maíz: https://gruporamos.vtexassets.com/arquivos/ids/162916-800-800?v=639100534069530000&width=800&height=800&aspect=true
+Harina de Trigo: https://gruporamos.vtexassets.com/arquivos/ids/168875-800-800?v=639120712730130000&width=800&height=800&aspect=true
+Hielo: https://gruporamos.vtexassets.com/arquivos/ids/166620-800-800?v=639112635010470000&width=800&height=800&aspect=true
+Huevos: https://gruporamos.vtexassets.com/arquivos/ids/176562-800-800?v=639186417029800000&width=800&height=800&aspect=true
+Jugo de Naranja: https://gruporamos.vtexassets.com/arquivos/ids/166208-800-800?v=639112077689770000&width=800&height=800&aspect=true
+Kétchup: https://gruporamos.vtexassets.com/arquivos/ids/168861-800-800?v=639120712660700000&width=800&height=800&aspect=true
+Leche: https://gruporamos.vtexassets.com/arquivos/ids/162200-800-800?v=639096240629230000&width=800&height=800&aspect=true
+Leche de Coco: https://gruporamos.vtexassets.com/arquivos/ids/166318-800-800?v=639112078142930000&width=800&height=800&aspect=true
+Leche Evaporada: https://gruporamos.vtexassets.com/arquivos/ids/179256-800-800?v=639234555017200000&width=800&height=800&aspect=true
+Limón: https://www.herbazest.com/imgs/0/1/a/851921/limon.jpg
+Longaniza: https://gruporamos.vtexassets.com/arquivos/ids/161856-1600-1600?v=639096165376600000&width=1600&height=1600&aspect=true
+Mantequilla: https://gruporamos.vtexassets.com/arquivos/ids/157114-800-800?v=639069615015200000&width=800&height=800&aspect=true
+Mayonesa: https://gruporamos.vtexassets.com/arquivos/ids/167645-800-800?v=639118845139500000&width=800&height=800&aspect=true
+Maíz: https://gruporamos.vtexassets.com/arquivos/ids/168989-1600-1600?v=639120713292000000&width=1600&height=1600&aspect=true
+Orégano: https://gruporamos.vtexassets.com/arquivos/ids/173574-800-800?v=639147291008530000&width=800&height=800&aspect=true
+Pan de Agua: https://gruporamos.vtexassets.com/arquivos/ids/175605-800-800?v=639160923055500000&width=800&height=800&aspect=true
+Pasas: https://gruporamos.vtexassets.com/arquivos/ids/160419-800-800?v=639090408589100000&width=800&height=800&aspect=true
+Pescado: https://gruporamos.vtexassets.com/arquivos/ids/180672-800-800?v=639268074040870000&width=800&height=800&aspect=true
+Plátano Maduro (Banana): https://gruporamos.vtexassets.com/arquivos/ids/169433-800-800?v=639122970007500000&width=800&height=800&aspect=true
+Plátano: https://gruporamos.vtexassets.com/arquivos/ids/176004-800-800?v=639172242041270000&width=800&height=800&aspect=true
+Pollo: https://gruporamos.vtexassets.com/arquivos/ids/171881-800-800?v=639138738009400000&width=800&height=800&aspect=true
+Queso: https://gruporamos.vtexassets.com/arquivos/ids/155682-800-800?v=639053421016600000&width=800&height=800&aspect=true
+Jamón: https://gruporamos.vtexassets.com/arquivos/ids/172789-800-800?v=639143619032930000&width=800&height=800&aspect=true
+Queso para Freír: https://gruporamos.vtexassets.com/arquivos/ids/176552-800-800?v=639186408009400000&width=800&height=800&aspect=true
+Repollo: https://gruporamos.vtexassets.com/arquivos/ids/169435-800-800?v=639122985008630000&width=800&height=800&aspect=true
+Res: https://gruporamos.vtexassets.com/arquivos/ids/163898-800-800?v=639101262067970000&width=800&height=800&aspect=true
+Sal: https://gruporamos.vtexassets.com/arquivos/ids/172719-800-800?v=639143577016900000&width=800&height=800&aspect=true
+Res Molida: https://gruporamos.vtexassets.com/arquivos/ids/161841-800-800?v=639096165253800000&width=800&height=800&aspect=true
+Salami: https://gruporamos.vtexassets.com/arquivos/ids/179413-800-800?v=639240666436100000&width=800&height=800&aspect=true
+Tomate: https://gruporamos.vtexassets.com/arquivos/ids/175348-800-800?v=639154950013800000&width=800&height=800&aspect=true
+Vainilla: https://gruporamos.vtexassets.com/arquivos/ids/155776-800-800?v=639059016083430000&width=800&height=800&aspect=true
+Yuca: https://gruporamos.vtexassets.com/arquivos/ids/175029-800-800?v=639154032060170000&width=800&height=800&aspect=true
+Zanahoria: https://gruporamos.vtexassets.com/arquivos/ids/175046-800-800?v=639154041045300000&width=800&height=800&aspect=true
+Malta Morena: https://gruporamos.vtexassets.com/arquivos/ids/175234-800-800?v=639154851035300000&width=800&height=800&aspect=true
+Malta India: https://gruporamos.vtexassets.com/arquivos/ids/162368-800-800?v=639096303011270000&width=800&height=800&aspect=true
+Coca Cola: https://gruporamos.vtexassets.com/arquivos/ids/160254-800-800?v=639090402155170000&width=800&height=800&aspect=true
+Vive100: https://gruporamos.vtexassets.com/arquivos/ids/177010-800-800?v=639195975237500000&width=800&height=800&aspect=true
+Gatorade: https://gruporamos.vtexassets.com/arquivos/ids/168871-800-800?v=639120712710200000&width=800&height=800&aspect=true
+Malta Tiegerbrain: https://gruporamos.vtexassets.com/arquivos/ids/168747-800-800?v=639120712136070000&width=800&height=800&aspect=true
+Dortios: https://gruporamos.vtexassets.com/arquivos/ids/160492-800-800?v=639090408886800000&width=800&height=800&aspect=true
+Lays: https://gruporamos.vtexassets.com/arquivos/ids/162898-800-800?v=639100533982030000&width=800&height=800&aspect=true
+911: https://gruporamos.vtexassets.com/arquivos/ids/166215-800-800?v=639112077712600000&width=800&height=800&aspect=true
+Kola Real: https://gruporamos.vtexassets.com/arquivos/ids/166122-800-800?v=639112077369000000&width=800&height=800&aspect=true
+Red Rock: https://gruporamos.vtexassets.com/arquivos/ids/166362-800-800?v=639112078355770000&width=800&height=800&aspect=true
+Sprite: https://gruporamos.vtexassets.com/arquivos/ids/168798-800-800?v=639120712366430000&width=800&height=800&aspect=true
+Seven Up: https://gruporamos.vtexassets.com/arquivos/ids/168910-800-800?v=639120712911670000&width=800&height=800&aspect=true
+Cerveza Presidente: https://gruporamos.vtexassets.com/arquivos/ids/160248-800-800?v=639090402113000000&width=800&height=800&aspect=true
+Cerveza One: https://imagenproductos.blob.core.windows.net/fotoproductos-550px/183450.png
+Cerveza Brahma: https://gruporamos.vtexassets.com/arquivos/ids/167853-800-800?v=639119043010870000&width=800&height=800&aspect=true
+Choco Rica: https://gruporamos.vtexassets.com/arquivos/ids/168090-800-800?v=639119916345130000&width=800&height=800&aspect=true
+Vino: https://gruporamos.vtexassets.com/arquivos/ids/174562-800-800?v=639150633008230000&width=800&height=800&aspect=true
+Ron: https://gruporamos.vtexassets.com/arquivos/ids/168805-800-800?v=639120712395970000&width=800&height=800&aspect=true
+Vodka: https://gruporamos.vtexassets.com/arquivos/ids/168913-800-800?v=639120712929500000&width=800&height=800&aspect=true
+Leche en Polvo: https://gruporamos.vtexassets.com/arquivos/ids/163083-800-800?v=639100534890200000&width=800&height=800&aspect=true
+Fresa: https://gruporamos.vtexassets.com/arquivos/ids/155727-800-800?v=639054996017400000&width=800&height=800&aspect=true
+Sandía: https://gruporamos.vtexassets.com/arquivos/ids/176001-800-800?v=639172242026000000&width=800&height=800&aspect=true
+Four Loko: https://gruporamos.vtexassets.com/arquivos/ids/165308-800-800?v=639105870102930000&width=800&height=800&aspect=true
+Melón: https://gruporamos.vtexassets.com/arquivos/ids/176052-800-800?v=639179979007330000&width=800&height=800&aspect=true
+Uva Verde: https://gruporamos.vtexassets.com/arquivos/ids/169627-800-800?v=639124023006470000&width=800&height=800&aspect=true
+Uva Normal Morada: https://gruporamos.vtexassets.com/arquivos/ids/168845-800-800?v=639120712591800000&width=800&height=800&aspect=true
+Manzana Verde: https://gruporamos.vtexassets.com/arquivos/ids/170092-800-800?v=639125721007000000&width=800&height=800&aspect=true
+Manzana Roja: https://gruporamos.vtexassets.com/arquivos/ids/181184-800-800?v=639270693024930000&width=800&height=800&aspect=true
+Manzana Amarilla: https://gruporamos.vtexassets.com/arquivos/ids/170232-800-800?v=639127236012430000&width=800&height=800&aspect=true
+Manzana Gala: https://gruporamos.vtexassets.com/arquivos/ids/179780-800-800?v=639244155006570000&width=800&height=800&aspect=true
+Manzana Fuji: https://gruporamos.vtexassets.com/arquivos/ids/170233-800-800?v=639127239008500000&width=800&height=800&aspect=true
+Mandarina: https://gruporamos.vtexassets.com/arquivos/ids/165515-800-800?v=639105939006700000&width=800&height=800&aspect=true
+Pera Verde: https://gruporamos.vtexassets.com/arquivos/ids/175999-800-800?v=639172239055800000&width=800&height=800&aspect=true
+Pera Marron: https://gruporamos.vtexassets.com/arquivos/ids/168836-800-800?v=639120712541500000&width=800&height=800&aspect=true
+Pera Roja: https://gruporamos.vtexassets.com/arquivos/ids/176477-800-800?v=639185223008970000&width=800&height=800&aspect=true
+Cheetos: https://gruporamos.vtexassets.com/arquivos/ids/169522-800-800?v=639123417174630000&width=800&height=800&aspect=true
+Hojuelitas: https://gruporamos.vtexassets.com/arquivos/ids/157727-800-800?v=639072222232770000&width=800&height=800&aspect=true
+Galletas: https://gruporamos.vtexassets.com/arquivos/ids/170372-800-800?v=639130053014170000&width=800&height=800&aspect=true
+Sazón: https://gruporamos.vtexassets.com/arquivos/ids/157505-800-800?v=639070303091200000&width=800&height=800&aspect=true
+Aderezo: https://gruporamos.vtexassets.com/arquivos/ids/167860-800-800?v=639119049094900000&width=800&height=800&aspect=true
+Sopita (Doña Gallina, Maggi para Sazónar): https://gruporamos.vtexassets.com/arquivos/ids/157497-800-800?v=639070303062030000&width=800&height=800&aspect=true
+Palomitas Instantáneas: https://gruporamos.vtexassets.com/arquivos/ids/163007-800-800?v=639100534523400000&width=800&height=800&aspect=true
+Leche Condensada: https://gruporamos.vtexassets.com/arquivos/ids/168813-800-800?v=639120712436470000&width=800&height=800&aspect=true
+Chuleta: https://gruporamos.vtexassets.com/arquivos/ids/157053-800-800?v=639065958048470000&width=800&height=800&aspect=true
+Ensure: https://gruporamos.vtexassets.com/arquivos/ids/179252-800-800?v=639233670010970000&width=800&height=800&aspect=true
+Pasta Dental: https://gruporamos.vtexassets.com/arquivos/ids/157305-800-800?v=639070302269300000&width=800&height=800&aspect=true
+Enjuague Bucal: https://gruporamos.vtexassets.com/arquivos/ids/157286-800-800?v=639070302182470000&width=800&height=800&aspect=true
+Hilo Dental: https://gruporamos.vtexassets.com/arquivos/ids/161157-800-800?v=639094585294330000&width=800&height=800&aspect=true
+Servilleta: https://gruporamos.vtexassets.com/arquivos/ids/167242-800-800?v=639116988080300000&width=800&height=800&aspect=true
+Papel Aluminio: https://gruporamos.vtexassets.com/arquivos/ids/164732-800-800?v=639105021614970000&width=800&height=800&aspect=true
+Naranja: https://gruporamos.vtexassets.com/arquivos/ids/175028-800-800?v=639154032054200000&width=800&height=800&aspect=true
+Zapote: https://gruporamos.vtexassets.com/arquivos/ids/175034-800-800?v=639154035087770000&width=800&height=800&aspect=true
+Salchichas: https://gruporamos.vtexassets.com/arquivos/ids/168857-800-800?v=639120712641770000&width=800&height=800&aspect=true
+Pan Cuadrado: https://gruporamos.vtexassets.com/arquivos/ids/165560-800-800?v=639105960121670000&width=800&height=800&aspect=true
+Atún (Tuna): https://gruporamos.vtexassets.com/arquivos/ids/165289-800-800?v=639105870030770000&width=800&height=800&aspect=true
+Bizcocho: https://gruporamos.vtexassets.com/arquivos/ids/175967-800-800?v=639168786232500000&width=800&height=800&aspect=true
+Bacalao: https://gruporamos.vtexassets.com/arquivos/ids/175055-800-800?v=639154047037870000&width=800&height=800&aspect=true
+Papa: https://gruporamos.vtexassets.com/arquivos/ids/161852-800-800?v=639096165347030000&width=800&height=800&aspect=true
+Apio: https://gruporamos.vtexassets.com/arquivos/ids/161829-800-800?v=639096165153900000&width=800&height=800&aspect=true
+Perejil: https://gruporamos.vtexassets.com/arquivos/ids/161887-800-800?v=639096165544700000&width=800&height=800&aspect=true
+
+Bolón: https://commons.wikimedia.org/wiki/File:Bolones_de_verde_mixtos.jpg (CC BY-SA 3.0, Freddy Eduardo)
+Guineo: https://commons.wikimedia.org/wiki/File:Banana-Single.jpg (CC BY-SA 3.0, Evan-Amos)
+Ajo: https://gruporamos.vtexassets.com/arquivos/ids/161919-800-800?v=639096165754200000&width=800&height=800&aspect=true
+Ajo en Pasta: https://gruporamos.vtexassets.com/arquivos/ids/159449-800-800?v=639087834804770000&width=800&height=800&aspect=true
+Coco Rallado: https://gruporamos.vtexassets.com/arquivos/ids/159420-800-800?v=639087834700470000&width=800&height=800&aspect=true
+Pan de Hamburguesa: https://gruporamos.vtexassets.com/arquivos/ids/165565-800-800?v=639105960137570000&width=800&height=800&aspect=true
+Pan: https://gruporamos.vtexassets.com/arquivos/ids/157241-800-800?v=639070299094200000&width=800&height=800&aspect=true
+Miel: https://gruporamos.vtexassets.com/arquivos/ids/159839-800-800?v=639087840061930000&width=800&height=800&aspect=true
+Panqueques: https://gruporamos.vtexassets.com/arquivos/ids/159499-800-800?v=639087834986200000&width=800&height=800&aspect=true
+Jengibre: https://gruporamos.vtexassets.com/arquivos/ids/161849-800-800?v=639096165323030000&width=800&height=800&aspect=true
+Jengibre Molido: https://gruporamos.vtexassets.com/arquivos/ids/167344-800-800?v=639117243116370000&width=800&height=800&aspect=true
+Remolacha: https://gruporamos.vtexassets.com/arquivos/ids/161834-800-800?v=639096165202130000&width=800&height=800&aspect=true
+Guisantes: https://gruporamos.vtexassets.com/arquivos/ids/166276-800-800?v=639112077967500000&width=800&height=800&aspect=true
+Chicharrón: https://gruporamos.vtexassets.com/arquivos/ids/157223-800-800?v=639070248031170000&width=800&height=800&aspect=true
+Pepino: https://gruporamos.vtexassets.com/arquivos/ids/171613-800-800?v=639137658009700000&width=800&height=800&aspect=true
+Níspero: https://gruporamos.vtexassets.com/arquivos/ids/175049-800-800?v=639154044028670000&width=800&height=800&aspect=true
+Lechoza: https://gruporamos.vtexassets.com/arquivos/ids/176002-800-800?v=639172242031600000&width=800&height=800&aspect=true
+Carambola: https://images.openai.com/static-rsc-4/Ty-LijKQAomzuK1gdZ-abCtjltHmGYoj7ak01mIOTjdElT_x5oJbsPOytJHFa2XaY9KvIGA1o96YCa8eznjcSAWuLr2D5NhWBE1O3i9pfLt2_BjCRPleL0fVGdag_ScMffQ9ughozMnSR8MgUj9zSwI_w_cecyS48R_X_l8Oz8yC4tnCilmpCutzXI4VCRGx?purpose=fullsize (OpenAI)
+Aceitunas: https://gruporamos.vtexassets.com/arquivos/ids/167676-800-800?v=639118848349500000&width=800&height=800&aspect=true
+Alcaparrado: https://gruporamos.vtexassets.com/arquivos/ids/162007-800-800?v=639096237100870000&width=800&height=800&aspect=true
+Pimiento: https://gruporamos.vtexassets.com/arquivos/ids/159655-800-800?v=639087835564200000&width=800&height=800&aspect=true
+Chinola: https://gruporamos.vtexassets.com/arquivos/ids/175622-800-800?v=639160986009430000&width=800&height=800&aspect=true
+Jagua: https://images.openai.com/static-rsc-4/OVknAjwosXkvSlwm56POXsZek8mpm7JIelhxrVhckC2PMjF7VfnCFA80y6SayCikgjpf4EtmWc6u7xhcCBWfszXmKj_iSPnoIFzJveLVwIgaXDxYXdakScvUeJXC_O637gVHYB3w5xhnTskMr-QZhsESfUr4a2bws8CJrYjV1osmwXJZh_tibABStkQuhAZW?purpose=fullsize (OpenAI)
+Crema de Leche: https://gruporamos.vtexassets.com/arquivos/ids/180336-800-800?v=639253461008970000&width=800&height=800&aspect=true
+Melocotón: https://gruporamos.vtexassets.com/arquivos/ids/161678-800-800?v=639095325084470000&width=800&height=800&aspect=true
+OpenAI: https://openai.com/ (proveedor de algunas imágenes)
+Granada: https://gruporamos.vtexassets.com/arquivos/ids/180314-800-800?v=639251073005930000&width=800&height=800&aspect=true
+Jobo: https://images.openai.com/static-rsc-4/jNMe69JmW8XtsRg5F7m8vNWNodhW5Yg3SS3tHzRHe1qYTHA69qCDdNR7-LX8-7asQ5wXc_Qsd2bdNGapKSsQbp9rTEV_M3Rqs9l9tAS0Ugl-BKTam8VvRJwDFknOKJbGmNOdssNGB-rt3O-S3aVKg00n1E3aEERYNLSXYHhk55T8Rms7HKwoy_f_Exh1EXQX?purpose=fullsize (OpenAI)
+Limoncillo: https://images.openai.com/static-rsc-4/ltn0pnaMQOMwT4xd8ktmsNeA98-wF9WXwtOHqJV0NSQdEYBkfcm6n6qqsEmmd_mK64a5tqZXe_uWJJEgnq4oaVLj4hWmIET27yuesf_OihRa1doPFZzrBbjYbxVKzHArxzBsGImVYy1t6OGE-JUHY7CkNcDh9cj3VIp8iezAsYsvnvbQ-tkT7IpfuMoJ-Cbi?purpose=inline (OpenAI)
+Ciruela: https://images.openai.com/static-rsc-4/y-6jMi_U9sfvMmHR7KxjilI4s2mMieHhpRbU6RQPj-JOcbSnvYdiBs50mLm8u9hnw6HJcf5aS7gGei-YUuR5clUw2am99jffeDAnIcQVUbs_admxSFSI13ErX5FjcYVKhkHUf9Xv5_U42X0OcvPTxouOzfXBE75zolPFAA_ii17dAvekuGzIVoeQ3Ekla81X?purpose=fullsize (OpenAI)
+Pan Integral: https://gruporamos.vtexassets.com/arquivos/ids/179580-800-800?v=639243084640430000&width=800&height=800&aspect=true
+
+
+Wikimedia Commons: https://commons.wikimedia.org/ (imágenes con licencia libre)
+Habas: https://commons.wikimedia.org/wiki/File:Broad_beans_(1).jpg — https://upload.wikimedia.org/wikipedia/commons/0/01/Broad_beans_%281%29.jpg (CC0, Fumikas Sagisavas)
+Nuez Moscada: https://commons.wikimedia.org/wiki/File:Nutmeg_seed_and_skin.JPG — https://upload.wikimedia.org/wikipedia/commons/e/e4/Nutmeg_seed_and_skin.JPG (CC BY 4.0, Sajith Erattupetta)
+Trigo: https://commons.wikimedia.org/wiki/File:Triticum_aestivum_naked_wheat_kernels.jpg — https://upload.wikimedia.org/wikipedia/commons/7/7f/Triticum_aestivum_naked_wheat_kernels.jpg (CC BY-SA 4.0, Peer Schilperoord)
+Molleja de Pollo: https://commons.wikimedia.org/wiki/File:Chicken_gizzards.jpg — https://upload.wikimedia.org/wikipedia/commons/f/fe/Chicken_gizzards.jpg (CC0, Harald the Bard)
+Jalea: https://commons.wikimedia.org/wiki/File:Comparison_of_Strawberry_Jam_and_Jelly.jpg — https://upload.wikimedia.org/wikipedia/commons/1/1d/Comparison_of_Strawberry_Jam_and_Jelly.jpg (CC0, Alabama Extension)

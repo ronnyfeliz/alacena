@@ -1,0 +1,513 @@
+{
+  "@@locale": "el",
+  "appName": "Alacena",
+  "home": "Αρχική",
+  "pantry": "Τροφοθήκη",
+  "shopping": "Αγορές",
+  "dishes": "Πιάτα",
+  "settings": "Ρυθμίσεις",
+  "addItem": "Προσθήκη είδους",
+  "emptyPantry": "Η τροφοθήκη σας είναι άδεια.",
+  "randomDish": "Τυχαίο πιάτο",
+  "available": "Υπάρχει",
+  "missing": "Λείπει",
+  "addMissing": "Προσθήκη ελλειπόντων υλικών στη λίστα",
+  "theme": "Θέμα",
+  "language": "Γλώσσα",
+  "system": "Σύστημα",
+  "light": "Φωτεινό",
+  "dark": "Σκούρο",
+  "save": "Αποθήκευση",
+  "cancel": "Ακύρωση",
+  "delete": "Διαγραφή",
+  "undo": "Αναίρεση",
+  "shareDiagnosticLog": "Κοινοποίηση αρχείου καταγραφής σφαλμάτων",
+  "bought": "Αγοράστηκε",
+  "itemName": "Όνομα",
+  "inputNameRequired": "Εισαγάγετε ένα όνομα.",
+  "inputNameMin": "Το όνομα πρέπει να έχει τουλάχιστον {min} χαρακτήρες.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Το όνομα δεν μπορεί να υπερβαίνει τους {max} χαρακτήρες.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Εισαγάγετε έγκυρο όνομα με τουλάχιστον ένα γράμμα.",
+  "inputQuantityRequired": "Εισαγάγετε ποσότητα.",
+  "inputQuantityInvalid": "Εισαγάγετε έγκυρο αριθμό, π.χ. 2 ή 2,5.",
+  "inputQuantityPositive": "Η ποσότητα πρέπει να είναι μεγαλύτερη από 0.",
+  "inputQuantityMax": "Η ποσότητα δεν μπορεί να υπερβαίνει το {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Αυτή η μονάδα επιτρέπει έως {n} δεκαδικά ψηφία.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Επιλέξτε μονάδα.",
+  "inputUnitUnsupported": "Η μονάδα {unit} δεν είναι συμβατή με αυτό το προϊόν.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Η ημερομηνία δεν μπορεί να είναι πέρα από 10 χρόνια.",
+  "inputExpiredWarning": "Αυτό το προϊόν έχει ήδη λήξει.",
+  "inputIntegerRange": "Εισαγάγετε αριθμό από {min} έως {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Μη υποστηριζόμενη μορφή. Χρησιμοποιήστε JPG, PNG ή WebP.",
+  "inputPhotoTooLarge": "Η εικόνα υπερβαίνει το μέγιστο μέγεθος των {max} MB.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Δεν ήταν δυνατή η ανάγνωση της εικόνας. Επιλέξτε άλλη.",
+  "inputReviewFields": "Ελέγξτε τα επισημασμένα πεδία.",
+  "duplicateTitle": "Υπάρχει ήδη προϊόν με την ίδια συσκευασία.",
+  "duplicateSum": "Προσθήκη στο υπάρχον",
+  "duplicateSeparate": "Δημιουργία ξεχωριστά",
+  "openSettings": "Άνοιγμα ρυθμίσεων",
+  "inputPhotoPermission": "Η άδεια είναι απενεργοποιημένη. Επιτρέψτε την πρόσβαση από τις ρυθμίσεις.",
+  "category": "Κατηγορία",
+  "quantity": "Ποσότητα",
+  "location": "Τοποθεσία",
+  "faq": "Συχνές ερωτήσεις",
+  "terms": "Όροι και προϋποθέσεις",
+  "privacy": "Πολιτική απορρήτου",
+  "aboutAlacena": "Σχετικά με το Alacena",
+  "aboutInnovatech": "Σχετικά με την Innovatech",
+  "noRecipes": "Δεν υπάρχουν πιάτα για αυτή την ώρα.",
+  "freeOffline": "Δωρεάν, χωρίς διαφημίσεις και λειτουργεί εκτός σύνδεσης.",
+  "homeSummary": "Η κουζίνα σου, οργανωμένη όπως θέλεις. {count} είδη στο σπίτι.",
+  "pantryDescription": "Δες και οργάνωσε τα τρόφιμά σου.",
+  "shoppingDescription": "Σημείωσε όσα χρειάζεσαι και πρόσθεσέ τα στο ντουλάπι.",
+  "dishIdeasDescription": "Δομινικανές ιδέες με όσα έχεις στο σπίτι.",
+  "informationDescription": "Πληροφορίες, βοήθεια και όροι.",
+  "quickRegistration": "Γρήγορη καταχώριση",
+  "unitOptional": "Μονάδα",
+  "chooseGallery": "Επιλογή από τη συλλογή",
+  "takePhoto": "Λήψη φωτογραφίας",
+  "addPhoto": "Προσθήκη φωτογραφίας",
+  "addPhotoOptional": "Προσθήκη φωτογραφίας (προαιρετικό)",
+  "photoSelected": "Επιλέχθηκε φωτογραφία",
+  "expirationDate": "Λήγει στις {date}",
+  "addExpirationOptional": "Προσθήκη ημερομηνίας λήξης (προαιρετικό)",
+  "emptyShopping": "Η λίστα αγορών είναι κενή.",
+  "assumedBasicsTitle": "Βασικά υλικά που θεωρούνται διαθέσιμα",
+  "assumedBasicsDescription": "Τα ενεργοποιημένα υλικά θεωρούνται διαθέσιμα στις προτάσεις, ακόμη κι αν δεν έχουν καταχωριστεί στο ντουλάπι.",
+  "dishTimeDescription": "Με βάση τα υλικά και την ώρα της ημέρας",
+  "onlyOneMissing": "Λείπει μόνο 1 υλικό",
+  "matchPercentage": "{percent}% αντιστοιχία",
+  "optionalIngredient": "Προαιρετικό",
+  "expirationNotificationTitle": "Alacena: έλεγξε τα τρόφιμά σου",
+  "expirationNotificationBody": "Το {name} λήγει σήμερα.",
+  "expirationChannelName": "Υπενθυμίσεις λήξης",
+  "expirationChannelDescription": "Τοπικές υπενθυμίσεις για ημερομηνίες λήξης τροφίμων.",
+  "loadingFailed": "{error, select, other{}}Δεν ήταν δυνατή η φόρτωση αυτών των πληροφοριών. Δοκιμάστε ξανά.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Τρόφιμα",
+  "categoryMeat": "Κρέας",
+  "categoryDairy": "Γαλακτοκομικά",
+  "categoryGrains": "Δημητριακά",
+  "categorySpices": "Μπαχαρικά",
+  "categoryCondiments": "Καρυκεύματα",
+  "categoryBeverages": "Ποτά",
+  "categoryCleaning": "Καθαριστικά",
+  "categoryOther": "Άλλα",
+  "backupCopy": "Επαναφορά αντιγράφου\nΗμερομηνία: [%date%] - Σχήμα: [%schema%] - [%photoSummary%] Αυτό θα αντικαταστήσει τα τρέχοντα δεδομένα της Alacena. Αν αποτύχει ο τελικός έλεγχος, θα επαναφερθεί η προηγούμενη βάση δεδομένων αν είναι δυνατόν.\nΦωτογραφίες που περιλαμβάνονται: [%count%].\nΑυτό το παλαιότερο αντίγραφο δεν περιέχει φωτογραφίες.\nΑντίγραφα ασφαλείας\nΤα αντίγραφα δημιουργούνται και αποθηκεύονται τοπικά. Το αυτόματο αντίγραφο διατηρείται στον ιδιωτικό χώρο της εφαρμογής· εξαγάγετέ το για αποθήκευση εκτός συσκευής. Το Android αποφασίζει πότε εκτελούνται οι αυτόματες εργασίες.\nΑυτόματο αντίγραφο\nΤελευταίο αυτόματο αντίγραφο\nΣφάλμα: [%error%]\nΔεν έχει ολοκληρωθεί ακόμα αυτόματο αντίγραφο ασφαλείας.\nΣυχνότητα\nΚαθημερινά\nΕβδομαδιαία\nΑυτόματα αντίγραφα προς διατήρηση\nΔημιουργία και εξαγωγή αντιγράφου\nΕπαναφορά αντιγράφου\nΤα αντίγραφα περιλαμβάνουν τη βάση δεδομένων και τις αποθηκευμένες φωτογραφίες. Διατηρούνται αυτόματα αντίγραφα έως το επιλεγμένο όριο, μαζί με έως πέντε χειροκίνητες εξαγωγές. Η απεγκατάσταση ενδέχεται να διαγράψει όλα τα τοπικά αντίγραφα.\nΤο αρχείο δεν είναι έγκυρο ή υπερβαίνει τα 64 MB.\nΔεν ήταν δυνατό το άνοιγμα του επιλογέα αρχείων: [%error%]\nΔεν ήταν δυνατή η ανάγνωση του αρχείου: [%error%]\nΤο αντίγραφο ασφαλείας δεν είναι έγκυρο: [%error%]\nΔεν ήταν δυνατή η επαναφορά του αντιγράφου: [%error%]\nΤο αντίγραφο ασφαλείας επαναφέρθηκε επιτυχώς.\nΔεν ήταν δυνατή η δημιουργία αντιγράφου: [%error%]\nΤο αντίγραφο δημιουργήθηκε. Φυλάξτε το σε ασφαλές μέρος.\nΔεν ήταν δυνατή η ενημέρωση του αυτόματου προγράμματος: [%error%]\nΕπαναφορά\nΑντίγραφο Alacena",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Δεν ήταν δυνατή η φόρτωση ρυθμίσεων ήχου.\nΗχητικά εφέ\nΑποτυχία αποθήκευσης: [%error%]\nΈνταση εφέ",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Αναπτύχθηκε από την Innovatech\nΕπίσημο λογότυπο Alacena\nΝομικές πληροφορίες\nΧρήση τεχνητής νοημοσύνης\nΣυντελεστές\nΆδειες ανοιχτού κώδικα\nΠροβολή περιλαμβανόμενων αδειών\nΔείτε τις άδειες των Flutter, Dart και των εξαρτήσεων της Alacena.\nΕμφάνιση αδειών\nΈκδοση 1.0.0 - Αναπτύχθηκε από την Innovatech\nΣε περίπτωση ασυμφωνίας υπερισχύει η ισπανική έκδοση.\nΔιαβάστε την πλήρη έκδοση στον ιστό\nΕυχαριστίες και πηγές",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Τι είναι η Alacena\nΗ Alacena είναι μια δωρεάν εφαρμογή εκτός σύνδεσης, χωρίς διαφημίσεις, για την οργάνωση του ντουλαπιού, των αγορών και των δομινικανών πιάτων από τη συσκευή σας.\nΣτόχος\nΝα βοηθά τις οικογένειες να παρακολουθούν τι διαθέτουν, να μειώνουν τη σπατάλη και να προγραμματίζουν εύκολα αγορές και γεύματα.\nΚύριες λειτουργίες\nΑπόθεμα ντουλαπιού, λίστα αγορών, ιστορικό, συνταγές/πιάτα, τοπικές ειδοποιήσεις, τοπικά αντίγραφα ασφαλείας και ρυθμίσεις γλώσσας, εμφάνισης και ήχων.\nΟφέλη\nΤα δεδομένα σας παραμένουν στη συσκευή, λειτουργεί χωρίς διαδίκτυο και σας βοηθά να αποφασίζετε γρήγορα τι να αγοράσετε ή να μαγειρέψετε.\nΈκδοση\nΈκδοση 1.0.0 - Αναπτύχθηκε από την Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Ποιοι είμαστε\nΗ Innovatech αναπτύσσει εφαρμογές, πλατφόρμες και ψηφιακές λύσεις από το Baní, Peravia, Δομινικανή Δημοκρατία.\nΑποστολή\nΝα δημιουργούμε χρήσιμες, προσβάσιμες και αξιόπιστες ψηφιακές λύσεις που διευκολύνουν τις καθημερινές εργασίες.\nΌραμα\nΝα φέρουμε την τεχνολογία πιο κοντά σε περισσότερους ανθρώπους μέσα από απλά προϊόντα προσαρμοσμένα στις ανάγκες τους.\nΥπηρεσίες\nΑνάπτυξη λογισμικού, εφαρμογές κινητών, διαδικτυακές πλατφόρμες και ψηφιακές λύσεις.\nΕπικοινωνία\nEmail: innovatech.1801@gmail.com | Ιστότοπος: https://innovatech1801.netlify.app/\nΕκδόσεις και υποστήριξη\nΕπισκεφθείτε τον επίσημο ιστότοπο για εκδόσεις, υποστήριξη και κανάλια επικοινωνίας. Η συνδεδεμένη εμπορική άδεια αποτελεί άτυπη εμπορική αναγνώριση και δεν συνιστά κρατική άδεια ούτε εμπορικό μητρώο.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Επίσημος ιστότοπος\nΠολιτική απορρήτου\nΌροι χρήσης\nΝομική σημείωση\nΕμπορική άδεια (άτυπη ταυτοποίηση)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Σημείωση",
+  "noteOptional": "Προαιρετικό",
+  "noteSemanticLabel": "Σημείωση, προαιρετικό",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Η σημείωση δεν μπορεί να υπερβαίνει τους {max} χαρακτήρες.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Επεξεργασία στοιχείου",
+  "shareShoppingList": "Κοινοποίηση λίστας αγορών",
+  "quickAddWithNote": "Προσθήκη με σημείωση",
+  "addNote": "Προσθήκη σημείωσης",
+  "faqCopy": "Πώς προσθέτω προϊόντα;\nΑπό το Ντουλάπι πατήστε Προσθήκη και συμπληρώστε όνομα, κατηγορία, ποσότητα και μονάδα.\nΠώς καταχωρώ αγορές;\nΑπό τις Αγορές σημειώστε τα αγορασμένα είδη ή χρησιμοποιήστε το ιστορικό αγορών.\nΠώς δημιουργώ κατηγορίες;\nΚατά τη δημιουργία ή επεξεργασία προϊόντος επιλέξτε τη διαθέσιμη κατηγορία που ταιριάζει καλύτερα.\nΠώς μετακινώ προϊόντα;\nΕπεξεργαστείτε το προϊόν και ενημερώστε τοποθεσία/ποσότητα ή δείτε τις Κινήσεις στο Ντουλάπι.\nΠώς επαναφέρω δεδομένα;\nΜεταβείτε στις Ρυθμίσεις > Αντίγραφα ασφαλείας και επιλέξτε Επαναφορά αντιγράφου για αρχείο .alacena.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Διαχείριση αποθέματος\nΗ Alacena αποθηκεύει το απόθεμα, τις αγορές και τις σημειώσεις σας τοπικά για τη διαχείριση του ντουλαπιού.\nΑποθηκευμένα δεδομένα\nΗ εφαρμογή μπορεί να αποθηκεύει στη συσκευή ονόματα προϊόντων, ποσότητες, κατηγορίες, φωτογραφίες, σημειώσεις και ρυθμίσεις.\nΑντίγραφα ασφαλείας\nΜπορείτε να δημιουργείτε τοπικά αντίγραφα .alacena. Αποστέλλονται εκτός συσκευής μόνο αν επιλέξετε εξαγωγή.\nΣυγχρονισμός\nΔεν υπάρχει αυτόματος συγχρονισμός ή αποστολή δεδομένων σε διακομιστές της Innovatech σε αυτή την έκδοση.\nΙστότοπος & υποστήριξη Innovatech\nΑν επικοινωνήσετε με την Innovatech μέσω ιστού/email, ισχύει η πολιτική απορρήτου του αντίστοιχου καναλιού.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Χρήση εφαρμογής\nΗ Alacena παρέχεται για προσωπική/τοπική διαχείριση αποθέματος, αγορών και συνταγών με νόμιμο και υπεύθυνο τρόπο.\nΤοπική αποθήκευση\nΤα δεδομένα αποθηκεύονται τοπικά στη συσκευή σας. Είστε υπεύθυνοι για την προστασία της συσκευής και των εξαγόμενων αντιγράφων.\nΣυγχρονισμός\nΗ τρέχουσα έκδοση δεν συγχρονίζει δεδομένα στο cloud ούτε μεταδίδει αυτόματα το απόθεμά σας.\nΕυθύνη δεδομένων\nΕλέγχετε πάντα ημερομηνίες λήξης, αλλεργίες, κατάσταση τροφίμων και ασφάλεια πριν την κατανάλωση ή παρασκευή.\nΠνευματική ιδιοκτησία και αλλαγές\nΤο εμπορικό σήμα, ο σχεδιασμός και το λογισμικό Alacena ανήκουν στην Innovatech ή στους δικαιοπαρόχους της. Η Innovatech μπορεί να ενημερώνει την εφαρμογή και αυτούς τους όρους.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Η Alacena δεν εκτελεί μοντέλα τεχνητής νοημοσύνης ούτε αποστέλλει δεδομένα αποθέματος σε υπηρεσίες AI. Οι προτάσεις πιάτων υπολογίζονται τοπικά συγκρίνοντας τα διαθέσιμα υλικά με την ώρα της ημέρας.\nΚατά την ανάπτυξη χρησιμοποιήθηκαν εργαλεία AI για υποστήριξη προγραμματισμού και συγγραφής. Η Innovatech παραμένει υπεύθυνη για τον έλεγχο του λογισμικού και του δημοσιευμένου περιεχομένου. Οι συνταγές είναι ενημερωτικές· ελέγχετε υλικά, αλλεργίες, ημερομηνίες λήξης και ασφαλή προετοιμασία.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Δεν ήταν δυνατό το άνοιγμα του συνδέσμου: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Ειδοποιήσεις",
+  "noPendingNotifications": "Δεν υπάρχουν εκκρεμείς ειδοποιήσεις λήξης.",
+  "expiredDate": "Έληξε {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Συχνότητα αυτόματων αντιγράφων",
+  "backupNever": "Ποτέ",
+  "backupDaily": "Καθημερινά",
+  "backupWeekly": "Εβδομαδιαία",
+  "backupMonthly": "Μηνιαία",
+  "backupEveryThreeMonths": "Κάθε 3 μήνες",
+  "backupEveryNDays": "Κάθε {days} ημέρες",
+  "backupCustomDays": "Ημέρες μεταξύ αντιγράφων",
+  "backupLast": "Τελευταίο αντίγραφο",
+  "backupNext": "Επόμενο αντίγραφο",
+  "retry": "Δοκιμή ξανά",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Περιγραφή",
+  "dishIngredientsTitle": "Υλικά",
+  "dishRecipeTitle": "Συνταγή",
+  "locrioVariantsTitle": "Παραλλαγές Locrio",
+  "baseRecipeTitle": "Βασική συνταγή",
+  "relatedRecipesTitle": "Σχετικές συνταγές",
+  "variantLabel": "Παραλλαγή",
+  "backupCustomRange": "Εισάγετε αριθμό από 1 έως 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "Όταν συμπληρωθεί το όριο, το παλαιότερο αυτόματο αντίγραφο θα διαγράφεται αυτόματα.",
+  "backupRetentionDeleteConfirm": "Υπάρχουν {count} έγκυρα αυτόματα αντίγραφα πάνω από το νέο όριο. Διαγραφή των {count} παλαιότερων; Οι χειροκίνητες εξαγωγές και τα αντίγραφα ασφαλείας πριν από επαναφορά δεν επηρεάζονται.",
+  "backupRetentionEvent": "Το αντίγραφο από {date} διαγράφηκε λόγω του ορίου των {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Κοινοποίηση συνταγής",
+  "purchaseHistory": "Ιστορικό αγορών",
+  "purchaseHistoryEmpty": "Δεν υπάρχουν ακόμη αγορές στο ιστορικό.",
+  "purchaseReversalPrompt": "Θέλετε να αναιρέσετε αυτή την αγορά και να προσθέσετε ξανά το προϊόν στη λίστα;",
+  "purchaseReversalConflict": "Δεν είναι δυνατή η αναίρεση: το απόθεμα άλλαξε μετά την αγορά. Δεν άλλαξαν δεδομένα.",
+  "purchaseReversalSuccess": "Η αγορά αναιρέθηκε και το προϊόν επέστρεψε στη λίστα.",
+  "deletePurchasePrompt": "Θέλετε να διαγράψετε αυτή την καταχώριση αγοράς;",
+  "newRecipe": "Νέα συνταγή",
+  "recipeNameSemantic": "Όνομα συνταγής, υποχρεωτικό",
+  "recipeDescriptionLimit": "Έως 500 χαρακτήρες",
+  "recipeMealTypes": "Ώρα γεύματος",
+  "recipeServings": "Μερίδες",
+  "recipePrepTime": "Προετοιμασία (λεπτά)",
+  "recipeCookTime": "Μαγείρεμα (λεπτά)",
+  "recipeDifficulty": "Δυσκολία",
+  "recipeEasy": "Εύκολη",
+  "recipeMedium": "Μέτρια",
+  "recipeHard": "Δύσκολη",
+  "favoriteRecipe": "Αγαπημένη",
+  "recipeFindIngredient": "Εύρεση υλικού",
+  "recipeIngredientQuantity": "Ποσότητα",
+  "recipeAtTaste": "Κατά βούληση",
+  "recipeStepLimit": "Κάθε βήμα πρέπει να έχει 1–500 χαρακτήρες.",
+  "recipeNoteLimit": "Έως 1000 χαρακτήρες",
+  "recipeBreakfast": "Πρωινό",
+  "recipeLunch": "Μεσημεριανό",
+  "recipeDinner": "Δείπνο",
+  "recipeAnytime": "Οποιαδήποτε ώρα",
+  "recipeDraftQuestion": "Βρέθηκε αποθηκευμένο πρόχειρο. Συνέχιση επεξεργασίας;",
+  "recipeContinueDraft": "Συνέχιση επεξεργασίας",
+  "recipeDiscardDraft": "Απόρριψη πρόχειρου",
+  "recipeDiscardChanges": "Απόρριψη αλλαγών;",
+  "recipeSimilarPrompt": "Μήπως εννοούσατε «{name}»;",
+  "recipeNameDuplicatePrompt": "Έχετε ήδη συνταγή με αυτό το όνομα. Αποθήκευση ούτως ή άλλως;",
+  "recipeSaveFailed": "Δεν ήταν δυνατή η αποθήκευση της συνταγής. Δοκιμάστε ξανά.",
+  "recipeLoadFailed": "Δεν ήταν δυνατή η φόρτωση της συνταγής.",
+  "recipeIngredientLimit": "Μέγιστο 60 υλικά.",
+  "moveUp": "Μετακίνηση πάνω",
+  "moveDown": "Μετακίνηση κάτω",
+  "recipeAliases": "Εναλλακτικές ονομασίες, χωρισμένες με κόμμα",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Η συνταγή αποθηκεύτηκε.",
+  "recipeDraftTitle": "Πρόχειρο συνταγής",
+  "recipeCreateIngredient": "Δημιουργία υλικού",
+  "recipeDefaultUnit": "Προεπιλεγμένη μονάδα",
+  "recipeNameDuplicate": "Αυτό το όνομα συνταγής υπάρχει ήδη",
+  "recipeAddIngredient": "Προσθήκη υλικού",
+  "recipeAddStep": "Προσθήκη βήματος",
+  "recipeUnsavedQuestion": "Οι αλλαγές σας θα αποθηκευτούν ως τοπικό πρόχειρο.",
+  "recipeEdit": "Επεξεργασία συνταγής",
+  "favoritesOnly": "Μόνο αγαπημένα",
+  "noFavoriteDishes": "Δεν έχετε ακόμα αγαπημένα πιάτα.",
+  "allFilter": "Όλα",
+  "breakfastFilter": "Πρωινό",
+  "lunchFilter": "Μεσημεριανό",
+  "snackFilter": "Σνακ",
+  "dinnerFilter": "Δείπνο",
+  "drinksFilter": "Ποτά",
+  "dessertsFilter": "Επιδόρπια",
+  "snacksFilter": "Ορεκτικά",
+  "close": "Κλείσιμο",
+  "edit": "Επεξεργασία",
+  "expirationLabel": "Ημερομηνία λήξης",
+  "pantrySingleProduct": "1 καταχωρημένο προϊόν",
+  "pantryMultipleProducts": "{count} καταχωρημένα προϊόντα",
+  "pantryFilteredCount": "Εμφάνιση {shown} από {total}",
+  "pantrySearchHint": "Αναζήτηση ανά όνομα, κατηγορία, θέση ή σημείωση",
+  "clearSearch": "Εκκαθάριση αναζήτησης",
+  "filtersLabel": "Φίλτρα",
+  "clearFilters": "Εκκαθάριση φίλτρων",
+  "filterExpired": "Ληγμένα",
+  "filterExpiringSoon": "Λήγουν σύντομα",
+  "filterNoExpiration": "Χωρίς λήξη",
+  "quantityAvailable": "Διαθέσιμο (> 1)",
+  "quantityLow": "Χαμηλό απόθεμα (≤ 1)",
+  "quantityOut": "Εξαντλημένο",
+  "noFilterResults": "Κανένα προϊόν δεν ταιριάζει με τα τρέχοντα φίλτρα.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Προβολή φωτογραφίας",
+  "zoomReset": "Επαναφορά ζουμ",
+  "imageLoadFailed": "Δεν ήταν δυνατή η φόρτωση της εικόνας.",
+  "recommendedDrinkTitle": "Προτεινόμενο ποτό",
+  "recommendedDishTitle": "Προτεινόμενο πιάτο",
+  "pairingReasonCitrusSavory": "Η δροσερή οξύτητα εσπεριδοειδών ισορροπεί πλούσια και τηγανητά πιάτα.",
+  "pairingReasonCitrusSeafood": "Οι νότες εσπεριδοειδών αναδεικνύουν τη φρεσκάδα ψαριών και θαλασσινών.",
+  "pairingReasonWarmBreakfast": "Οι ζεστές καβουρδισμένες νότες ταιριάζουν φυσικά με πρωινό και σνακ.",
+  "pairingReasonWarmDessert": "Η ζεστή και κρεμώδης υφή δένει αρμονικά με παραδοσιακά επιδόρπια.",
+  "pairingReasonHerbalLight": "Οι βοτανικές και ελαφριές νότες συνοδεύουν όμορφα ελαφριά γεύματα και σούπες.",
+  "pairingReasonSmoothieSavory": "Η κρεμώδης φρουτώδης γλύκα κάνει ευχάριστη αντίθεση με αλμυρά σνακ.",
+  "pairingReasonEarthyBalanced": "Προσφέρει φυσική φρεσκάδα και απαλή ισορροπία σε καθημερινά γεύματα.",
+  "pairingReasonFestiveRoast": "Οι πικάντικες νότες απογειώνουν παραδοσιακά γλυκά και ψητά κρέατα.",
+  "pairingReasonGeneral": "Δροσιστικός και ισορροπημένος συνδυασμός για αυτό το πιάτο.",
+  "recipeMinutesShort": "{minutes} λεπτά",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Ιδανικό πιάτο",
+  "idealDishSubtitle": "Καλύτερη αντιστοιχία με το ντουλάπι σας",
+  "randomDishTitle": "Τυχαίο πιάτο",
+  "randomDishSubtitle": "Αφήστε μια τυχαία επιλογή να σας εκπλήξει",
+  "toastMarkedBought": "Σημειώθηκε ως αγορασμένο",
+  "toastShoppingDeleted": "Το είδος διαγράφηκε",
+  "toastPantryAdded": "Προστέθηκε στο ντουλάπι",
+  "toastPantryDeleted": "Αφαιρέθηκε από το ντουλάπι",
+  "toastChangesSaved": "Οι αλλαγές αποθηκεύτηκαν",
+  "toastShoppingAdded": "Προστέθηκε στη λίστα αγορών",
+  "toastIngredientsAdded": "Τα υλικά προστέθηκαν στη λίστα αγορών",
+  "toastMarkedOutOfStock": "Σημειώθηκε ως εξαντλημένο",
+  "toastRecipeDeleted": "Η συνταγή διαγράφηκε",
+  "toastActionFailed": "Δεν ήταν δυνατή η ολοκλήρωση της ενέργειας",
+  "contextViewDetails": "Προβολή λεπτομερειών",
+  "contextEditInfo": "Επεξεργασία πληροφοριών",
+  "contextEditQuantity": "Επεξεργασία ποσότητας",
+  "contextUpdateInfo": "Ενημέρωση πληροφοριών",
+  "contextMarkOutOfStock": "Σήμανση ως εξαντλημένο",
+  "contextMarkBought": "Σήμανση ως αγορασμένο",
+  "contextAddToShopping": "Προσθήκη στη λίστα αγορών",
+  "contextAddToPantry": "Προσθήκη στο ντουλάπι",
+  "contextViewRecipe": "Προβολή πλήρους συνταγής",
+  "contextAddFavorite": "Προσθήκη στα αγαπημένα",
+  "contextRemoveFavorite": "Αφαίρεση από αγαπημένα",
+  "contextAddIngredientsToShopping": "Προσθήκη υλικών στη λίστα",
+  "contextShare": "Κοινοποίηση",
+  "contextViewInfo": "Προβολή πληροφοριών",
+  "variantsTitle": "Παραλλαγές",
+  "shoppingSearchHint": "Αναζήτηση ανά όνομα, κατηγορία, μονάδα ή σημείωση",
+  "filterPending": "Εκκρεμή",
+  "filterBought": "Αγορασμένα",
+  "filterToday": "Σήμερα",
+  "filterLast7Days": "Τελευταίες 7 ημέρες",
+  "filterOlder": "Παλαιότερα",
+  "noShoppingFilterResults": "Κανένα είδος δεν ταιριάζει με την αναζήτηση ή τα φίλτρα.",
+  "shoppingSingleItem": "1 είδος στη λίστα",
+  "shoppingMultipleItems": "{count} είδη στη λίστα",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Γενικές ρυθμίσεις",
+  "legalAndSupport": "Νομικά & υποστήριξη",
+  "appliancesTitle": "Συσκευές κουζίνας",
+  "appliancesDescription": "Διαχειριστείτε τις συσκευές κουζίνας σας για εξατομικευμένες ιδέες συνταγών.",
+  "soundsTitle": "Ήχοι",
+  "creditsTitle": "Συντελεστές",
+  "legalHubTitle": "Νομικό κέντρο και συντελεστές",
+  "openSourceLicensesTitle": "Άδειες ανοιχτού κώδικα",
+  "usageGuideTitle": "Οδηγός χρήσης",
+  "contactSupportTitle": "Επικοινωνία και υποστήριξη",
+  "backupsTitle": "Αντίγραφα ασφαλείας",
+  "innovatechTermsTitle": "Όροι Innovatech",
+  "innovatechPrivacyTitle": "Απόρρητο Innovatech",
+  "deviceDataPrivacyNote": "Τα δεδομένα σας παραμένουν στη συσκευή. Μπορείτε να εξαγάγετε τη βάση δεδομένων και τις συσχετισμένες φωτογραφίες.",
+  "searchFoodHint": "Αναζήτηση τροφίμου...",
+  "withPhotoFilter": "Με φωτογραφία",
+  "missingFirstSort": "Πρώτα όσα λείπουν",
+  "noResultsLabel": "Χωρίς αποτελέσματα",
+  "selectOptionLabel": "Επιλογή στοιχείου",
+  "searchOptionHint": "Αναζήτηση επιλογής..."
+}

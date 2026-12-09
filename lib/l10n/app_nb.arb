@@ -1,0 +1,513 @@
+{
+  "@@locale": "nb",
+  "appName": "Alacena",
+  "home": "Hjem",
+  "pantry": "Matbod",
+  "shopping": "Handleliste",
+  "dishes": "Retter",
+  "settings": "Innstillinger",
+  "addItem": "Legg til vare",
+  "emptyPantry": "Matboden er tom.",
+  "randomDish": "Tilfeldig rett",
+  "available": "Har",
+  "missing": "Mangler",
+  "addMissing": "Legg manglende ingredienser til listen",
+  "theme": "Tema",
+  "language": "Språk",
+  "system": "Systemvarsler",
+  "light": "Lys",
+  "dark": "Mørk",
+  "save": "Lagre",
+  "cancel": "Avbryt",
+  "delete": "Slett",
+  "undo": "Angre",
+  "shareDiagnosticLog": "Del feillogg",
+  "bought": "Kjøpt",
+  "itemName": "Navn",
+  "inputNameRequired": "Skriv inn et navn.",
+  "inputNameMin": "Navnet må inneholde minst {min} tegn.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Navnet kan ikke være lengre enn {max} tegn.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Skriv inn et gyldig navn med minst én bokstav.",
+  "inputQuantityRequired": "Skriv inn en mengde.",
+  "inputQuantityInvalid": "Skriv inn et gyldig tall, for eksempel 2 eller 2,5.",
+  "inputQuantityPositive": "Mengden må være større enn 0.",
+  "inputQuantityMax": "Mengden kan ikke overstige {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Denne enheten tillater maksimalt {n} desimaler.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Velg en enhet.",
+  "inputUnitUnsupported": "Enheten {unit} passer ikke for dette produktet.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Datoen kan ikke være mer enn 10 år fram i tid.",
+  "inputExpiredWarning": "Dette produktet har allerede gått ut på dato.",
+  "inputIntegerRange": "Skriv inn et tall mellom {min} og {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Formatet støttes ikke. Bruk JPG, PNG eller WebP.",
+  "inputPhotoTooLarge": "Bildet overskrider maksimal størrelse på {max} MB.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Bildet kunne ikke leses. Velg et annet.",
+  "inputReviewFields": "Kontroller de markerte feltene.",
+  "duplicateTitle": "Et produkt med samme pakning finnes allerede.",
+  "duplicateSum": "Legg til eksisterende",
+  "duplicateSeparate": "Opprett separat",
+  "openSettings": "Åpne innstillinger",
+  "inputPhotoPermission": "Tillatelsen er deaktivert. Åpne innstillingene for å tillate tilgang.",
+  "category": "Kategori",
+  "quantity": "Mengde",
+  "location": "Plassering",
+  "faq": "Vanlige spørsmål",
+  "terms": "Vilkår og betingelser",
+  "privacy": "Personvernerklæring",
+  "aboutAlacena": "Om Alacena",
+  "aboutInnovatech": "Om Innovatech",
+  "noRecipes": "Ingen retter for dette tidspunktet.",
+  "freeOffline": "Gratis, reklamefri og fungerer offline.",
+  "homeSummary": "Kjøkkenet organisert på din måte. {count} varer hjemme.",
+  "pantryDescription": "Se gjennom og organiser matvarene dine.",
+  "shoppingDescription": "Skriv ned det du trenger, og legg det til i matskapet.",
+  "dishIdeasDescription": "Dominikanske ideer med det du har hjemme.",
+  "informationDescription": "Informasjon, hjelp og vilkår.",
+  "quickRegistration": "Hurtigregistrering",
+  "unitOptional": "Enhet",
+  "chooseGallery": "Velg fra galleri",
+  "takePhoto": "Ta bilde",
+  "addPhoto": "Legg til bilde",
+  "addPhotoOptional": "Legg til bilde (valgfritt)",
+  "photoSelected": "Bilde valgt",
+  "expirationDate": "Utløper {date}",
+  "addExpirationOptional": "Legg til utløpsdato (valgfritt)",
+  "emptyShopping": "Handlelisten er tom.",
+  "assumedBasicsTitle": "Antatte basisvarer",
+  "assumedBasicsDescription": "Aktiverte ingredienser regnes som tilgjengelige i rettforslag, selv om de ikke er registrert i matskapet.",
+  "dishTimeDescription": "Basert på ingrediensene dine og tidspunktet på dagen",
+  "onlyOneMissing": "Jeg mangler bare én ingrediens",
+  "matchPercentage": "{percent}% treff",
+  "optionalIngredient": "Valgfri",
+  "expirationNotificationTitle": "Alacena: sjekk matvarene dine",
+  "expirationNotificationBody": "{name} utløper i dag.",
+  "expirationChannelName": "Utløpspåminnelser",
+  "expirationChannelDescription": "Lokale påminnelser om matvarers utløpsdatoer.",
+  "loadingFailed": "{error, select, other{}}Kunne ikke laste inn informasjonen. Prøv igjen.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Dagligvarer",
+  "categoryMeat": "Kjøtt",
+  "categoryDairy": "Meieriprodukter",
+  "categoryGrains": "Korn",
+  "categorySpices": "Krydder",
+  "categoryCondiments": "Krydderblandinger",
+  "categoryBeverages": "Drikkevarer",
+  "categoryCleaning": "Rengjøring",
+  "categoryOther": "Annet",
+  "backupCopy": "Gjenopprett sikkerhetskopi\nDato: [%date%] - Skjema: [%schema%] - [%photoSummary%] Dette erstatter nåværende data i Alacena. Hvis sluttkontrollen mislykkes, gjenopprettes den forrige databasen om mulig.\nInkluderte bilder: [%count%].\nDenne eldre sikkerhetskopien inneholder ikke bilder.\nSikkerhetskopier\nSikkerhetskopier opprettes og lagres lokalt. Automatiske sikkerhetskopier ligger i appens private lagring; eksporter en fil for å lagre den utenfor enheten. Android styrer når automatiske oppgaver kjøres.\nAutomatisk sikkerhetskopi\nSiste automatiske sikkerhetskopi\nFeil: [%error%]\nIngen automatisk sikkerhetskopi er fullført ennå.\nFrekvens\nDaglig\nUkentlig\nAutomatiske kopier å beholde\nOpprett og eksporter sikkerhetskopi\nGjenopprett en sikkerhetskopi\nSikkerhetskopier inkluderer databasen og lagrede bilder. Automatiske kopier beholdes opptil valgt grense, sammen med opptil fem manuelle eksporter. Avinstallasjon kan slette alle lokale kopier.\nFilen er ugyldig eller større enn 64 MB.\nKunne ikke åpne filvelger: [%error%]\nKunne ikke lese filen: [%error%]\nSikkerhetskopien er ugyldig: [%error%]\nKunne ikke gjenopprette sikkerhetskopien: [%error%]\nSikkerhetskopi gjenopprettet.\nKunne ikke opprette sikkerhetskopi: [%error%]\nSikkerhetskopi opprettet. Lagre den på et trygt sted.\nKunne ikke oppdatere automatisk tidsplan: [%error%]\nGjenopprett\nAlacena-sikkerhetskopi",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Kunne ikke laste inn lydinnstillinger.\nLydeffekter\nKunne ikke lagre: [%error%]\nEffektvolum",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Utviklet av Innovatech\nOffisiell Alacena-logo\nJuridisk informasjon\nBruk av kunstig intelligens\nAnerkjennelser\nÅpen kildekode-lisenser\nVis inkluderte lisenser\nSe lisensene for Flutter, Dart og avhengighetene som følger med Alacena.\nVis lisenser\nVersjon 1.0.0 - Utviklet av Innovatech\nVed uoverensstemmelse gjelder den spanske versjonen.\nLes fullversjonen på nettet\nKreditter og kilder",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Hva er Alacena\nAlacena er en gratis, reklamefri offline-app for å organisere spiskammeret, handlelisten og dominikanske retter på enheten din.\nFormål\nHjelpe familier med å holde oversikt over hva de har, redusere matsvinn og enkelt planlegge innkjøp og måltider.\nHovedfunksjoner\nSpiskammerbeholdning, handleliste, historikk, oppskrifter og retter, lokale varsler, lokale sikkerhetskopier samt innstillinger for språk, utseende og lyd.\nFordeler\nDataene dine blir på enheten, appen virker uten internett og hjelper deg å raskt velge hva du skal kjøpe eller lage.\nVersjon\nVersjon 1.0.0 - Utviklet av Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Hvem vi er\nInnovatech utvikler apper, plattformer og digitale løsninger fra Baní, Peravia, Den dominikanske republikk.\nMisjon\nSkape nyttige, tilgjengelige og pålitelige digitale løsninger som forenkler hverdagen.\nVisjon\nBringe teknologi nærmere flere mennesker gjennom enkle produkter tilpasset deres behov.\nTjenester\nProgramvareutvikling, mobilapper, nettplattformer og digitale løsninger.\nKontakt\nE-post: innovatech.1801@gmail.com | Nettsted: https://innovatech1801.netlify.app/\nVersjoner og støtte\nBesøk det offisielle nettstedet for versjoner, støtte og kontaktkanaler. Den lenkede næringslisensen er en uformell kommersiell identifikasjon og utgjør ingen offentlig lisens eller foretaksregistrering.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Offisielt nettsted\nPersonvernerklæring\nVilkår\nJuridisk merknad\nNæringslisens (uformell identifikasjon)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Notat",
+  "noteOptional": "Valgfritt",
+  "noteSemanticLabel": "Notat, valgfritt",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Notatet kan ikke være lengre enn {max} tegn.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Rediger vare",
+  "shareShoppingList": "Del handleliste",
+  "quickAddWithNote": "Legg til med notat",
+  "addNote": "Legg til notat",
+  "faqCopy": "Hvordan legger jeg til varer?\nTrykk på Legg til i Spiskammer og fyll inn navn, kategori, mengde og enhet.\nHvordan registrerer jeg kjøp?\nMerk kjøpte varer under Handleliste eller bruk historikken til å se registrerte kjøp.\nHvordan oppretter jeg kategorier?\nNår du oppretter eller redigerer en vare, velger du kategorien som passer best.\nHvordan flytter jeg varer?\nRediger varen og oppdater plassering eller mengde, eller bruk Bevegelser i Spiskammer.\nHvordan gjenoppretter jeg data?\nGå til Innstillinger > Sikkerhetskopier og bruk Gjenopprett sikkerhetskopi for å importere en .alacena-fil.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Lagerstyring\nAlacena lagrer beholdningen, innkjøp og notater lokalt slik at du kan styre spiskammeret.\nLagret informasjon\nAppen kan lagre varenavn, mengder, kategorier, bilder, notater og innstillinger på enheten.\nSikkerhetskopier\nDu kan opprette lokale .alacena-sikkerhetskopier. De forlater kun enheten når du velger å eksportere dem.\nSynkronisering\nDet er ingen automatisk synkronisering eller overføring av data til Innovatech-servere i denne versjonen.\nInnovatech nettsted og støtte\nHvis du kontakter Innovatech via nett eller e-post, gjelder personvernerklæringen for den aktuelle kanalen.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Bruk av appen\nAlacena tilbys til personlig/lokal bruk for å administrere lager, innkjøp og oppskrifter på en lovlig og ansvarlig måte.\nLokal lagring\nData lagres lokalt på enheten din. Du er ansvarlig for å beskytte enheten og eksporterte sikkerhetskopier.\nSynkronisering\nGjeldende versjon synkroniserer ikke data i skyen og sender ikke beholdningen din automatisk.\nDataansvar\nKontroller utløpsdatoer, allergier, matens tilstand og matsikkerhet før tilberedning eller bruk.\nImmaterielle rettigheter og endringer\nAlacenas merke, design og programvare tilhører Innovatech eller lisensgivere. Innovatech kan oppdatere appen og disse vilkårene.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena kjører ingen modeller for kunstig intelligens og sender ikke lagerdata til AI-tjenester. Forslag til retter beregnes lokalt ved å sammenligne tilgjengelige ingredienser med tiden på døgnet.\nUnder utviklingen ble AI-verktøy brukt som støtte til programmering og skriving. Innovatech er fortsatt ansvarlig for gjennomgang av programvare og publisert innhold. Oppskrifter er veiledende; sjekk ingredienser, allergier, holdbarhet og trygg tilberedning.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Kunne ikke åpne lenken: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Varsler",
+  "noPendingNotifications": "Ingen ventende utløpsvarsler.",
+  "expiredDate": "Utløp {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Frekvens for automatisk sikkerhetskopi",
+  "backupNever": "Aldri",
+  "backupDaily": "Daglig",
+  "backupWeekly": "Ukentlig",
+  "backupMonthly": "Månedlig",
+  "backupEveryThreeMonths": "Hver 3. måned",
+  "backupEveryNDays": "Hver {days}. dag",
+  "backupCustomDays": "Dager mellom kopier",
+  "backupLast": "Siste kopi",
+  "backupNext": "Neste kopi",
+  "retry": "Prøv igjen",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Beskrivelse",
+  "dishIngredientsTitle": "Ingredienser",
+  "dishRecipeTitle": "Oppskrift",
+  "locrioVariantsTitle": "Locrio-varianter",
+  "baseRecipeTitle": "Grunnoppskrift",
+  "relatedRecipesTitle": "Relaterte oppskrifter",
+  "variantLabel": "Variant",
+  "backupCustomRange": "Skriv inn et tall mellom 1 og 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "Når grensen nås, blir den eldste automatiske sikkerhetskopien slettet automatisk.",
+  "backupRetentionDeleteConfirm": "Det finnes {count} gyldige automatiske sikkerhetskopier over den nye grensen. Slette de {count} eldste? Manuelle eksporter og sikkerhetskopier før gjenoppretting påvirkes ikke.",
+  "backupRetentionEvent": "Sikkerhetskopien fra {date} ble slettet på grunn av grensen på {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Del oppskrift",
+  "purchaseHistory": "Kjøpshistorikk",
+  "purchaseHistoryEmpty": "Det finnes ingen kjøp i historikken ennå.",
+  "purchaseReversalPrompt": "Vil du angre kjøpet og legge varen tilbake på listen?",
+  "purchaseReversalConflict": "Kjøpet kan ikke angres fordi lageret er endret etterpå. Ingen data ble endret.",
+  "purchaseReversalSuccess": "Kjøpet er angret, og varen er tilbake på listen.",
+  "deletePurchasePrompt": "Vil du slette denne kjøpsoppføringen?",
+  "newRecipe": "Ny oppskrift",
+  "recipeNameSemantic": "Oppskriftsnavn, påkrevd",
+  "recipeDescriptionLimit": "Opptil 500 tegn",
+  "recipeMealTypes": "Måltidstid",
+  "recipeServings": "Porsjoner",
+  "recipePrepTime": "Forberedelse (min)",
+  "recipeCookTime": "Tilberedning (min)",
+  "recipeDifficulty": "Vanskelighetsgrad",
+  "recipeEasy": "Enkel",
+  "recipeMedium": "Middels",
+  "recipeHard": "Vanskelig",
+  "favoriteRecipe": "Favoritt",
+  "recipeFindIngredient": "Finn ingrediens",
+  "recipeIngredientQuantity": "Mengde",
+  "recipeAtTaste": "Etter smak",
+  "recipeStepLimit": "Hvert steg må inneholde 1–500 tegn.",
+  "recipeNoteLimit": "Opptil 1000 tegn",
+  "recipeBreakfast": "Frokost",
+  "recipeLunch": "Lunsj",
+  "recipeDinner": "Middag",
+  "recipeAnytime": "Når som helst",
+  "recipeDraftQuestion": "Et lagret utkast ble funnet. Fortsette redigeringen?",
+  "recipeContinueDraft": "Fortsett redigering",
+  "recipeDiscardDraft": "Forkast utkast",
+  "recipeDiscardChanges": "Forkaste endringer?",
+  "recipeSimilarPrompt": "Mente du «{name}»?",
+  "recipeNameDuplicatePrompt": "Du har allerede en oppskrift med dette navnet. Lagre likevel?",
+  "recipeSaveFailed": "Kunne ikke lagre oppskriften. Prøv igjen.",
+  "recipeLoadFailed": "Kunne ikke laste oppskriften.",
+  "recipeIngredientLimit": "Maksimalt 60 ingredienser.",
+  "moveUp": "Flytt opp",
+  "moveDown": "Flytt ned",
+  "recipeAliases": "Kallenavn, adskilt med komma",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Oppskrift lagret.",
+  "recipeDraftTitle": "Oppskriftsutkast",
+  "recipeCreateIngredient": "Opprett ingrediens",
+  "recipeDefaultUnit": "Standardenhet",
+  "recipeNameDuplicate": "Oppskriftsnavnet finnes allerede",
+  "recipeAddIngredient": "Legg til ingrediens",
+  "recipeAddStep": "Legg til steg",
+  "recipeUnsavedQuestion": "Endringene dine blir lagret som et lokalt utkast.",
+  "recipeEdit": "Rediger oppskrift",
+  "favoritesOnly": "Kun favoritter",
+  "noFavoriteDishes": "Du har ingen favorittretter ennå.",
+  "allFilter": "Alle",
+  "breakfastFilter": "Frokost",
+  "lunchFilter": "Lunsj",
+  "snackFilter": "Mellommåltid",
+  "dinnerFilter": "Middag",
+  "drinksFilter": "Drikke",
+  "dessertsFilter": "Desserter",
+  "snacksFilter": "Småsnacks",
+  "close": "Lukk",
+  "edit": "Rediger",
+  "expirationLabel": "Utløpsdato",
+  "pantrySingleProduct": "1 registrert vare",
+  "pantryMultipleProducts": "{count} registrerte varer",
+  "pantryFilteredCount": "Viser {shown} av {total}",
+  "pantrySearchHint": "Søk etter navn, kategori, plassering eller notat",
+  "clearSearch": "Tøm søk",
+  "filtersLabel": "Filtre",
+  "clearFilters": "Fjern filtre",
+  "filterExpired": "Utløpt",
+  "filterExpiringSoon": "Utløper snart",
+  "filterNoExpiration": "Uten utløpsdato",
+  "quantityAvailable": "Tilgjengelig (> 1)",
+  "quantityLow": "Lav beholdning (≤ 1)",
+  "quantityOut": "Utsolgt",
+  "noFilterResults": "Ingen varer passer til gjeldende filtre.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Se bilde",
+  "zoomReset": "Tilbakestill zoom",
+  "imageLoadFailed": "Kunne ikke laste inn bildet.",
+  "recommendedDrinkTitle": "Anbefalt drikke",
+  "recommendedDishTitle": "Anbefalt rett",
+  "pairingReasonCitrusSavory": "Frisk sitrussyre frisker opp og balanserer kraftige og friterte retter.",
+  "pairingReasonCitrusSeafood": "Friske sitrustoner fremhever smaken av fisk og sjømat.",
+  "pairingReasonWarmBreakfast": "Varme ristede toner passer naturlig til frokost og småretter.",
+  "pairingReasonWarmDessert": "Den varme, kremede fylden harmonerer med tradisjonelle desserter.",
+  "pairingReasonHerbalLight": "Urtepregede, milde noter passer fint til lette retter og varme supper.",
+  "pairingReasonSmoothieSavory": "Kremet fruktsødme gir en fin kontrast til salte retter og frokost.",
+  "pairingReasonEarthyBalanced": "Gir naturlig friskhet og myk kontrast til balanserte måltider.",
+  "pairingReasonFestiveRoast": "Krydrede noter løfter tradisjonelle desserter og stekt kjøtt.",
+  "pairingReasonGeneral": "En forfriskende og velbalansert kombinasjon til denne retten.",
+  "recipeMinutesShort": "{minutes} min",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Ideell rett",
+  "idealDishSubtitle": "Beste treff med spiskammeret ditt",
+  "randomDishTitle": "Tilfeldig rett",
+  "randomDishSubtitle": "La deg overraske med et tilfeldig valg",
+  "toastMarkedBought": "Vare merket som kjøpt",
+  "toastShoppingDeleted": "Vare slettet",
+  "toastPantryAdded": "Vare lagt til i spiskammeret",
+  "toastPantryDeleted": "Vare fjernet fra spiskammeret",
+  "toastChangesSaved": "Endringer lagret",
+  "toastShoppingAdded": "Vare lagt til i handlelisten",
+  "toastIngredientsAdded": "Ingredienser lagt til i handlelisten",
+  "toastMarkedOutOfStock": "Vare merket som utsolgt",
+  "toastRecipeDeleted": "Oppskrift slettet",
+  "toastActionFailed": "Kunne ikke fullføre handlingen",
+  "contextViewDetails": "Vis detaljer",
+  "contextEditInfo": "Rediger informasjon",
+  "contextEditQuantity": "Rediger mengde",
+  "contextUpdateInfo": "Oppdater informasjon",
+  "contextMarkOutOfStock": "Merk som utsolgt",
+  "contextMarkBought": "Merk som kjøpt",
+  "contextAddToShopping": "Legg til i handlelisten",
+  "contextAddToPantry": "Legg til i spiskammeret",
+  "contextViewRecipe": "Vis hele oppskriften",
+  "contextAddFavorite": "Legg til i favoritter",
+  "contextRemoveFavorite": "Fjern fra favoritter",
+  "contextAddIngredientsToShopping": "Legg ingredienser i listen",
+  "contextShare": "Del",
+  "contextViewInfo": "Vis informasjon",
+  "variantsTitle": "Varianter",
+  "shoppingSearchHint": "Søk etter navn, kategori, enhet eller notat",
+  "filterPending": "Venter",
+  "filterBought": "Kjøpt",
+  "filterToday": "I dag",
+  "filterLast7Days": "Siste 7 dager",
+  "filterOlder": "Eldre",
+  "noShoppingFilterResults": "Ingen varer passer til søket eller aktive filtre.",
+  "shoppingSingleItem": "1 vare på listen",
+  "shoppingMultipleItems": "{count} varer på listen",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Generelle innstillinger",
+  "legalAndSupport": "Juridisk og støtte",
+  "appliancesTitle": "Kjøkkenapparater",
+  "appliancesDescription": "Administrer kjøkkenapparatene dine for skreddersydde oppskriftsforslag.",
+  "soundsTitle": "Lyder",
+  "creditsTitle": "Anerkjennelser",
+  "legalHubTitle": "Juridisk senter og kreditering",
+  "openSourceLicensesTitle": "Åpen kildekode-lisenser",
+  "usageGuideTitle": "Brukerveiledning",
+  "contactSupportTitle": "Kontakt og støtte",
+  "backupsTitle": "Sikkerhetskopier",
+  "innovatechTermsTitle": "Innovatech vilkår",
+  "innovatechPrivacyTitle": "Innovatech personvern",
+  "deviceDataPrivacyNote": "Dataene dine forblir på enheten. Du kan eksportere databasen og tilknyttede bilder.",
+  "searchFoodHint": "Søk matvare...",
+  "withPhotoFilter": "Med bilde",
+  "missingFirstSort": "Manglende først",
+  "noResultsLabel": "Ingen resultater",
+  "selectOptionLabel": "Velg alternativ",
+  "searchOptionHint": "Søk alternativ..."
+}

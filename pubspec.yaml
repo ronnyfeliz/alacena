@@ -1,0 +1,188 @@
+name: alacena
+description: Alacena, inventario de cocina dominicano, privado y offline.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.4
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.6
+  uuid: ^4.6.0
+  image_picker: ^1.2.4
+  url_launcher: ^6.3.3
+  flutter_local_notifications: ^23.0.4
+  intl: ^0.20.2
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  workmanager: ^0.10.10
+  archive: ^4.7.1
+  file_picker: ^13.4.1
+  share_plus: ^13.3.1
+  audioplayers: ^6.8.1
+  package_info_plus: ^10.2.2
+  crypto: ^3.0.8
+  flutter_native_splash: ^2.4.8
+  characters: ^1.4.1
+  image: ^4.13.1
+  permission_handler: ^13.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/appliances/
+    - assets/appliances/CREDITS.txt
+    - assets/branding/
+    - assets/branding/freesound/
+    - assets/dishes/
+    - assets/dishes/SOURCES.md
+    - assets/dishes/catalog/
+    - assets/dishes/catalog/breakfast/platos/
+    - assets/dishes/catalog/desserts/arroz-con-leche/
+    - assets/dishes/catalog/desserts/bizcochos/
+    - assets/dishes/catalog/desserts/dulces/
+    - assets/dishes/catalog/desserts/flanes/
+    - assets/dishes/catalog/desserts/helados/
+    - assets/dishes/catalog/desserts/paletas/
+    - assets/dishes/catalog/desserts/pudines/
+    - assets/dishes/catalog/dinner/ensaladas/
+    - assets/dishes/catalog/dinner/ligeras/
+    - assets/dishes/catalog/drinks/batidas/
+    - assets/dishes/catalog/drinks/cafes/
+    - assets/dishes/catalog/drinks/chocolates/
+    - assets/dishes/catalog/drinks/jugos/
+    - assets/dishes/catalog/drinks/ponches/
+    - assets/dishes/catalog/drinks/tes/
+    - assets/dishes/catalog/fillings/
+    - assets/dishes/catalog/ingredients/
+    - assets/dishes/catalog/logo/
+    - assets/dishes/catalog/lunch/arroces/
+    - assets/dishes/catalog/lunch/carnes/
+    - assets/dishes/catalog/lunch/ensaladas/
+    - assets/dishes/catalog/lunch/legumbres-vegetales/
+    - assets/dishes/catalog/lunch/mariscos-pescados/
+    - assets/dishes/catalog/lunch/platos/
+    - assets/dishes/catalog/lunch/sopas/
+    - assets/dishes/catalog/sauces/
+    - assets/dishes/catalog/snacks/bocadillos/
+    - assets/dishes/catalog/snacks/frituras/
+    - assets/branding/cocina_dominicana/
+    - assets/data/
+    - assets/data/food_assets.json
+    - assets/food/bakery/bread/
+    - assets/food/bakery/cakes/
+    - assets/food/bakery/chocolate/
+    - assets/food/beverages/alcoholic/
+    - assets/food/beverages/beer/
+    - assets/food/beverages/dairy-drinks/
+    - assets/food/beverages/energy-drinks/
+    - assets/food/beverages/juices/
+    - assets/food/beverages/malt/
+    - assets/food/beverages/nutritional/
+    - assets/food/beverages/sodas/
+    - assets/food/beverages/sports-drinks/
+    - assets/food/beverages/water/
+    - assets/food/canned/fish/
+    - assets/food/condiments/dressings/
+    - assets/food/condiments/oils/
+    - assets/food/condiments/sauces/
+    - assets/food/condiments/seasonings/
+    - assets/food/condiments/sweeteners/
+    - assets/food/dairy/butter/
+    - assets/food/dairy/cheese/
+    - assets/food/dairy/eggs/
+    - assets/food/dairy/milk/
+    - assets/food/dairy/yogurt/
+    - assets/food/fruits/apples/
+    - assets/food/fruits/berries/
+    - assets/food/fruits/citrus/
+    - assets/food/fruits/grapes/
+    - assets/food/fruits/melons/
+    - assets/food/fruits/pears/
+    - assets/food/fruits/tropical/
+    - assets/food/grains/cereals/
+    - assets/food/grains/corn/
+    - assets/food/grains/dessert-mixes/
+    - assets/food/grains/flours/
+    - assets/food/grains/rice/
+    - assets/food/legumes/beans/
+    - assets/food/meats/beef/
+    - assets/food/meats/fish-seafood/
+    - assets/food/meats/goat/
+    - assets/food/meats/pork/
+    - assets/food/meats/poultry/
+    - assets/food/meats/processed/
+    - assets/food/misc/frozen/
+    - assets/food/misc/household/
+    - assets/food/misc/personal-care/
+    - assets/food/snacks/candy/
+    - assets/food/snacks/chips/
+    - assets/food/snacks/cookies/
+    - assets/food/snacks/dried-fruit/
+    - assets/food/snacks/popcorn/
+    - assets/food/snacks/prepared/
+    - assets/food/spices/dried-herbs/
+    - assets/food/spices/extracts/
+    - assets/food/spices/ground-spices/
+    - assets/food/vegetables/bulbs/
+    - assets/food/vegetables/herbs/
+    - assets/food/vegetables/nightshades/
+    - assets/food/vegetables/peppers/
+    - assets/food/vegetables/pods/
+    - assets/food/vegetables/roots/
+    - assets/food/vegetables/squash/
+    - assets/food/vegetables/stems/
+    - assets/food/grains/pasta/
+    - assets/food/snacks/nuts/
+    - assets/food/vegetables/leafy/
+    - assets/food/dairy/desserts/
+    - assets/food/_sources/
+    - assets/sounds/click.mp3
+    - assets/sounds/delete.mp3
+    - assets/sounds/error.mp3
+    - assets/sounds/notification.mp3
+    - assets/sounds/open-sound.mp3
+    - assets/sounds/pop_up.wav
+    - assets/sounds/sucess.mp3
+    - assets/sounds/CREDITS.txt
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+
+flutter_launcher_icons:
+  android: true
+  image_path: assets/branding/alacena_logo.png
+  adaptive_icon_background: "#FFF6E5"
+  adaptive_icon_foreground: assets/branding/alacena_logo.png
+
+flutter_native_splash:
+  color: "#FFF6E5"
+  color_dark: "#1A120D"
+  image: assets/branding/alacena_icon.png
+  image_dark: assets/branding/alacena_icon.png
+  android_12:
+    color: "#FFF6E5"
+    color_dark: "#1A120D"
+    image: assets/branding/alacena_icon.png
+    image_dark: assets/branding/alacena_icon.png
+  android: true
+  ios: false
+  web: false

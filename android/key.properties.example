@@ -1,0 +1,8 @@
+# Ejemplo de configuración de firma Android para builds de distribución.
+# Copia este archivo como `android/key.properties` (ignorado por Git) y
+# completa los valores reales fuera del repositorio.
+
+storePassword=<TU_CONTRASEÑA_DEL_KEYSTORE>
+keyPassword=<TU_CONTRASEÑA_DE_LA_LLAVE>
+keyAlias=alacena-release
+storeFile=/ruta/segura/fuera/del/repo/alacena-release.jks

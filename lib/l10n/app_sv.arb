@@ -1,0 +1,513 @@
+{
+  "@@locale": "sv",
+  "appName": "Alacena",
+  "home": "Hem",
+  "pantry": "Skafferi",
+  "shopping": "Inköp",
+  "dishes": "Rätter",
+  "settings": "Inställningar",
+  "addItem": "Lägg till vara",
+  "emptyPantry": "Ditt skafferi är tomt.",
+  "randomDish": "Slumpad rätt",
+  "available": "Finns",
+  "missing": "Saknas",
+  "addMissing": "Lägg till saknade ingredienser i listan",
+  "theme": "Tema",
+  "language": "Språk",
+  "system": "Systemmeddelanden",
+  "light": "Ljust",
+  "dark": "Mörkt",
+  "save": "Spara",
+  "cancel": "Avbryt",
+  "delete": "Ta bort",
+  "undo": "Ångra",
+  "shareDiagnosticLog": "Dela fellogg",
+  "bought": "Köpt",
+  "itemName": "Namn",
+  "inputNameRequired": "Ange ett namn.",
+  "inputNameMin": "Namnet måste innehålla minst {min} tecken.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Namnet får inte överstiga {max} tecken.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Ange ett giltigt namn med minst en bokstav.",
+  "inputQuantityRequired": "Ange en mängd.",
+  "inputQuantityInvalid": "Ange ett giltigt tal, till exempel 2 eller 2,5.",
+  "inputQuantityPositive": "Mängden måste vara större än 0.",
+  "inputQuantityMax": "Mängden får inte överstiga {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Den här enheten tillåter högst {n} decimaler.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Välj en enhet.",
+  "inputUnitUnsupported": "Enheten {unit} passar inte för den här produkten.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Datumet får inte ligga mer än 10 år framåt.",
+  "inputExpiredWarning": "Den här produkten har redan gått ut.",
+  "inputIntegerRange": "Ange ett tal mellan {min} och {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Formatet stöds inte. Använd JPG, PNG eller WebP.",
+  "inputPhotoTooLarge": "Bilden överskrider maxstorleken {max} MB.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Bilden kunde inte läsas. Välj en annan.",
+  "inputReviewFields": "Kontrollera de markerade fälten.",
+  "duplicateTitle": "En produkt med samma förpackning finns redan.",
+  "duplicateSum": "Lägg till i befintlig",
+  "duplicateSeparate": "Skapa separat",
+  "openSettings": "Öppna inställningar",
+  "inputPhotoPermission": "Behörigheten är avstängd. Öppna inställningarna för att tillåta åtkomst.",
+  "category": "Kategori",
+  "quantity": "Mängd",
+  "location": "Plats",
+  "faq": "Vanliga frågor",
+  "terms": "Villkor",
+  "privacy": "Integritetspolicy",
+  "aboutAlacena": "Om Alacena",
+  "aboutInnovatech": "Om Innovatech",
+  "noRecipes": "Inga rätter för den här tiden på dagen.",
+  "freeOffline": "Gratis, reklamfri och fungerar offline.",
+  "homeSummary": "Ett kök i ordning på ditt sätt. {count} saker hemma.",
+  "pantryDescription": "Visa och organisera dina livsmedel.",
+  "shoppingDescription": "Skriv upp vad du behöver och lägg till det i skafferiet.",
+  "dishIdeasDescription": "Dominikanska idéer med det du har hemma.",
+  "informationDescription": "Information, hjälp och villkor.",
+  "quickRegistration": "Snabbregistrering",
+  "unitOptional": "Enhet",
+  "chooseGallery": "Välj från galleriet",
+  "takePhoto": "Ta ett foto",
+  "addPhoto": "Lägg till foto",
+  "addPhotoOptional": "Lägg till foto (valfritt)",
+  "photoSelected": "Foto valt",
+  "expirationDate": "Går ut {date}",
+  "addExpirationOptional": "Lägg till utgångsdatum (valfritt)",
+  "emptyShopping": "Inköpslistan är tom.",
+  "assumedBasicsTitle": "Antagna basvaror",
+  "assumedBasicsDescription": "Aktiverade ingredienser räknas som tillgängliga i maträttsförslag även om de inte finns i skafferiet.",
+  "dishTimeDescription": "Utifrån ingredienser och tid på dagen",
+  "onlyOneMissing": "Bara 1 ingrediens saknas",
+  "matchPercentage": "{percent}% matchning",
+  "optionalIngredient": "Valfri",
+  "expirationNotificationTitle": "Alacena: kontrollera dina livsmedel",
+  "expirationNotificationBody": "{name} går ut i dag.",
+  "expirationChannelName": "Utgångspåminnelser",
+  "expirationChannelDescription": "Lokala påminnelser om livsmedels utgångsdatum.",
+  "loadingFailed": "{error, select, other{}}Det gick inte att läsa in informationen. Försök igen.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Matvaror",
+  "categoryMeat": "Kött",
+  "categoryDairy": "Mejeriprodukter",
+  "categoryGrains": "Spannmål",
+  "categorySpices": "Kryddor",
+  "categoryCondiments": "Smaksättningar",
+  "categoryBeverages": "Drycker",
+  "categoryCleaning": "Rengöring",
+  "categoryOther": "Övrigt",
+  "backupCopy": "Återställ säkerhetskopia\nDatum: [%date%] - Schema: [%schema%] - [%photoSummary%] Detta ersätter nuvarande data i Alacena. Om den slutliga kontrollen misslyckas återställs den tidigare databasen om möjligt.\nInkluderade foton: [%count%].\nDenna äldre säkerhetskopia innehåller inga foton.\nSäkerhetskopior\nSäkerhetskopior skapas och sparas lokalt. Automatiska kopior sparas i appens privata lagring; exportera en fil för att spara utanför enheten. Android bestämmer när automatiska jobb körs.\nAutomatisk säkerhetskopia\nSenaste automatiska säkerhetskopian\nFel: [%error%]\nIngen automatisk säkerhetskopia har slutförts ännu.\nFrekvens\nDagligen\nVeckovis\nAutomatiska säkerhetskopior att behålla\nSkapa och exportera säkerhetskopia\nÅterställ en säkerhetskopia\nSäkerhetskopior omfattar databasen och sparade foton. Automatiska kopior sparas upp till vald gräns samt upp till fem manuella exporter. Avinstallation kan ta bort alla lokala kopior.\nFilen är ogiltig eller större än 64 MB.\nDet gick inte att öppna filväljaren: [%error%]\nDet gick inte att läsa filen: [%error%]\nSäkerhetskopian är ogiltig: [%error%]\nDet gick inte att återställa säkerhetskopian: [%error%]\nSäkerhetskopian har återställts.\nDet gick inte att skapa säkerhetskopian: [%error%]\nSäkerhetskopia skapad. Spara den på en säker plats.\nDet gick inte att uppdatera det automatiska schemat: [%error%]\nÅterställ\nAlacena-säkerhetskopia",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Det gick inte att läsa in ljudinställningarna.\nLjudeffekter\nDet gick inte att spara: [%error%]\nEffektvolym",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Utvecklad av Innovatech\nOfficiell Alacena-logotyp\nJuridisk information\nAnvändning av artificiell intelligens\nTack och källor\nÖppen källkod-licenser\nVisa inkluderade licenser\nSe licenser för Flutter, Dart och de beroenden som ingår i Alacena.\nVisa licenser\nVersion 1.0.0 - Utvecklad av Innovatech\nVid eventuella avvikelser gäller den spanska versionen.\nLäs den fullständiga versionen på webben\nTack och källor",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Vad är Alacena\nAlacena är en gratis, reklamfri offline-app för att organisera skafferi, inköp och dominikanska rätter direkt på din enhet.\nSyfte\nHjälpa familjer att hålla koll på vad de har hemma, minska matsvinn och enkelt planera inköp och måltider.\nHuvudfunktioner\nSkafferilager, inköpslista, historik, recept och rätter, lokala aviseringar, lokala säkerhetskopior samt inställningar för språk, utseende och ljud.\nFördelar\nDina data stannar på enheten, appen fungerar utan internet och hjälper dig snabbt avgöra vad som ska köpas eller lagas.\nVersion\nVersion 1.0.0 - Utvecklad av Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Vilka vi är\nInnovatech utvecklar appar, plattformar och digitala lösningar från Baní, Peravia, Dominikanska republiken.\nUppdrag\nSkapa användbara, tillgängliga och pålitliga digitala lösningar som förenklar vardagen.\nVision\nGöra teknik mer tillgänglig genom enkla produkter anpassade efter människors behov.\nTjänster\nMjukvaruutveckling, mobilappar, webbplattformar och digitala lösningar.\nKontakt\nE-post: innovatech.1801@gmail.com | Webbplats: https://innovatech1801.netlify.app/\nVersioner och support\nBesök den officiella webbplatsen för versioner, support och kontaktkanaler. Den länkade företagslicensen är en informell kommersiell identifiering och utgör ingen myndighetslicens eller bolagsregistrering.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Officiell webbplats\nIntegritetspolicy\nVillkor\nJuridiskt meddelande\nFöretagslicens (informell identifiering)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Anteckning",
+  "noteOptional": "Valfritt",
+  "noteSemanticLabel": "Anteckning, valfri",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Anteckningen får inte vara längre än {max} tecken.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Redigera vara",
+  "shareShoppingList": "Dela inköpslista",
+  "quickAddWithNote": "Lägg till med anteckning",
+  "addNote": "Lägg till anteckning",
+  "faqCopy": "Hur lägger jag till produkter?\nTryck på Lägg till under Skafferi och fyll i namn, kategori, antal och enhet.\nHur registrerar jag köp?\nMarkera köpta varor under Inköp eller använd historiken för att granska köp.\nHur skapar jag kategorier?\nNär du skapar eller redigerar en produkt väljer du den kategori som passar bäst.\nHur flyttar jag produkter?\nRedigera produkten och ändra plats eller antal, eller använd Händelser i Skafferi.\nHur återställer jag data?\nGå till Inställningar > Säkerhetskopior och välj Återställ säkerhetskopia för en .alacena-fil.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Lagerhantering\nAlacena lagrar ditt lager, dina inköp och anteckningar lokalt så att du kan sköta ditt skafferi.\nLagrad information\nAppen kan lagra produktnamn, mängder, kategorier, foton, anteckningar och inställningar på enheten.\nSäkerhetskopior\nDu kan skapa lokala .alacena-kopior. De lämnar bara enheten när du väljer att exportera dem.\nSynkronisering\nIngen automatisk synkronisering eller dataöverföring till Innovatechs servrar sker i denna version.\nInnovatechs webbplats och support\nOm du kontaktar Innovatech via webb eller e-post gäller integritetspolicyn för den kontaktkanalen.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Användning av appen\nAlacena tillhandahålls för personligt/lokalt bruk för att hantera lager, inköp och recept lagligt och ansvarsfullt.\nLokal lagring\nData lagras lokalt på din enhet. Du ansvarar för att skydda enheten och exporterade säkerhetskopior.\nSynkronisering\nDen här versionen synkroniserar inga data i molnet och skickar inte automatiskt ditt lager.\nDataansvar\nKontrollera alltid utgångsdatum, allergier, matens skick och säkerhet före tillagning eller förtäring.\nImmateriella rättigheter och ändringar\nAlacenas varumärke, design och programvara tillhör Innovatech eller dess licensgivare. Innovatech kan uppdatera appen och dessa villkor.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena kör inga AI-modeller och skickar inga lagerdata till AI-tjänster. Rättförslag beräknas lokalt genom att jämföra tillgängliga ingredienser med tiden på dygnet.\nUnder utvecklingen användes AI-verktyg som stöd för programmering och textarbete. Innovatech ansvarar fortsatt för granskning av programvara och publicerat innehåll. Recept är informativa; kontrollera ingredienser, allergier, bäst före-datum och säker tillagning.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Det gick inte att öppna länken: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Aviseringar",
+  "noPendingNotifications": "Inga väntande utgångspåminnelser.",
+  "expiredDate": "Utgick {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Frekvens för automatiska säkerhetskopior",
+  "backupNever": "Aldrig",
+  "backupDaily": "Dagligen",
+  "backupWeekly": "Varje vecka",
+  "backupMonthly": "Varje månad",
+  "backupEveryThreeMonths": "Var 3:e månad",
+  "backupEveryNDays": "Var {days}:e dag",
+  "backupCustomDays": "Dagar mellan säkerhetskopior",
+  "backupLast": "Senaste säkerhetskopia",
+  "backupNext": "Nästa säkerhetskopia",
+  "retry": "Försök igen",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Beskrivning",
+  "dishIngredientsTitle": "Ingredienser",
+  "dishRecipeTitle": "Recept",
+  "locrioVariantsTitle": "Locrio-varianter",
+  "baseRecipeTitle": "Grundrecept",
+  "relatedRecipesTitle": "Relaterade recept",
+  "variantLabel": "Variant",
+  "backupCustomRange": "Ange ett tal mellan 1 och 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "När gränsen nås tas den äldsta automatiska säkerhetskopian bort automatiskt.",
+  "backupRetentionDeleteConfirm": "Det finns {count} giltiga automatiska säkerhetskopior över den nya gränsen. Ta bort de {count} äldsta? Manuella exporter och förhands-kopior påverkas inte.",
+  "backupRetentionEvent": "Säkerhetskopian från {date} togs bort på grund av gränsen på {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Dela recept",
+  "purchaseHistory": "Köphistorik",
+  "purchaseHistoryEmpty": "Det finns inga köp i historiken ännu.",
+  "purchaseReversalPrompt": "Ångra köpet och lägga tillbaka varan i listan?",
+  "purchaseReversalConflict": "Köpet kan inte ångras eftersom lagret har ändrats efter köpet. Inga data ändrades.",
+  "purchaseReversalSuccess": "Köpet ångrades och varan lades tillbaka i listan.",
+  "deletePurchasePrompt": "Vill du ta bort den här köpposten?",
+  "newRecipe": "Nytt recept",
+  "recipeNameSemantic": "Receptnamn, obligatoriskt",
+  "recipeDescriptionLimit": "Högst 500 tecken",
+  "recipeMealTypes": "Måltid",
+  "recipeServings": "Portioner",
+  "recipePrepTime": "Förberedelse (min)",
+  "recipeCookTime": "Tillagning (min)",
+  "recipeDifficulty": "Svårighetsgrad",
+  "recipeEasy": "Lätt",
+  "recipeMedium": "Medel",
+  "recipeHard": "Svår",
+  "favoriteRecipe": "Favorit",
+  "recipeFindIngredient": "Hitta ingrediens",
+  "recipeIngredientQuantity": "Mängd",
+  "recipeAtTaste": "Efter smak",
+  "recipeStepLimit": "Varje steg måste innehålla 1–500 tecken.",
+  "recipeNoteLimit": "Högst 1000 tecken",
+  "recipeBreakfast": "Frukost",
+  "recipeLunch": "Lunch",
+  "recipeDinner": "Middag",
+  "recipeAnytime": "När som helst",
+  "recipeDraftQuestion": "Ett sparat utkast hittades. Fortsätta redigera?",
+  "recipeContinueDraft": "Fortsätt redigera",
+  "recipeDiscardDraft": "Kassera utkast",
+  "recipeDiscardChanges": "Kassera ändringar?",
+  "recipeSimilarPrompt": "Menade du «{name}»?",
+  "recipeNameDuplicatePrompt": "Du har redan ett recept med det här namnet. Spara ändå?",
+  "recipeSaveFailed": "Det gick inte att spara receptet. Försök igen.",
+  "recipeLoadFailed": "Det gick inte att läsa in receptet.",
+  "recipeIngredientLimit": "Högst 60 ingredienser.",
+  "moveUp": "Flytta upp",
+  "moveDown": "Flytta ned",
+  "recipeAliases": "Alternativa namn, separerade med kommatecken",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Recept sparat.",
+  "recipeDraftTitle": "Receptutkast",
+  "recipeCreateIngredient": "Skapa ingrediens",
+  "recipeDefaultUnit": "Standardenhet",
+  "recipeNameDuplicate": "Receptnamnet finns redan",
+  "recipeAddIngredient": "Lägg till ingrediens",
+  "recipeAddStep": "Lägg till steg",
+  "recipeUnsavedQuestion": "Dina ändringar sparas som ett lokalt utkast.",
+  "recipeEdit": "Redigera recept",
+  "favoritesOnly": "Endast favoriter",
+  "noFavoriteDishes": "Du har inga favoriträtter ännu.",
+  "allFilter": "Alla",
+  "breakfastFilter": "Frukost",
+  "lunchFilter": "Lunch",
+  "snackFilter": "Mellanmål",
+  "dinnerFilter": "Middag",
+  "drinksFilter": "Drycker",
+  "dessertsFilter": "Efterrätter",
+  "snacksFilter": "Tilltugg",
+  "close": "Stäng",
+  "edit": "Redigera",
+  "expirationLabel": "Utgångsdatum",
+  "pantrySingleProduct": "1 registrerad produkt",
+  "pantryMultipleProducts": "{count} registrerade produkter",
+  "pantryFilteredCount": "Visar {shown} av {total}",
+  "pantrySearchHint": "Sök på namn, kategori, plats eller anteckning",
+  "clearSearch": "Rensa sökning",
+  "filtersLabel": "Filter",
+  "clearFilters": "Rensa filter",
+  "filterExpired": "Utgångna",
+  "filterExpiringSoon": "Går snart ut",
+  "filterNoExpiration": "Utan bäst före",
+  "quantityAvailable": "Tillgänglig (> 1)",
+  "quantityLow": "Lågt saldo (≤ 1)",
+  "quantityOut": "Slut",
+  "noFilterResults": "Inga produkter matchar aktuella filter.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Visa foto",
+  "zoomReset": "Återställ zoom",
+  "imageLoadFailed": "Det gick inte att läsa in bilden.",
+  "recommendedDrinkTitle": "Rekommenderad dryck",
+  "recommendedDishTitle": "Rekommenderad rätt",
+  "pairingReasonCitrusSavory": "Frisk citrussyra fräschar upp och balanserar smakrika och friterade rätter.",
+  "pairingReasonCitrusSeafood": "Friska citrustoner lyfter smaken av fisk och skaldjur.",
+  "pairingReasonWarmBreakfast": "Varma rostade toner passar naturligt till frukost och mellanmål.",
+  "pairingReasonWarmDessert": "Den varma, krämiga fylligheten harmonierar med traditionella desserter.",
+  "pairingReasonHerbalLight": "Örtiga, lugnande toner kompletterar lätta rätter och varma soppor.",
+  "pairingReasonSmoothieSavory": "Krämig fruktsötma ger fin kontrast mot salta tilltugg och frukost.",
+  "pairingReasonEarthyBalanced": "Ger naturlig fräschör och mjuk kontrast till balanserade måltider.",
+  "pairingReasonFestiveRoast": "Kryddiga toner lyfter traditionella efterrätter och ugnsstekt kött.",
+  "pairingReasonGeneral": "En uppfriskande och välbalanserad kombination till denna rätt.",
+  "recipeMinutesShort": "{minutes} min",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Perfekt rätt",
+  "idealDishSubtitle": "Bästa matchningen med ditt skafferi",
+  "randomDishTitle": "Slumpmässig rätt",
+  "randomDishSubtitle": "Överraska dig själv med ett slumpmässigt val",
+  "toastMarkedBought": "Vara markerad som köpt",
+  "toastShoppingDeleted": "Vara borttagen",
+  "toastPantryAdded": "Vara tillagd i skafferiet",
+  "toastPantryDeleted": "Vara borttagen från skafferiet",
+  "toastChangesSaved": "Ändringar sparade",
+  "toastShoppingAdded": "Vara tillagd i inköpslistan",
+  "toastIngredientsAdded": "Ingredienser tillagda i inköpslistan",
+  "toastMarkedOutOfStock": "Vara markerad som slut",
+  "toastRecipeDeleted": "Recept borttaget",
+  "toastActionFailed": "Åtgärden kunde inte slutföras",
+  "contextViewDetails": "Visa detaljer",
+  "contextEditInfo": "Redigera information",
+  "contextEditQuantity": "Redigera antal",
+  "contextUpdateInfo": "Uppdatera information",
+  "contextMarkOutOfStock": "Markera som slut",
+  "contextMarkBought": "Markera som köpt",
+  "contextAddToShopping": "Lägg till i inköpslistan",
+  "contextAddToPantry": "Lägg till i skafferiet",
+  "contextViewRecipe": "Visa hela receptet",
+  "contextAddFavorite": "Lägg till i favoriter",
+  "contextRemoveFavorite": "Ta bort från favoriter",
+  "contextAddIngredientsToShopping": "Lägg ingredienser i listan",
+  "contextShare": "Dela",
+  "contextViewInfo": "Visa information",
+  "variantsTitle": "Varianter",
+  "shoppingSearchHint": "Sök på namn, kategori, enhet eller anteckning",
+  "filterPending": "Väntande",
+  "filterBought": "Köpta",
+  "filterToday": "Idag",
+  "filterLast7Days": "Senaste 7 dagarna",
+  "filterOlder": "Äldre",
+  "noShoppingFilterResults": "Inga artiklar matchar sökningen eller aktiva filter.",
+  "shoppingSingleItem": "1 vara på listan",
+  "shoppingMultipleItems": "{count} varor på listan",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Allmänna inställningar",
+  "legalAndSupport": "Juridik och support",
+  "appliancesTitle": "Köksapparater",
+  "appliancesDescription": "Hantera dina köksapparater för anpassade receptförslag.",
+  "soundsTitle": "Ljud",
+  "creditsTitle": "Tack och källor",
+  "legalHubTitle": "Juridik och erkännanden",
+  "openSourceLicensesTitle": "Öppen källkod-licenser",
+  "usageGuideTitle": "Användarguide",
+  "contactSupportTitle": "Kontakt och support",
+  "backupsTitle": "Säkerhetskopior",
+  "innovatechTermsTitle": "Innovatech villkor",
+  "innovatechPrivacyTitle": "Innovatech integritet",
+  "deviceDataPrivacyNote": "Dina data stannar på enheten. Du kan exportera databasen och tillhörande foton.",
+  "searchFoodHint": "Sök livsmedel...",
+  "withPhotoFilter": "Med foto",
+  "missingFirstSort": "Saknade först",
+  "noResultsLabel": "Inga resultat",
+  "selectOptionLabel": "Välj alternativ",
+  "searchOptionHint": "Sök alternativ..."
+}

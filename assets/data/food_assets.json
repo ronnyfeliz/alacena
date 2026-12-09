@@ -1,0 +1,2340 @@
+[
+  {
+    "path": "assets/food/beverages/sodas/beverage-seven-up.webp",
+    "name": "7 Up",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sodas",
+    "slug": "beverage-seven-up",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/water/beverage-water.jpeg",
+    "name": "Agua",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "water",
+    "slug": "beverage-water",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/beer/beverage-brahma-beer.webp",
+    "name": "Cerveza Brahma",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "beer",
+    "slug": "beverage-brahma-beer",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/beer/beverage-one-beer.png",
+    "name": "Cerveza One",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "beer",
+    "slug": "beverage-one-beer",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/beer/beverage-presidente-beer.webp",
+    "name": "Cerveza Presidente",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "beer",
+    "slug": "beverage-presidente-beer",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/alcoholic/beverage-champagne.webp",
+    "name": "Champaña",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "alcoholic",
+    "slug": "beverage-champagne",
+    "aliases": [
+      "champagne",
+      "champana"
+    ]
+  },
+  {
+    "path": "assets/food/beverages/dairy-drinks/beverage-choco-rica.webp",
+    "name": "Choco Rica",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "dairy-drinks",
+    "slug": "beverage-choco-rica",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/sodas/beverage-coca-cola.webp",
+    "name": "Coca-Cola",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sodas",
+    "slug": "beverage-coca-cola",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/nutritional/beverage-ensure.webp",
+    "name": "Ensure",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "nutritional",
+    "slug": "beverage-ensure",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/alcoholic/beverage-four-loko.webp",
+    "name": "Four Loko",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "alcoholic",
+    "slug": "beverage-four-loko",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/sports-drinks/beverage-gatorade.webp",
+    "name": "Gatorade",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sports-drinks",
+    "slug": "beverage-gatorade",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/sodas/beverage-kola-real.webp",
+    "name": "Kola Real",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sodas",
+    "slug": "beverage-kola-real",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/malt/beverage-malta-india.webp",
+    "name": "Malta India",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "malt",
+    "slug": "beverage-malta-india",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/malt/beverage-malta-morena.webp",
+    "name": "Malta Morena",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "malt",
+    "slug": "beverage-malta-morena",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/malt/beverage-malta-tigerbrain.webp",
+    "name": "Malta Tigerbrain",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "malt",
+    "slug": "beverage-malta-tigerbrain",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/sodas/beverage-red-rock.webp",
+    "name": "Red Rock",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sodas",
+    "slug": "beverage-red-rock",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/sodas/beverage-911.webp",
+    "name": "Refresco 911",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sodas",
+    "slug": "beverage-911",
+    "aliases": [
+      "911 soda"
+    ]
+  },
+  {
+    "path": "assets/food/beverages/alcoholic/beverage-rum.webp",
+    "name": "Ron",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "alcoholic",
+    "slug": "beverage-rum",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/alcoholic/beverage-cider.webp",
+    "name": "Sidra",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "alcoholic",
+    "slug": "beverage-cider",
+    "aliases": [
+      "cider"
+    ]
+  },
+  {
+    "path": "assets/food/beverages/sodas/beverage-sprite.webp",
+    "name": "Sprite",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "sodas",
+    "slug": "beverage-sprite",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/alcoholic/beverage-wine.webp",
+    "name": "Vino",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "alcoholic",
+    "slug": "beverage-wine",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/energy-drinks/beverage-vive100.webp",
+    "name": "Vive100",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "energy-drinks",
+    "slug": "beverage-vive100",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/beverages/alcoholic/beverage-vodka.webp",
+    "name": "Vodka",
+    "category": "Bebidas",
+    "folderCategory": "beverages",
+    "subcategory": "alcoholic",
+    "slug": "beverage-vodka",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/pork/meat-pork.webp",
+    "name": "Cerdo",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "pork",
+    "slug": "meat-pork",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/goat/meat-goat.webp",
+    "name": "Chivo",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "goat",
+    "slug": "meat-goat",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/pork/meat-pork-chop.webp",
+    "name": "Chuleta de Cerdo",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "pork",
+    "slug": "meat-pork-chop",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/processed/meat-ham.webp",
+    "name": "Jamón",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "processed",
+    "slug": "meat-ham",
+    "aliases": [
+      "ham"
+    ]
+  },
+  {
+    "path": "assets/food/meats/processed/meat-longaniza.webp",
+    "name": "Longaniza",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "processed",
+    "slug": "meat-longaniza",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/poultry/meat-chicken.webp",
+    "name": "Pollo",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "poultry",
+    "slug": "meat-chicken",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/beef/meat-beef.webp",
+    "name": "Res",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "beef",
+    "slug": "meat-beef",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/beef/meat-ground-beef.webp",
+    "name": "Res Molida",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "beef",
+    "slug": "meat-ground-beef",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/processed/meat-salami.webp",
+    "name": "Salami",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "processed",
+    "slug": "meat-salami",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/processed/meat-sausages.webp",
+    "name": "Salchichas",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "processed",
+    "slug": "meat-sausages",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/grains/rice/grain-white-rice.jpeg",
+    "name": "Arroz Blanco",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "rice",
+    "slug": "grain-white-rice",
+    "aliases": [
+      "Arroz"
+    ]
+  },
+  {
+    "path": "assets/food/grains/cereals/grain-oats.jpg",
+    "name": "Avena",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "cereals",
+    "slug": "grain-oats",
+    "aliases": [
+      "oatmeal"
+    ]
+  },
+  {
+    "path": "assets/food/grains/pasta/grain-elbow-pasta.webp",
+    "name": "Coditos",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "pasta",
+    "slug": "grain-elbow-pasta",
+    "aliases": [
+      "elbow pasta"
+    ]
+  },
+  {
+    "path": "assets/food/grains/dessert-mixes/grain-cremola.webp",
+    "name": "Cremola",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "dessert-mixes",
+    "slug": "grain-cremola",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/grains/pasta/grain-spaghetti-pasta.webp",
+    "name": "Espaguetis",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "pasta",
+    "slug": "grain-spaghetti-pasta",
+    "aliases": [
+      "espagueti",
+      "pasta",
+      "spaghetti",
+      "spaghetti pasta"
+    ]
+  },
+  {
+    "path": "assets/food/grains/flours/grain-corn-flour.webp",
+    "name": "Harina de Maíz",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "flours",
+    "slug": "grain-corn-flour",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/grains/flours/grain-wheat-flour.webp",
+    "name": "Harina de Trigo",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "flours",
+    "slug": "grain-wheat-flour",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/grains/pasta/grain-macaroni.webp",
+    "name": "Macarrones",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "pasta",
+    "slug": "grain-macaroni",
+    "aliases": [
+      "macaroni"
+    ]
+  },
+  {
+    "path": "assets/food/grains/corn/grain-corn.webp",
+    "name": "Maíz",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "corn",
+    "slug": "grain-corn",
+    "aliases": [
+      "corn",
+      "elote",
+      "maíz",
+      "maiz"
+    ]
+  },
+  {
+    "path": "assets/food/grains/dessert-mixes/grain-majarete-mix.jpeg",
+    "name": "Majarete",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "dessert-mixes",
+    "slug": "grain-majarete-mix",
+    "aliases": [
+      "corn pudding",
+      "corn pudding mix"
+    ]
+  },
+  {
+    "path": "assets/food/snacks/popcorn/snack-instant-popcorn.webp",
+    "name": "Palomitas de Maíz Instantáneas",
+    "category": "Cereales y Granos",
+    "folderCategory": "snacks",
+    "subcategory": "popcorn",
+    "slug": "snack-instant-popcorn",
+    "aliases": [
+      "instant popcorn"
+    ]
+  },
+  {
+    "path": "assets/food/misc/personal-care/misc-toothpaste.webp",
+    "name": "Pasta Dental",
+    "category": "Hogar y Cuidado Personal",
+    "folderCategory": "misc",
+    "subcategory": "personal-care",
+    "slug": "misc-toothpaste",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/grains/pasta/grain-instant-soup.webp",
+    "name": "Sopa Instantánea",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "pasta",
+    "slug": "grain-instant-soup",
+    "aliases": [
+      "instant soup",
+      "ramen",
+      "sopa instantanea"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/oils/condiment-olive-oil.webp",
+    "name": "Aceite de Oliva",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "oils",
+    "slug": "condiment-olive-oil",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/oils/condiment-vegetable-oil.png",
+    "name": "Aceite Vegetal",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "oils",
+    "slug": "condiment-vegetable-oil",
+    "aliases": [
+      "Aceite"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/dressings/condiment-dressing.webp",
+    "name": "Aderezo",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "dressings",
+    "slug": "condiment-dressing",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/sweeteners/condiment-sugar.webp",
+    "name": "Azúcar",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sweeteners",
+    "slug": "condiment-sugar",
+    "aliases": [
+      "sugar"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-baking-soda.webp",
+    "name": "Bicarbonato",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-baking-soda",
+    "aliases": [
+      "baking soda"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sweeteners/condiment-cocoa-cream.webp",
+    "name": "Crema de Cacao",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sweeteners",
+    "slug": "condiment-cocoa-cream",
+    "aliases": [
+      "cocoa spread",
+      "nutella"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-ketchup.webp",
+    "name": "Kétchup",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-ketchup",
+    "aliases": [
+      "ketchup"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sweeteners/condiment-peanut-butter.webp",
+    "name": "Mantequilla de Maní",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sweeteners",
+    "slug": "condiment-peanut-butter",
+    "aliases": [
+      "mantequilla de mani",
+      "peanut butter"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-mayonnaise.webp",
+    "name": "Mayonesa",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-mayonnaise",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-salt.webp",
+    "name": "Sal",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-salt",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-soy-sauce.webp",
+    "name": "Salsa China",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-soy-sauce",
+    "aliases": [
+      "salsa soya",
+      "soy sauce"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-cheese-sauce.webp",
+    "name": "Salsa de Queso",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-cheese-sauce",
+    "aliases": [
+      "cheese sauce"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-hot-sauce.webp",
+    "name": "Salsa Picante",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-hot-sauce",
+    "aliases": [
+      "hot sauce"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-red-sauce.webp",
+    "name": "Salsa Roja",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-red-sauce",
+    "aliases": [
+      "red sauce"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-seasoning.webp",
+    "name": "Sazón",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-seasoning",
+    "aliases": [
+      "seasoning"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-bouillon.webp",
+    "name": "Sopita Sazonadora",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-bouillon",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-vinegar.webp",
+    "name": "Vinagre",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-vinegar",
+    "aliases": [
+      "vinegar"
+    ]
+  },
+  {
+    "path": "assets/food/misc/frozen/misc-ice.webp",
+    "name": "Hielo",
+    "category": "Congelados",
+    "folderCategory": "misc",
+    "subcategory": "frozen",
+    "slug": "misc-ice",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/misc/personal-care/misc-mouthwash.webp",
+    "name": "Enjuague Bucal",
+    "category": "Cuidado Personal",
+    "folderCategory": "misc",
+    "subcategory": "personal-care",
+    "slug": "misc-mouthwash",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/misc/personal-care/misc-dental-floss.webp",
+    "name": "Hilo Dental",
+    "category": "Cuidado Personal",
+    "folderCategory": "misc",
+    "subcategory": "personal-care",
+    "slug": "misc-dental-floss",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/spices/ground-spices/spice-cinnamon.webp",
+    "name": "Canela",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "ground-spices",
+    "slug": "spice-cinnamon",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/spices/ground-spices/spice-cinnamon-stick.webp",
+    "name": "Canela en Rama",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "ground-spices",
+    "slug": "spice-cinnamon-stick",
+    "aliases": [
+      "cinnamon stick"
+    ]
+  },
+  {
+    "path": "assets/food/spices/ground-spices/spice-clove.webp",
+    "name": "Clavo Dulce",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "ground-spices",
+    "slug": "spice-clove",
+    "aliases": [
+      "clavo",
+      "clove"
+    ]
+  },
+  {
+    "path": "assets/food/spices/dried-herbs/spice-oregano.webp",
+    "name": "Orégano",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "dried-herbs",
+    "slug": "spice-oregano",
+    "aliases": [
+      "oregano"
+    ]
+  },
+  {
+    "path": "assets/food/spices/ground-spices/spice-pepper.webp",
+    "name": "Pimienta",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "ground-spices",
+    "slug": "spice-pepper",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/spices/extracts/spice-vanilla.webp",
+    "name": "Vainilla",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "extracts",
+    "slug": "spice-vanilla",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-sour-orange.webp",
+    "name": "Agrio de Naranja",
+    "category": "Frutas",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-sour-orange",
+    "aliases": [
+      "naranja agria",
+      "sour orange",
+      "sour orange marinade"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-avocado.jpg",
+    "name": "Aguacate",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-avocado",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-coconut.webp",
+    "name": "Coco",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-coconut",
+    "aliases": [
+      "coconut"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/berries/fruit-strawberry-desktop.webp",
+    "name": "Fresa",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "berries",
+    "slug": "fruit-strawberry",
+    "aliases": [
+      "fresas",
+      "strawberry"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-guava.webp",
+    "name": "Guayaba",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-guava",
+    "aliases": [
+      "guava"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-banana-guineo.webp",
+    "name": "Guineo",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-banana-guineo",
+    "aliases": [
+      "banana",
+      "banano",
+      "guineos"
+    ]
+  },
+  {
+    "path": "assets/food/beverages/juices/beverage-orange-juice.webp",
+    "name": "Jugo de Naranja",
+    "category": "Frutas",
+    "folderCategory": "beverages",
+    "subcategory": "juices",
+    "slug": "beverage-orange-juice",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/dairy/milk/dairy-coconut-milk.webp",
+    "name": "Leche de Coco",
+    "category": "Frutas",
+    "folderCategory": "dairy",
+    "subcategory": "milk",
+    "slug": "dairy-coconut-milk",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/citrus/fruit-lime.jpg",
+    "name": "Limón",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "citrus",
+    "slug": "fruit-lime",
+    "aliases": [
+      "lime"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/citrus/fruit-tangerine.webp",
+    "name": "Mandarina",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "citrus",
+    "slug": "fruit-tangerine",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-mango.webp",
+    "name": "Mango",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-mango",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/apples/fruit-yellow-apple.webp",
+    "name": "Manzana Amarilla",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "apples",
+    "slug": "fruit-yellow-apple",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/apples/fruit-fuji-apple.webp",
+    "name": "Manzana Fuji",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "apples",
+    "slug": "fruit-fuji-apple",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/apples/fruit-gala-apple.webp",
+    "name": "Manzana Gala",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "apples",
+    "slug": "fruit-gala-apple",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/apples/fruit-red-apple.webp",
+    "name": "Manzana Roja",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "apples",
+    "slug": "fruit-red-apple",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/apples/fruit-green-apple.webp",
+    "name": "Manzana Verde",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "apples",
+    "slug": "fruit-green-apple",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/melons/fruit-melon-desktop.webp",
+    "name": "Melón",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "melons",
+    "slug": "fruit-melon",
+    "aliases": [
+      "cantaloupe"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/citrus/fruit-orange.webp",
+    "name": "Naranja",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "citrus",
+    "slug": "fruit-orange",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/pears/fruit-brown-pear.webp",
+    "name": "Pera Marrón",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "pears",
+    "slug": "fruit-brown-pear",
+    "aliases": [
+      "brown pear"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/pears/fruit-red-pear.webp",
+    "name": "Pera Roja",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "pears",
+    "slug": "fruit-red-pear",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/pears/fruit-green-pear.webp",
+    "name": "Pera Verde",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "pears",
+    "slug": "fruit-green-pear",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-ripe-plantain.webp",
+    "name": "Plátano Maduro",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-ripe-plantain",
+    "aliases": [
+      "ripe plantain",
+      "Plátanos maduros",
+      "Platanos maduros"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-green-plantain.webp",
+    "name": "Plátano Verde",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-green-plantain",
+    "aliases": [
+      "green plantain",
+      "Plátanos verdes",
+      "Platanos verdes"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/melons/fruit-watermelon.webp",
+    "name": "Sandía",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "melons",
+    "slug": "fruit-watermelon",
+    "aliases": [
+      "watermelon"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/grapes/fruit-red-grape.webp",
+    "name": "Uva Roja",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "grapes",
+    "slug": "fruit-red-grape",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/grapes/fruit-green-grape.webp",
+    "name": "Uva Verde",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "grapes",
+    "slug": "fruit-green-grape",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-sapote.webp",
+    "name": "Zapote",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-sapote",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/misc/household/misc-scouring-pad.webp",
+    "name": "Brillo / Esponja de Fregar",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-scouring-pad",
+    "aliases": [
+      "brillo",
+      "scouring pad"
+    ]
+  },
+  {
+    "path": "assets/food/misc/household/misc-sponge.webp",
+    "name": "Esponja",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-sponge",
+    "aliases": [
+      "sponge"
+    ]
+  },
+  {
+    "path": "assets/food/misc/household/misc-bags.webp",
+    "name": "Fundas",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-bags",
+    "aliases": [
+      "bags",
+      "bolsas"
+    ]
+  },
+  {
+    "path": "assets/food/misc/household/misc-dish-soap.webp",
+    "name": "Jabón de Fregar",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-dish-soap",
+    "aliases": [
+      "dish soap",
+      "jabon de fregar"
+    ]
+  },
+  {
+    "path": "assets/food/misc/household/misc-liquid-soap.webp",
+    "name": "Jabón Líquido",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-liquid-soap",
+    "aliases": [
+      "jabon liquido",
+      "liquid soap"
+    ]
+  },
+  {
+    "path": "assets/food/misc/household/misc-toothpicks.webp",
+    "name": "Palillos",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-toothpicks",
+    "aliases": [
+      "toothpicks"
+    ]
+  },
+  {
+    "path": "assets/food/misc/household/misc-aluminum-foil.webp",
+    "name": "Papel Aluminio",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-aluminum-foil",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/misc/household/misc-napkins.webp",
+    "name": "Servilletas",
+    "category": "Hogar",
+    "folderCategory": "misc",
+    "subcategory": "household",
+    "slug": "misc-napkins",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-chickpeas.webp",
+    "name": "Garbanzos",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-chickpeas",
+    "aliases": [
+      "chickpeas",
+      "garbanzo"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-black-pigeon-peas.webp",
+    "name": "Guandules Negros",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-black-pigeon-peas",
+    "aliases": [
+      "black pigeon peas",
+      "guandules",
+      "guandules negros"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-pigeon-peas.jpeg",
+    "name": "Guandules Verdes",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-pigeon-peas",
+    "aliases": [
+      "gandules",
+      "guandules",
+      "pigeon peas"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-white-beans.jpeg",
+    "name": "Habichuelas Blancas",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-white-beans",
+    "aliases": [
+      "white beans"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-black-beans.webp",
+    "name": "Habichuelas Negras",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-black-beans",
+    "aliases": [
+      "black beans",
+      "frijoles negros"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-pinto-beans.webp",
+    "name": "Habichuelas Pintas",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-pinto-beans",
+    "aliases": [
+      "pinto beans"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-red-beans.webp",
+    "name": "Habichuelas Rojas",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-red-beans",
+    "aliases": [
+      "frijoles rojos",
+      "porotos rojos",
+      "red beans"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-yacomelo-beans.webp",
+    "name": "Habichuelas Yacomelo",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-yacomelo-beans",
+    "aliases": [
+      "yacomelo beans"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-lentils.jpg",
+    "name": "Lentejas",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-lentils",
+    "aliases": [
+      "lentils"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/desserts/dairy-dulce-de-leche.webp",
+    "name": "Dulce de Leche",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "desserts",
+    "slug": "dairy-dulce-de-leche",
+    "aliases": [
+      "milk caramel"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/eggs/dairy-eggs.webp",
+    "name": "Huevos",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "eggs",
+    "slug": "dairy-eggs",
+    "aliases": [
+      "eggs"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/milk/dairy-milk.webp",
+    "name": "Leche",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "milk",
+    "slug": "dairy-milk",
+    "aliases": [
+      "milk"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/milk/dairy-condensed-milk.webp",
+    "name": "Leche Condensada",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "milk",
+    "slug": "dairy-condensed-milk",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/dairy/milk/dairy-powdered-milk.webp",
+    "name": "Leche en Polvo",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "milk",
+    "slug": "dairy-powdered-milk",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/dairy/milk/dairy-evaporated-milk.webp",
+    "name": "Leche Evaporada",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "milk",
+    "slug": "dairy-evaporated-milk",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/dairy/butter/dairy-butter.webp",
+    "name": "Mantequilla",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "butter",
+    "slug": "dairy-butter",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-cheese.webp",
+    "name": "Queso",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-cheese",
+    "aliases": [
+      "cheese"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-cheddar-cheese.webp",
+    "name": "Queso Cheddar",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-cheddar-cheese",
+    "aliases": [
+      "cheddar",
+      "cheddar cheese"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-cream-cheese.webp",
+    "name": "Queso Crema",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-cream-cheese",
+    "aliases": [
+      "cream cheese"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-frying-cheese.webp",
+    "name": "Queso de Freír",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-frying-cheese",
+    "aliases": [
+      "frying cheese"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-gouda-cheese.webp",
+    "name": "Queso Gouda",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-gouda-cheese",
+    "aliases": [
+      "gouda",
+      "gouda cheese"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-mozzarella-cheese.webp",
+    "name": "Queso Mozzarella",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-mozzarella-cheese",
+    "aliases": [
+      "mozzarella",
+      "mozzarella cheese"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/cheese/dairy-grated-cheese.webp",
+    "name": "Queso Rallado",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "cheese",
+    "slug": "dairy-grated-cheese",
+    "aliases": [
+      "grated cheese",
+      "parmesano"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/yogurt/dairy-yogurt.webp",
+    "name": "Yogurt",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "yogurt",
+    "slug": "dairy-yogurt",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/bakery/cakes/bakery-cake.webp",
+    "name": "Bizcocho",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "cakes",
+    "slug": "bakery-cake",
+    "aliases": [
+      "cake"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/chocolate/bakery-chocolate-bar.webp",
+    "name": "Chocolate en Tabla",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "chocolate",
+    "slug": "bakery-chocolate-bar",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-white-bread.webp",
+    "name": "Pan Blanco",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-white-bread",
+    "aliases": [
+      "white bread"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-sliced-bread.webp",
+    "name": "Pan Cuadrado",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-sliced-bread",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-water-bread.webp",
+    "name": "Pan de Agua",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-water-bread",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-hot-dog-bun.webp",
+    "name": "Pan de Hot Dog",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-hot-dog-bun",
+    "aliases": [
+      "hot dog bun",
+      "pan hot dog"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-milk-bread.webp",
+    "name": "Pan de Leche",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-milk-bread",
+    "aliases": [
+      "milk bread"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-butter-bread.webp",
+    "name": "Pan de Mantequilla",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-butter-bread",
+    "aliases": [
+      "butter bread"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-sandwich-bread.webp",
+    "name": "Pan de Sándwich",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-sandwich-bread",
+    "aliases": [
+      "pan sandwich",
+      "sandwich bread"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-viga-bread.webp",
+    "name": "Pan de Viga",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-viga-bread",
+    "aliases": [
+      "pan viga",
+      "viga bread"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-sobao-bread.webp",
+    "name": "Pan Sobao",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-sobao-bread",
+    "aliases": [
+      "sobao bread"
+    ]
+  },
+  {
+    "path": "assets/food/meats/fish-seafood/meat-herring.jpeg",
+    "name": "Arenque",
+    "category": "Pescados y Mariscos",
+    "folderCategory": "meats",
+    "subcategory": "fish-seafood",
+    "slug": "meat-herring",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/fish-seafood/meat-codfish.webp",
+    "name": "Bacalao",
+    "category": "Pescados y Mariscos",
+    "folderCategory": "meats",
+    "subcategory": "fish-seafood",
+    "slug": "meat-codfish",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/meats/fish-seafood/meat-shrimp.webp",
+    "name": "Camarones",
+    "category": "Pescados y Mariscos",
+    "folderCategory": "meats",
+    "subcategory": "fish-seafood",
+    "slug": "meat-shrimp",
+    "aliases": [
+      "camaron",
+      "shrimp"
+    ]
+  },
+  {
+    "path": "assets/food/meats/fish-seafood/meat-fish.webp",
+    "name": "Pescado",
+    "category": "Pescados y Mariscos",
+    "folderCategory": "meats",
+    "subcategory": "fish-seafood",
+    "slug": "meat-fish",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/canned/fish/canned-sardines.webp",
+    "name": "Sardinas",
+    "category": "Pescados y Mariscos",
+    "folderCategory": "canned",
+    "subcategory": "fish",
+    "slug": "canned-sardines",
+    "aliases": [
+      "sardina",
+      "sardines"
+    ]
+  },
+  {
+    "path": "assets/food/canned/fish/canned-tuna.webp",
+    "name": "Tuna (Atún)",
+    "category": "Pescados y Mariscos",
+    "folderCategory": "canned",
+    "subcategory": "fish",
+    "slug": "canned-tuna",
+    "aliases": [
+      "at n",
+      "atún",
+      "atun",
+      "atún",
+      "tuna"
+    ]
+  },
+  {
+    "path": "assets/food/snacks/chips/snack-cheetos.webp",
+    "name": "Cheetos",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "chips",
+    "slug": "snack-cheetos",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/candy/snack-gum.webp",
+    "name": "Chicle",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "candy",
+    "slug": "snack-gum",
+    "aliases": [
+      "goma de mascar",
+      "gum"
+    ]
+  },
+  {
+    "path": "assets/food/snacks/chips/snack-doritos.webp",
+    "name": "Doritos",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "chips",
+    "slug": "snack-doritos",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/candy/snack-chocolate-candy.webp",
+    "name": "Dulce de Chocolate",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "candy",
+    "slug": "snack-chocolate-candy",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/cookies/snack-cookies.webp",
+    "name": "Galletas",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "cookies",
+    "slug": "snack-cookies",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/candy/snack-gummy-candy.webp",
+    "name": "Gomitas",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "candy",
+    "slug": "snack-gummy-candy",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/chips/snack-chips.webp",
+    "name": "Hojuelitas",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "chips",
+    "slug": "snack-chips",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/chips/snack-lays.webp",
+    "name": "Lays",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "chips",
+    "slug": "snack-lays",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/nuts/snack-peanuts.webp",
+    "name": "Maní",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "nuts",
+    "slug": "snack-peanuts",
+    "aliases": [
+      "cacahuate",
+      "man?",
+      "mani",
+      "peanuts"
+    ]
+  },
+  {
+    "path": "assets/food/snacks/candy/snack-marshmallow.webp",
+    "name": "Marshmallow",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "candy",
+    "slug": "snack-marshmallow",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/candy/snack-mints.webp",
+    "name": "Mentas",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "candy",
+    "slug": "snack-mints",
+    "aliases": [
+      "mints"
+    ]
+  },
+  {
+    "path": "assets/food/snacks/chips/snack-nachos.webp",
+    "name": "Nachos",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "chips",
+    "slug": "snack-nachos",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/candy/snack-lollipop.webp",
+    "name": "Paleta",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "candy",
+    "slug": "snack-lollipop",
+    "aliases": [
+      "chupeta",
+      "lollipop",
+      "piruli"
+    ]
+  },
+  {
+    "path": "assets/food/snacks/dried-fruit/snack-raisins.webp",
+    "name": "Pasas",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "dried-fruit",
+    "slug": "snack-raisins",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/chips/snack-pringles.webp",
+    "name": "Pringles",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "chips",
+    "slug": "snack-pringles",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/peppers/vegetable-cubanela-pepper.jpeg",
+    "name": "Ají Cubanela",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "peppers",
+    "slug": "vegetable-cubanela-pepper",
+    "aliases": [
+      "cubanelle pepper"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/peppers/vegetable-red-pepper.jpeg",
+    "name": "Ají Rojo",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "peppers",
+    "slug": "vegetable-red-pepper",
+    "aliases": [
+      "red pepper"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/stems/vegetable-celery.webp",
+    "name": "Apio",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "stems",
+    "slug": "vegetable-celery",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/squash/vegetable-pumpkin.jpeg",
+    "name": "Auyama",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "squash",
+    "slug": "vegetable-pumpkin",
+    "aliases": [
+      "pumpkin"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-sweet-potato.jpeg",
+    "name": "Batata",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-sweet-potato",
+    "aliases": [
+      "sweet potato"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/nightshades/vegetable-eggplant.webp",
+    "name": "Berenjena",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "nightshades",
+    "slug": "vegetable-eggplant",
+    "aliases": [
+      "eggplant"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/bulbs/vegetable-onion.png",
+    "name": "Cebolla",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "bulbs",
+    "slug": "vegetable-onion",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/bulbs/vegetable-red-onion.webp",
+    "name": "Cebolla Roja",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "bulbs",
+    "slug": "vegetable-red-onion",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/herbs/vegetable-cilantro.webp",
+    "name": "Cilantro",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "herbs",
+    "slug": "vegetable-cilantro",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/herbs/vegetable-culantro.webp",
+    "name": "Cilantro Ancho",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "herbs",
+    "slug": "vegetable-culantro",
+    "aliases": [
+      "culantro",
+      "recao"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/leafy/vegetable-spinach.webp",
+    "name": "Espinaca",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "leafy",
+    "slug": "vegetable-spinach",
+    "aliases": [
+      "spinach"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/leafy/vegetable-lettuce.webp",
+    "name": "Lechuga",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "leafy",
+    "slug": "vegetable-lettuce",
+    "aliases": [
+      "lettuce"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/pods/vegetable-okra.webp",
+    "name": "Molondrón",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "pods",
+    "slug": "vegetable-okra",
+    "aliases": [
+      "okra"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-yam.webp",
+    "name": "Ñame",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-yam",
+    "aliases": [
+      "yam"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-potato.webp",
+    "name": "Papa",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-potato",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-tomato-paste.webp",
+    "name": "Pasta de Tomate",
+    "category": "Vegetales",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-tomato-paste",
+    "aliases": [
+      "tomato paste"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/herbs/vegetable-parsley.webp",
+    "name": "Perejil",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "herbs",
+    "slug": "vegetable-parsley",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/leafy/vegetable-cabbage.webp",
+    "name": "Repollo",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "leafy",
+    "slug": "vegetable-cabbage",
+    "aliases": [
+      "cabbage",
+      "col"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sauces/condiment-tomato-sauce.webp",
+    "name": "Salsa de Tomate",
+    "category": "Vegetales",
+    "folderCategory": "condiments",
+    "subcategory": "sauces",
+    "slug": "condiment-tomato-sauce",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/squash/vegetable-chayote.webp",
+    "name": "Tayota",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "squash",
+    "slug": "vegetable-chayote",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/nightshades/vegetable-tomato.webp",
+    "name": "Tomate",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "nightshades",
+    "slug": "vegetable-tomato",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-yautia.webp",
+    "name": "Yautía",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-yautia",
+    "aliases": [
+      "malanga",
+      "taro",
+      "taro root",
+      "yautía",
+      "yautia"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-cassava.webp",
+    "name": "Yuca",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-cassava",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-carrot.webp",
+    "name": "Zanahoria",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-carrot",
+    "aliases": []
+  },
+  {
+    "path": "assets/food/snacks/prepared/snack-bolon.webp",
+    "name": "Bolón",
+    "category": "Snacks",
+    "folderCategory": "snacks",
+    "subcategory": "prepared",
+    "slug": "special-bolon",
+    "aliases": [
+      "bola de platano",
+      "bolon",
+      "plantain ball"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/bulbs/vegetable-garlic.webp",
+    "name": "Ajo",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "bulbs",
+    "slug": "vegetable-garlic",
+    "aliases": [
+      "garlic"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-shredded-coconut.webp",
+    "name": "Coco Rallado",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-shredded-coconut",
+    "aliases": [
+      "shredded coconut",
+      "grated coconut"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sweeteners/condiment-honey.webp",
+    "name": "Miel",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sweeteners",
+    "slug": "condiment-honey",
+    "aliases": [
+      "honey"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-ginger.webp",
+    "name": "Jengibre",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-ginger",
+    "aliases": [
+      "ginger"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-bread.webp",
+    "name": "Pan",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-bread",
+    "aliases": [
+      "bread"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/roots/vegetable-beet.webp",
+    "name": "Remolacha",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "roots",
+    "slug": "vegetable-beet",
+    "aliases": [
+      "beet",
+      "beetroot"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-green-peas.webp",
+    "name": "Guisantes",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-green-peas",
+    "aliases": [
+      "peas",
+      "green peas"
+    ]
+  },
+  {
+    "path": "assets/food/meats/pork/meat-pork-cracklings.webp",
+    "name": "Chicharrón",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "pork",
+    "slug": "meat-pork-cracklings",
+    "aliases": [
+      "pork cracklings",
+      "chicharrones"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/peppers/vegetable-bell-pepper.webp",
+    "name": "Pimiento",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "peppers",
+    "slug": "vegetable-bell-pepper",
+    "aliases": [
+      "bell pepper",
+      "pimiento morron"
+    ]
+  },
+  {
+    "path": "assets/food/dairy/milk/dairy-heavy-cream.webp",
+    "name": "Crema de Leche",
+    "category": "Lácteos",
+    "folderCategory": "dairy",
+    "subcategory": "milk",
+    "slug": "dairy-heavy-cream",
+    "aliases": [
+      "heavy cream",
+      "crema"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-passion-fruit.webp",
+    "name": "Chinola",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-passion-fruit",
+    "aliases": [
+      "passion fruit",
+      "parcha",
+      "maracuya"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-olives.webp",
+    "name": "Aceitunas",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-olives",
+    "aliases": [
+      "olive",
+      "olives",
+      "aceituna"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-garlic-paste.webp",
+    "name": "Ajo en Pasta",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-garlic-paste",
+    "aliases": [
+      "garlic paste"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/seasonings/condiment-alcaparrado.webp",
+    "name": "Alcaparrado",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "seasonings",
+    "slug": "condiment-alcaparrado",
+    "aliases": [
+      "olive caper mix",
+      "alcaparrado"
+    ]
+  },
+  {
+    "path": "assets/food/spices/ground-spices/spice-ground-ginger.webp",
+    "name": "Jengibre Molido",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "ground-spices",
+    "slug": "spice-ground-ginger",
+    "aliases": [
+      "ground ginger",
+      "ginger powder"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-papaya.webp",
+    "name": "Lechoza",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-papaya",
+    "aliases": [
+      "papaya",
+      "lechosa"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-peach.webp",
+    "name": "Melocotón",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-peach",
+    "aliases": [
+      "peach"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-nispero.webp",
+    "name": "Níspero",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-nispero",
+    "aliases": [
+      "loquat",
+      "nispero"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/cakes/bakery-pancakes.webp",
+    "name": "Panqueques",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "cakes",
+    "slug": "bakery-pancakes",
+    "aliases": [
+      "pancakes",
+      "hotcakes"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-hamburger-bun.webp",
+    "name": "Pan de Hamburguesa",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-hamburger-bun",
+    "aliases": [
+      "hamburger bun",
+      "burger bun"
+    ]
+  },
+  {
+    "path": "assets/food/vegetables/squash/vegetable-cucumber.webp",
+    "name": "Pepino",
+    "category": "Vegetales",
+    "folderCategory": "vegetables",
+    "subcategory": "squash",
+    "slug": "vegetable-cucumber",
+    "aliases": [
+      "cucumber"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-jagua.webp",
+    "name": "Jagua",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-jagua",
+    "aliases": [
+      "genipa",
+      "jagua",
+      "huito"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-star-fruit.webp",
+    "name": "Carambola",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-star-fruit",
+    "aliases": [
+      "star fruit",
+      "carambola"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-pomegranate.webp",
+    "name": "Granada",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-pomegranate",
+    "aliases": [
+      "pomegranate",
+      "granada"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-hog-plum.webp",
+    "name": "Jobo",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-hog-plum",
+    "aliases": [
+      "hog plum",
+      "jobo",
+      "spondias"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-spanish-lime.webp",
+    "name": "Limoncillo",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-spanish-lime",
+    "aliases": [
+      "spanish lime",
+      "guinep",
+      "mamoncillo",
+      "limoncillo",
+      "quenepa"
+    ]
+  },
+  {
+    "path": "assets/food/fruits/tropical/fruit-plum.webp",
+    "name": "Ciruela",
+    "category": "Frutas",
+    "folderCategory": "fruits",
+    "subcategory": "tropical",
+    "slug": "fruit-plum",
+    "aliases": [
+      "plum",
+      "ciruela"
+    ]
+  },
+  {
+    "path": "assets/food/bakery/bread/bakery-whole-wheat-bread.webp",
+    "name": "Pan Integral",
+    "category": "Panadería y Cereales",
+    "folderCategory": "bakery",
+    "subcategory": "bread",
+    "slug": "bakery-whole-wheat-bread",
+    "aliases": [
+      "whole wheat bread",
+      "wholemeal bread",
+      "pan integral"
+    ]
+  },
+  {
+    "path": "assets/food/legumes/beans/legume-fava-beans.webp",
+    "name": "Habas",
+    "category": "Legumbres",
+    "folderCategory": "legumes",
+    "subcategory": "beans",
+    "slug": "legume-fava-beans",
+    "aliases": [
+      "fava beans",
+      "broad beans",
+      "habas dulces"
+    ]
+  },
+  {
+    "path": "assets/food/spices/ground-spices/spice-nutmeg.webp",
+    "name": "Nuez Moscada",
+    "category": "Especias",
+    "folderCategory": "spices",
+    "subcategory": "ground-spices",
+    "slug": "spice-nutmeg",
+    "aliases": [
+      "nutmeg"
+    ]
+  },
+  {
+    "path": "assets/food/grains/cereals/grain-wheat.webp",
+    "name": "Trigo",
+    "category": "Cereales y Granos",
+    "folderCategory": "grains",
+    "subcategory": "cereals",
+    "slug": "grain-wheat",
+    "aliases": [
+      "wheat",
+      "bulgur",
+      "trigo bulgur"
+    ]
+  },
+  {
+    "path": "assets/food/meats/poultry/meat-chicken-gizzards.webp",
+    "name": "Molleja de Pollo",
+    "category": "Carnes",
+    "folderCategory": "meats",
+    "subcategory": "poultry",
+    "slug": "meat-chicken-gizzards",
+    "aliases": [
+      "chicken gizzards",
+      "gizzards",
+      "mollejas"
+    ]
+  },
+  {
+    "path": "assets/food/condiments/sweeteners/condiment-jelly.webp",
+    "name": "Jalea",
+    "category": "Condimentos",
+    "folderCategory": "condiments",
+    "subcategory": "sweeteners",
+    "slug": "condiment-jelly",
+    "aliases": [
+      "jelly"
+    ]
+  }
+]

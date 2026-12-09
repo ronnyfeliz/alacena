@@ -1,0 +1,513 @@
+{
+  "@@locale": "ro",
+  "appName": "Alacena",
+  "home": "Acasă",
+  "pantry": "Cămară",
+  "shopping": "Cumpărături",
+  "dishes": "Mâncăruri",
+  "settings": "Setări",
+  "addItem": "Adaugă articol",
+  "emptyPantry": "Cămara ta este goală.",
+  "randomDish": "Mâncare aleatorie",
+  "available": "Am",
+  "missing": "Lipsește",
+  "addMissing": "Adaugă ingredientele lipsă pe listă",
+  "theme": "Temă",
+  "language": "Limbă",
+  "system": "Sistem",
+  "light": "Luminos",
+  "dark": "Întunecat",
+  "save": "Salvează",
+  "cancel": "Anulează",
+  "delete": "Șterge",
+  "undo": "Anulează",
+  "shareDiagnosticLog": "Partajează jurnalul de erori",
+  "bought": "Cumpărat",
+  "itemName": "Nume",
+  "inputNameRequired": "Introdu un nume.",
+  "inputNameMin": "Numele trebuie să aibă cel puțin {min} caractere.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Numele nu poate depăși {max} caractere.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Introdu un nume valid care conține cel puțin o literă.",
+  "inputQuantityRequired": "Introdu o cantitate.",
+  "inputQuantityInvalid": "Introdu un număr valid, de exemplu 2 sau 2,5.",
+  "inputQuantityPositive": "Cantitatea trebuie să fie mai mare decât 0.",
+  "inputQuantityMax": "Cantitatea nu poate depăși {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Această unitate permite cel mult {n} zecimale.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Alege o unitate.",
+  "inputUnitUnsupported": "Unitatea {unit} nu este compatibilă cu acest produs.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Data nu poate depăși 10 ani.",
+  "inputExpiredWarning": "Acest produs este deja expirat.",
+  "inputIntegerRange": "Introdu un număr între {min} și {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Format neacceptat. Folosește JPG, PNG sau WebP.",
+  "inputPhotoTooLarge": "Imaginea depășește dimensiunea maximă de {max} MB.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Imaginea nu a putut fi citită. Alege alta.",
+  "inputReviewFields": "Verifică câmpurile evidențiate.",
+  "duplicateTitle": "Există deja un produs cu aceeași prezentare.",
+  "duplicateSum": "Adaugă la cel existent",
+  "duplicateSeparate": "Creează separat",
+  "openSettings": "Deschide setările",
+  "inputPhotoPermission": "Permisiunea este dezactivată. Deschide setările pentru a permite accesul.",
+  "category": "Categorie",
+  "quantity": "Cantitate",
+  "location": "Locație",
+  "faq": "Întrebări frecvente",
+  "terms": "Termeni și condiții",
+  "privacy": "Politica de confidențialitate",
+  "aboutAlacena": "Despre Alacena",
+  "aboutInnovatech": "Despre Innovatech",
+  "noRecipes": "Nu există preparate pentru acest moment al zilei.",
+  "freeOffline": "Gratuită, fără reclame și funcționează offline.",
+  "homeSummary": "Bucătăria ta, organizată așa cum îți place. {count} articole acasă.",
+  "pantryDescription": "Consultă și organizează alimentele.",
+  "shoppingDescription": "Notează ce îți trebuie și adaugă în cămară.",
+  "dishIdeasDescription": "Idei dominicane cu ce ai acasă.",
+  "informationDescription": "Informații, ajutor și condiții.",
+  "quickRegistration": "Adăugare rapidă",
+  "unitOptional": "Unitate",
+  "chooseGallery": "Alege din galerie",
+  "takePhoto": "Fă o fotografie",
+  "addPhoto": "Adaugă fotografie",
+  "addPhotoOptional": "Adaugă fotografie (opțional)",
+  "photoSelected": "Fotografie selectată",
+  "expirationDate": "Expiră la {date}",
+  "addExpirationOptional": "Adaugă data expirării (opțional)",
+  "emptyShopping": "Lista de cumpărături este goală.",
+  "assumedBasicsTitle": "Ingrediente de bază presupuse",
+  "assumedBasicsDescription": "Ingredientele activate sunt considerate disponibile în sugestii, chiar dacă nu sunt înregistrate în cămară.",
+  "dishTimeDescription": "În funcție de ingrediente și de momentul zilei",
+  "onlyOneMissing": "Lipsește un singur ingredient",
+  "matchPercentage": "{percent}% potrivire",
+  "optionalIngredient": "Opțional",
+  "expirationNotificationTitle": "Alacena: verifică alimentele",
+  "expirationNotificationBody": "{name} expiră astăzi.",
+  "expirationChannelName": "Alerte de expirare",
+  "expirationChannelDescription": "Alerte locale privind datele de expirare.",
+  "loadingFailed": "{error, select, other{}}Informațiile nu au putut fi încărcate. Încearcă din nou.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Alimente",
+  "categoryMeat": "Carne",
+  "categoryDairy": "Lactate",
+  "categoryGrains": "Cereale",
+  "categorySpices": "Condimente",
+  "categoryCondiments": "Ingrediente",
+  "categoryBeverages": "Băuturi",
+  "categoryCleaning": "Curățenie",
+  "categoryOther": "Altele",
+  "backupCopy": "Restaurare copie\nDată: [%date%] - Schemă: [%schema%] - [%photoSummary%] Aceasta va înlocui datele curente din Alacena. Dacă validarea finală eșuează, baza de date anterioară va fi restaurată dacă este posibil.\nFotografii incluse: [%count%].\nAceastă copie veche nu conține fotografii.\nCopii de rezervă\nCopiile sunt create și stocate local. Copia automată este păstrată în spațiul privat al aplicației; exportă una pentru a o salva în afara dispozitivului. Android decide când rulează sarcinile automate.\nCopie automată\nUltima copie automată\nEroare: [%error%]\nNu a fost finalizată încă nicio copie automată.\nFrecvență\nZilnică\nSăptămânală\nCopii automate păstrate\nCreează și exportă copie\nRestaurează o copie\nCopiile includ baza de date și fotografiile salvate în aplicație. Copiile automate sunt păstrate conform limitei alese, împreună cu până la cinci exporturi manuale. Dezinstalarea poate șterge toate copiile locale.\nFișierul este invalid sau depășește 64 MB.\nNu s-a putut deschide selectorul de fișiere: [%error%]\nNu s-a putut citi fișierul: [%error%]\nCopia de rezervă este invalidă: [%error%]\nNu s-a putut restaura copia: [%error%]\nCopia a fost restaurată cu succes.\nNu s-a putut crea copia: [%error%]\nCopie creată. Păstreaz-o într-un loc sigur.\nNu s-a putut actualiza programarea automată: [%error%]\nRestaurează\nCopie de rezervă Alacena",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Nu s-au putut încărca setările de sunet.\nEfecte sonore\nNu s-a putut salva: [%error%]\nVolum efecte",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Dezvoltată de Innovatech\nSigla oficială Alacena\nInformații legale\nUtilizarea inteligenței artificiale\nCredite\nLicențe open source\nVezi licențele incluse\nConsultă licențele Flutter, Dart și ale dependențelor incluse în Alacena.\nArată licențele\nVersiunea 1.0.0 - Dezvoltată de Innovatech\nÎn caz de neconcordanță, prevalează versiunea în limba spaniolă.\nCitește versiunea completă pe web\nCredite și atribuiri",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Ce este Alacena\nAlacena este o aplicație gratuită, fără reclame și offline pentru organizarea cămării, a cumpărăturilor și a preparatelor dominicane de pe dispozitivul tău.\nObiectiv\nSă ajute familiile să urmărească ce au în casă, să reducă risipa și să planifice ușor cumpărăturile și mesele.\nFuncționalități principale\nInventar cămară, listă de cumpărături, istoric, rețete/preparate, notificări locale, copii de rezervă locale și setări pentru limbă, aspect și sunete.\nBeneficii\nDatele tale rămân pe dispozitiv, funcționează fără internet și te ajută să decizi rapid ce să cumperi sau să gătești.\nVersiune\nVersiunea 1.0.0 - Dezvoltată de Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Cine suntem\nInnovatech dezvoltă aplicații, platforme și soluții digitale din Baní, Peravia, Republica Dominicană.\nMisiune\nCrearea de soluții digitale utile, accesibile și de încredere care simplifică sarcinile zilnice.\nViziune\nApropierea tehnologiei de cât mai mulți oameni prin produse simple, centrate pe nevoile lor.\nServicii\nDezvoltare software, aplicații mobile, platforme web și soluții digitale.\nContact\nE-mail: innovatech.1801@gmail.com | Site: https://innovatech1801.netlify.app/\nVersiuni și suport\nConsultă site-ul oficial pentru versiuni, suport și canale de contact. Licența comercială asociată este o identificare comercială informală și nu constituie licență guvernamentală sau înregistrare la registrul comerțului.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Site oficial\nPolitica de confidențialitate\nTermeni\nMențiuni legale\nLicență comercială (identificare informală)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Notă",
+  "noteOptional": "Opțional",
+  "noteSemanticLabel": "Notă, opțional",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Nota nu poate depăși {max} caractere.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Editează articolul",
+  "shareShoppingList": "Distribuie lista de cumpărături",
+  "quickAddWithNote": "Adaugă cu notă",
+  "addNote": "Adaugă notă",
+  "faqCopy": "Cum adaug produse?\nDin Cămară atinge Adaugă și completează numele, categoria, cantitatea și unitatea.\nCum înregistrez cumpărăturile?\nDin Cumpărături bifează articolele cumpărate sau folosește istoricul pentru a vedea achizițiile.\nCum creez categorii?\nCând creezi sau editezi un produs, alege categoria disponibilă cea mai potrivită.\nCum mut produse?\nEditează produsul și actualizează locația/cantitatea, sau folosește Mișcări în Cămară.\nCum restaurez datele?\nMergi la Setări > Copii de rezervă și folosește Restaurare copie pentru a importa un fișier .alacena.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Gestionarea inventarului\nAlacena salvează inventarul, cumpărăturile și notele local pentru a-ți gestiona cămara.\nInformații stocate\nAplicația poate salva pe dispozitiv nume de produse, cantități, categorii, fotografii, note și preferințe.\nCopii de rezervă\nPoți crea copii locale .alacena. Acestea părăsesc dispozitivul doar când alegi să le exporți.\nSincronizare\nNu există sincronizare automată sau transmitere de date către serverele Innovatech în această versiune.\nSite și suport Innovatech\nDacă contactezi Innovatech prin web/e-mail, se aplică politica de confidențialitate a acelui canal.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Utilizarea aplicației\nAlacena este oferită pentru uz personal/local pentru gestionarea inventarului, cumpărăturilor și rețetelor în mod legal și responsabil.\nStocare locală\nDatele sunt salvate local pe dispozitiv. Ești responsabil de protejarea dispozitivului și a copiilor exportate.\nSincronizare\nVersiunea actuală nu sincronizează date în cloud și nu transmite automat inventarul.\nResponsabilitatea datelor\nVerifică expirările, alergiile, starea alimentelor și siguranța înainte de consum sau preparare.\nProprietate intelectuală și modificări\nMarca, designul și software-ul Alacena aparțin Innovatech sau licențiatorilor săi. Innovatech poate actualiza aplicația și acești termeni.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena nu rulează modele de inteligență artificială și nu trimite datele de inventar către servicii AI. Sugestiile de preparate sunt calculate local comparând ingredientele disponibile cu momentul zilei.\nÎn timpul dezvoltării au fost folosite instrumente AI pentru programare și redactare. Innovatech rămâne responsabilă pentru revizuirea software-ului și a conținutului publicat. Rețetele au scop informativ; verifică ingredientele, alergiile, expirările și siguranța preparării.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Nu s-a putut deschide linkul: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Notificări",
+  "noPendingNotifications": "Nu există alerte de expirare în așteptare.",
+  "expiredDate": "Expirat la {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Frecvența automată de copie",
+  "backupNever": "Niciodată",
+  "backupDaily": "Zilnic",
+  "backupWeekly": "Săptămânal",
+  "backupMonthly": "Lunar",
+  "backupEveryThreeMonths": "La fiecare 3 luni",
+  "backupEveryNDays": "La fiecare {days} zile",
+  "backupCustomDays": "Zile între copieri",
+  "backupLast": "Ultima copie",
+  "backupNext": "Următoarea copie",
+  "retry": "Reîncearcă",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Descriere",
+  "dishIngredientsTitle": "Ingrediente",
+  "dishRecipeTitle": "Rețetă",
+  "locrioVariantsTitle": "Variante de Locrio",
+  "baseRecipeTitle": "Rețetă de bază",
+  "relatedRecipesTitle": "Rețete similare",
+  "variantLabel": "Variantă",
+  "backupCustomRange": "Introduceți un număr de la 1 la 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "Când limita este atinsă, cea mai veche copie automată va fi ștearsă automat.",
+  "backupRetentionDeleteConfirm": "Există {count} copii automate valide peste noua limită. Ștergi cele mai vechi {count}? Exporturile manuale și copiile de siguranță înainte de restaurare nu vor fi afectate.",
+  "backupRetentionEvent": "Copia din {date} a fost ștearsă din cauza limitei de {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Distribuie rețeta",
+  "purchaseHistory": "Istoricul cumpărăturilor",
+  "purchaseHistoryEmpty": "Nu există încă achiziții în istoric.",
+  "purchaseReversalPrompt": "Anulezi această achiziție și readaugi produsul în listă?",
+  "purchaseReversalConflict": "Achiziția nu poate fi anulată deoarece stocul s-a modificat ulterior. Datele nu au fost modificate.",
+  "purchaseReversalSuccess": "Achiziție anulată; produsul a revenit în listă.",
+  "deletePurchasePrompt": "Ștergi această înregistrare de achiziție?",
+  "newRecipe": "Rețetă nouă",
+  "recipeNameSemantic": "Numele rețetei, obligatoriu",
+  "recipeDescriptionLimit": "Maximum 500 de caractere",
+  "recipeMealTypes": "Momentul mesei",
+  "recipeServings": "Porții",
+  "recipePrepTime": "Preparare (min)",
+  "recipeCookTime": "Gătire (min)",
+  "recipeDifficulty": "Dificultate",
+  "recipeEasy": "Ușoară",
+  "recipeMedium": "Medie",
+  "recipeHard": "Dificilă",
+  "favoriteRecipe": "Favorită",
+  "recipeFindIngredient": "Caută ingredient",
+  "recipeIngredientQuantity": "Cantitate",
+  "recipeAtTaste": "După gust",
+  "recipeStepLimit": "Fiecare pas trebuie să conțină 1–500 de caractere.",
+  "recipeNoteLimit": "Maximum 1000 de caractere",
+  "recipeBreakfast": "Mic dejun",
+  "recipeLunch": "Prânz",
+  "recipeDinner": "Cină",
+  "recipeAnytime": "Oricând",
+  "recipeDraftQuestion": "A fost găsită o ciornă salvată. Continui editarea?",
+  "recipeContinueDraft": "Continuă editarea",
+  "recipeDiscardDraft": "Șterge ciorna",
+  "recipeDiscardChanges": "Renunți la modificări?",
+  "recipeSimilarPrompt": "Ai vrut să spui «{name}»?",
+  "recipeNameDuplicatePrompt": "Ai deja o rețetă cu acest nume. Salvezi oricum?",
+  "recipeSaveFailed": "Nu s-a putut salva rețeta. Încearcă din nou.",
+  "recipeLoadFailed": "Nu s-a putut încărca rețeta.",
+  "recipeIngredientLimit": "Maximum 60 de ingrediente.",
+  "moveUp": "Mută mai sus",
+  "moveDown": "Mută mai jos",
+  "recipeAliases": "Denumiri alternative, separate prin virgulă",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Rețetă salvată.",
+  "recipeDraftTitle": "Ciornă rețetă",
+  "recipeCreateIngredient": "Creează ingredient",
+  "recipeDefaultUnit": "Unitate implicită",
+  "recipeNameDuplicate": "Numele rețetei există deja",
+  "recipeAddIngredient": "Adaugă ingredient",
+  "recipeAddStep": "Adaugă pas",
+  "recipeUnsavedQuestion": "Modificările tale vor fi salvate ca ciornă locală.",
+  "recipeEdit": "Editează rețeta",
+  "favoritesOnly": "Doar favorite",
+  "noFavoriteDishes": "Nu ai încă preparate favorite.",
+  "allFilter": "Toate",
+  "breakfastFilter": "Mic dejun",
+  "lunchFilter": "Prânz",
+  "snackFilter": "Gustare",
+  "dinnerFilter": "Cină",
+  "drinksFilter": "Băuturi",
+  "dessertsFilter": "Deserturi",
+  "snacksFilter": "Gustări",
+  "close": "Închide",
+  "edit": "Editează",
+  "expirationLabel": "Expirare",
+  "pantrySingleProduct": "1 produs înregistrat",
+  "pantryMultipleProducts": "{count} produse înregistrate",
+  "pantryFilteredCount": "Se afișează {shown} din {total}",
+  "pantrySearchHint": "Caută după nume, categorie, locație sau notă",
+  "clearSearch": "Șterge căutarea",
+  "filtersLabel": "Filtre",
+  "clearFilters": "Șterge filtrele",
+  "filterExpired": "Expirate",
+  "filterExpiringSoon": "Expiră curând",
+  "filterNoExpiration": "Fără expirare",
+  "quantityAvailable": "Disponibil (> 1)",
+  "quantityLow": "Stoc redus (≤ 1)",
+  "quantityOut": "Epuizat",
+  "noFilterResults": "Niciun produs nu corespunde căutării sau filtrelor.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Vezi fotografia",
+  "zoomReset": "Resetează zoom",
+  "imageLoadFailed": "Nu s-a putut încărca imaginea.",
+  "recommendedDrinkTitle": "Băutură recomandată",
+  "recommendedDishTitle": "Preparat recomandat",
+  "pairingReasonCitrusSavory": "Aciditatea citrică și prospețimea echilibrează preparatele bogate și prăjite.",
+  "pairingReasonCitrusSeafood": "Notele citrice pun în valoare prospețimea peștelui și a fructelor de mare.",
+  "pairingReasonWarmBreakfast": "Notele calde și prăjite se potrivesc natural cu micul dejun și gustările.",
+  "pairingReasonWarmDessert": "Textura sa caldă și cremoasă se armonizează cu deserturile tradiționale.",
+  "pairingReasonHerbalLight": "Notele din plante și digestive completează mâncărurile ușoare și supele.",
+  "pairingReasonSmoothieSavory": "Textura cremoasă și dulceața fructată contrastează plăcut cu gustările sărate.",
+  "pairingReasonEarthyBalanced": "Oferă prospețime naturală și un contrast blând pentru mese echilibrate.",
+  "pairingReasonFestiveRoast": "Notele condimentate evidențiază deserturile tradiționale și fripturile.",
+  "pairingReasonGeneral": "O asociere răcoritoare și echilibrată pentru acest preparat.",
+  "recipeMinutesShort": "{minutes} min",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Preparatul ideal",
+  "idealDishSubtitle": "Cea mai bună potrivire cu cămara ta",
+  "randomDishTitle": "Preparat aleatoriu",
+  "randomDishSubtitle": "Lasă-te surprins de o alegere aleatorie",
+  "toastMarkedBought": "Articol marcat ca cumpărat",
+  "toastShoppingDeleted": "Articol șters",
+  "toastPantryAdded": "Articol adăugat în cămară",
+  "toastPantryDeleted": "Articol eliminat din cămară",
+  "toastChangesSaved": "Modificări salvate",
+  "toastShoppingAdded": "Articol adăugat pe lista de cumpărături",
+  "toastIngredientsAdded": "Ingrediente adăugate în lista de cumpărături",
+  "toastMarkedOutOfStock": "Articol marcat ca epuizat",
+  "toastRecipeDeleted": "Rețetă ștearsă",
+  "toastActionFailed": "Nu s-a putut finaliza acțiunea",
+  "contextViewDetails": "Vezi detalii",
+  "contextEditInfo": "Editează informațiile",
+  "contextEditQuantity": "Editează cantitatea",
+  "contextUpdateInfo": "Actualizează informațiile",
+  "contextMarkOutOfStock": "Marchează ca epuizat",
+  "contextMarkBought": "Marchează ca cumpărat",
+  "contextAddToShopping": "Adaugă pe lista de cumpărături",
+  "contextAddToPantry": "Adaugă în cămară",
+  "contextViewRecipe": "Vezi rețeta completă",
+  "contextAddFavorite": "Adaugă la favorite",
+  "contextRemoveFavorite": "Elimină de la favorite",
+  "contextAddIngredientsToShopping": "Adaugă ingredientele în listă",
+  "contextShare": "Distribuie",
+  "contextViewInfo": "Vezi informații",
+  "variantsTitle": "Variante",
+  "shoppingSearchHint": "Caută după nume, categorie, unitate sau notă",
+  "filterPending": "În așteptare",
+  "filterBought": "Cumpărate",
+  "filterToday": "Astăzi",
+  "filterLast7Days": "Ultimele 7 zile",
+  "filterOlder": "Mai vechi",
+  "noShoppingFilterResults": "Niciun articol nu corespunde căutării sau filtrelor active.",
+  "shoppingSingleItem": "1 articol pe listă",
+  "shoppingMultipleItems": "{count} articole pe listă",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Setări generale",
+  "legalAndSupport": "Informații legale și suport",
+  "appliancesTitle": "Electrocasnice",
+  "appliancesDescription": "Gestionează aparatele de bucătărie pentru recomandări personalizate.",
+  "soundsTitle": "Sunete",
+  "creditsTitle": "Credite",
+  "legalHubTitle": "Centru legal și credite",
+  "openSourceLicensesTitle": "Licențe open source",
+  "usageGuideTitle": "Ghid de utilizare",
+  "contactSupportTitle": "Contact și suport",
+  "backupsTitle": "Copii de rezervă",
+  "innovatechTermsTitle": "Termeni Innovatech",
+  "innovatechPrivacyTitle": "Confidențialitate Innovatech",
+  "deviceDataPrivacyNote": "Datele tale rămân pe dispozitiv. Poți exporta baza de date și fotografiile asociate.",
+  "searchFoodHint": "Caută aliment...",
+  "withPhotoFilter": "Cu foto",
+  "missingFirstSort": "Lipsă mai întâi",
+  "noResultsLabel": "Fără rezultate",
+  "selectOptionLabel": "Selectează opțiunea",
+  "searchOptionHint": "Caută opțiune..."
+}

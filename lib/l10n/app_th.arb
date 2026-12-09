@@ -1,0 +1,513 @@
+{
+  "@@locale": "th",
+  "appName": "Alacena",
+  "home": "หน้าหลัก",
+  "pantry": "ห้องเก็บอาหาร",
+  "shopping": "รายการซื้อของ",
+  "dishes": "เมนูอาหาร",
+  "settings": "การตั้งค่า",
+  "addItem": "เพิ่มรายการ",
+  "emptyPantry": "ห้องเก็บอาหารของคุณว่างเปล่า",
+  "randomDish": "สุ่มเมนูอาหาร",
+  "available": "มีแล้ว",
+  "missing": "ขาด",
+  "addMissing": "เพิ่มวัตถุดิบที่ขาดลงในรายการ",
+  "theme": "ธีม",
+  "language": "ภาษา",
+  "system": "ระบบ",
+  "light": "สว่าง",
+  "dark": "มืด",
+  "save": "บันทึก",
+  "cancel": "ยกเลิก",
+  "delete": "ลบ",
+  "undo": "เลิกทำ",
+  "shareDiagnosticLog": "แชร์บันทึกข้อผิดพลาด",
+  "bought": "ซื้อแล้ว",
+  "itemName": "ชื่อ",
+  "inputNameRequired": "กรอกชื่อ",
+  "inputNameMin": "ชื่อต้องมีอย่างน้อย {min} ตัวอักษร",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "ชื่อต้องไม่เกิน {max} ตัวอักษร",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "กรอกชื่อที่ถูกต้องและมีตัวอักษรอย่างน้อยหนึ่งตัว",
+  "inputQuantityRequired": "กรอกจำนวน",
+  "inputQuantityInvalid": "กรอกตัวเลขที่ถูกต้อง เช่น 2 หรือ 2.5",
+  "inputQuantityPositive": "จำนวนต้องมากกว่า 0",
+  "inputQuantityMax": "จำนวนต้องไม่เกิน {max}",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "หน่วยนี้รองรับทศนิยมได้ไม่เกิน {n} ตำแหน่ง",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "เลือกหน่วย",
+  "inputUnitUnsupported": "หน่วย {unit} ไม่เหมาะกับสินค้านี้",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "วันที่ต้องไม่เกิน 10 ปีนับจากวันนี้",
+  "inputExpiredWarning": "สินค้านี้หมดอายุแล้ว",
+  "inputIntegerRange": "กรอกตัวเลขระหว่าง {min} ถึง {max}",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "รูปแบบไม่รองรับ ใช้ JPG, PNG หรือ WebP",
+  "inputPhotoTooLarge": "รูปภาพมีขนาดเกิน {max} MB",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "อ่านรูปภาพไม่ได้ โปรดเลือกรูปอื่น",
+  "inputReviewFields": "ตรวจสอบช่องที่ทำเครื่องหมาย",
+  "duplicateTitle": "มีสินค้าที่มีรูปแบบเดียวกันอยู่แล้ว",
+  "duplicateSum": "เพิ่มไปยังรายการเดิม",
+  "duplicateSeparate": "สร้างแยกต่างหาก",
+  "openSettings": "เปิดการตั้งค่า",
+  "inputPhotoPermission": "ปิดสิทธิ์การเข้าถึงอยู่ โปรดเปิดการตั้งค่าเพื่ออนุญาต",
+  "category": "หมวดหมู่",
+  "quantity": "จำนวน",
+  "location": "ตำแหน่ง",
+  "faq": "คำถามที่พบบ่อย",
+  "terms": "ข้อกำหนดและเงื่อนไข",
+  "privacy": "นโยบายความเป็นส่วนตัว",
+  "aboutAlacena": "เกี่ยวกับ Alacena",
+  "aboutInnovatech": "เกี่ยวกับ Innovatech",
+  "noRecipes": "ไม่มีเมนูสำหรับช่วงเวลานี้",
+  "freeOffline": "ฟรี ไม่มีโฆษณา และใช้งานแบบออฟไลน์ได้",
+  "homeSummary": "จัดครัวในแบบของคุณ มี {count} รายการในบ้าน",
+  "pantryDescription": "ดูและจัดระเบียบอาหารของคุณ",
+  "shoppingDescription": "จดสิ่งที่ต้องซื้อแล้วเพิ่มไปยังห้องเก็บอาหาร",
+  "dishIdeasDescription": "ไอเดียอาหารโดมินิกันจากวัตถุดิบที่มีในบ้าน",
+  "informationDescription": "ข้อมูล ความช่วยเหลือ และข้อกำหนด",
+  "quickRegistration": "เพิ่มรายการด่วน",
+  "unitOptional": "หน่วย",
+  "chooseGallery": "เลือกจากแกลเลอรี",
+  "takePhoto": "ถ่ายภาพ",
+  "addPhoto": "เพิ่มรูปภาพ",
+  "addPhotoOptional": "เพิ่มรูปภาพ (ไม่บังคับ)",
+  "photoSelected": "เลือกรูปภาพแล้ว",
+  "expirationDate": "หมดอายุ {date}",
+  "addExpirationOptional": "เพิ่มวันหมดอายุ (ไม่บังคับ)",
+  "emptyShopping": "รายการซื้อของว่างเปล่า",
+  "assumedBasicsTitle": "วัตถุดิบพื้นฐานที่ถือว่ามี",
+  "assumedBasicsDescription": "วัตถุดิบที่เปิดใช้งานจะถือว่ามีสำหรับการแนะนำเมนู แม้ไม่ได้บันทึกไว้ในห้องเก็บอาหาร",
+  "dishTimeDescription": "แนะนำตามวัตถุดิบและช่วงเวลา",
+  "onlyOneMissing": "ขาดวัตถุดิบเพียง 1 อย่าง",
+  "matchPercentage": "ตรงกัน {percent}%",
+  "optionalIngredient": "ไม่บังคับ",
+  "expirationNotificationTitle": "Alacena: ตรวจสอบอาหารของคุณ",
+  "expirationNotificationBody": "{name} หมดอายุวันนี้",
+  "expirationChannelName": "การแจ้งเตือนวันหมดอายุ",
+  "expirationChannelDescription": "การแจ้งเตือนในอุปกรณ์เกี่ยวกับวันหมดอายุของอาหาร",
+  "loadingFailed": "{error, select, other{}}โหลดข้อมูลนี้ไม่สำเร็จ โปรดลองอีกครั้ง",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "ของชำ",
+  "categoryMeat": "เนื้อสัตว์",
+  "categoryDairy": "ผลิตภัณฑ์นม",
+  "categoryGrains": "ธัญพืช",
+  "categorySpices": "เครื่องเทศ",
+  "categoryCondiments": "เครื่องปรุง",
+  "categoryBeverages": "เครื่องดื่ม",
+  "categoryCleaning": "ผลิตภัณฑ์ทำความสะอาด",
+  "categoryOther": "อื่น ๆ",
+  "backupCopy": "กู้คืนข้อมูลสำรอง\nวันที่: [%date%] - โครงสร้าง: [%schema%] - [%photoSummary%] การดำเนินการนี้จะแทนที่ข้อมูล Alacena ปัจจุบัน หากการตรวจสอบขั้นสุดท้ายล้มเหลว ระบบจะกู้คืนฐานข้อมูลก่อนหน้าให้หากทำได้\nรูปภาพที่รวมอยู่: [%count%] รูป\nข้อมูลสำรองรุ่นเก่านี้ไม่มีรูปภาพ\nการสำรองข้อมูล\nข้อมูลสำรองถูกสร้างและจัดเก็บในเครื่อง ข้อมูลสำรองอัตโนมัติจะอยู่ในพื้นที่ส่วนตัวของแอป กรุณาส่งออกเพื่อเก็บไว้นอกอุปกรณ์ ระบบ Android จะกำหนดเวลาการทำงานอัตโนมัติ\nสำรองข้อมูลอัตโนมัติ\nสำรองอัตโนมัติล่าสุด\nข้อผิดพลาด: [%error%]\nยังไม่มีการสำรองข้อมูลอัตโนมัติที่เสร็จสมบูรณ์\nความถี่\nรายวัน\nรายสัปดาห์\nจำนวนสำรองอัตโนมัติที่เก็บไว้\nสร้างและส่งออกข้อมูลสำรอง\nกู้คืนข้อมูลสำรอง\nข้อมูลสำรองประกอบด้วยฐานข้อมูลและรูปภาพที่บันทึกไว้ในแอป ระบบจะเก็บสำรองอัตโนมัติตามจำนวนที่เลือก รวมถึงส่งออกด้วยตนเองได้สูงสุด 5 รายการ การถอนการติดตั้งอาจลบข้อมูลสำรองในเครื่องทั้งหมด\nไฟล์ไม่ถูกต้องหรือมีขนาดเกิน 64 MB\nไม่สามารถเปิดหน้าต่างเลือกไฟล์: [%error%]\nไม่สามารถอ่านไฟล์: [%error%]\nข้อมูลสำรองไม่ถูกต้อง: [%error%]\nไม่สามารถกู้คืนข้อมูลสำรอง: [%error%]\nกู้คืนข้อมูลสำรองเรียบร้อยแล้ว\nไม่สามารถสร้างข้อมูลสำรอง: [%error%]\nสร้างข้อมูลสำรองแล้ว โปรดเก็บไว้ในที่ปลอดภัย\nไม่สามารถอัปเดตกำหนดเวลาอัตโนมัติ: [%error%]\nกู้คืน\nข้อมูลสำรอง Alacena",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "ไม่สามารถโหลดการตั้งค่าเสียงได้\nเอฟเฟกต์เสียง\nไม่สามารถบันทึก: [%error%]\nระดับเสียงเอฟเฟกต์",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "พัฒนาโดย Innovatech\nโลโก้อย่างเป็นทางการของ Alacena\nข้อมูลทางกฎหมาย\nการใช้ปัญญาประดิษฐ์\nกิตติกรรมประกาศ\nใบอนุญาตโอเพนซอร์ส\nดูใบอนุญาตที่รวมอยู่\nดูใบอนุญาตของ Flutter, Dart และไลบรารีที่ใช้ใน Alacena\nแสดงใบอนุญาต\nเวอร์ชัน 1.0.0 - พัฒนาโดย Innovatech\nหากมีความแตกต่าง ให้ยึดตามฉบับภาษาสเปนเป็นหลัก\nอ่านฉบับเต็มบนเว็บ\nกิตติกรรมประกาศและแหล่งที่มา",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Alacena คืออะไร\nAlacena เป็นแอปออฟไลน์ฟรี ไม่มีโฆษณา สำหรับจัดการคลังอาหาร รายการซื้อของ และเมนูโดมินิกันบนอุปกรณ์ของคุณ\nวัตถุประสงค์\nช่วยให้ครอบครัวติดตามวัตถุดิบที่มี ลดขยะอาหาร และวางแผนซื้อของรวมถึงมื้ออาหารได้ง่ายขึ้น\nฟีเจอร์หลัก\nคลังอาหาร รายการซื้อของ ประวัติ สูตรอาหารและเมนู การแจ้งเตือนในเครื่อง การสำรองข้อมูลในเครื่อง และการตั้งค่าภาษา รูปลักษณ์ และเสียง\nข้อดี\nข้อมูลของคุณอยู่บนอุปกรณ์ ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต และช่วยให้ตัดสินใจซื้อหรือทำอาหารได้รวดเร็ว\nเวอร์ชัน\nเวอร์ชัน 1.0.0 - พัฒนาโดย Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "เราคือใคร\nInnovatech พัฒนาแอป แพลตฟอร์ม และโซลูชันดิจิทัลจากบานี เปราเวีย สาธารณรัฐโดมินิกัน\nพันธกิจ\nสร้างสรรค์โซลูชันดิจิทัลที่มีประโยชน์ เข้าถึงง่าย และเชื่อถือได้ เพื่อช่วยให้กิจวัตรประจำวันสะดวกขึ้น\nวิสัยทัศน์\nนำเทคโนโลยีเข้าถึงผู้คนมากขึ้นผ่านผลิตภัณฑ์ที่เรียบง่ายและตอบโจทย์ผู้ใช้\nบริการ\nพัฒนาซอฟต์แวร์ แอปมือถือ แพลตฟอร์มเว็บ และโซลูชันดิจิทัล\nติดต่อ\nอีเมล: innovatech.1801@gmail.com | เว็บไซต์: https://innovatech1801.netlify.app/\nเวอร์ชันและการสนับสนุน\nดูเว็บไซต์ทางการสำหรับเวอร์ชัน การสนับสนุน และช่องทางติดต่อ ใบอนุญาตประกอบธุรกิจที่เชื่อมโยงเป็นเพียงข้อมูลระบุเชิงพาณิชย์อย่างไม่เป็นทางการ มิใช่ใบอนุญาตจากรัฐหรือการจดทะเบียนพาณิชย์",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "เว็บไซต์ทางการ\nนโยบายความเป็นส่วนตัว\nข้อกำหนด\nประกาศทางกฎหมาย\nใบอนุญาตเชิงพาณิชย์ (ระบุอย่างไม่เป็นทางการ)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "บันทึกเพิ่มเติม",
+  "noteOptional": "ไม่บังคับ",
+  "noteSemanticLabel": "หมายเหตุ ไม่บังคับ",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "หมายเหตุต้องไม่เกิน {max} อักขระ",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "แก้ไขรายการ",
+  "shareShoppingList": "แชร์รายการซื้อของ",
+  "quickAddWithNote": "เพิ่มพร้อมหมายเหตุ",
+  "addNote": "เพิ่มหมายเหตุ",
+  "faqCopy": "เพิ่มสินค้าอย่างไร?\nในหน้าคลังอาหาร แตะ เพิ่ม แล้วกรอกชื่อ หมวดหมู่ จำนวน และหน่วย\nบันทึกการซื้ออย่างไร?\nในหน้ารายการซื้อของ ให้ติ๊กรายการที่ซื้อแล้ว หรือดูประวัติการซื้อเพื่อตรวจสอบรายการที่บันทึก\nสร้างหมวดหมู่อย่างไร?\nขณะสร้างหรือแก้ไขสินค้า ให้เลือกหมวดหมู่ที่มีอยู่ที่ตรงกับสินค้ามากที่สุด\nย้ายสินค้าอย่างไร?\nแก้ไขสินค้าเพื่ออัปเดตตำแหน่งหรือจำนวน หรือดูประวัติความเคลื่อนไหวในคลังอาหาร\nกู้คืนข้อมูลอย่างไร?\nไปที่ การตั้งค่า > การสำรองข้อมูล แล้วเลือก กู้คืนข้อมูลสำรอง เพื่อนำเข้าไฟล์ .alacena",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "การจัดการคลังสินค้า\nAlacena จัดเก็บคลังอาหาร รายการซื้อของ และบันทึกไว้ในเครื่องเพื่อให้คุณจัดการครัวได้สะดวก\nข้อมูลที่จัดเก็บ\nแอปอาจจัดเก็บชื่อสินค้า จำนวน หมวดหมู่ รูปภาพ บันทึก และการตั้งค่าไว้บนอุปกรณ์\nการสำรองข้อมูล\nคุณสามารถสร้างไฟล์สำรอง .alacena ในเครื่องได้ โดยข้อมูลจะออกจากอุปกรณ์เมื่อคุณเลือกส่งออกเท่านั้น\nการซิงค์\nเวอร์ชันนี้ไม่มีการซิงค์คลาวด์อัตโนมัติหรือส่งข้อมูลไปยังเซิร์ฟเวอร์ของ Innovatech\nเว็บไซต์และการสนับสนุนของ Innovatech\nหากติดต่อ Innovatech ผ่านเว็บหรืออีเมล นโยบายความเป็นส่วนตัวของช่องทางนั้นจะมีผลบังคับใช้",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "การใช้งานแอป\nAlacena มีให้ใช้งานส่วนบุคคล/ในเครื่อง เพื่อจัดการคลังสินค้า การซื้อของ และสูตรอาหารอย่างถูกต้องและรับผิดชอบ\nการจัดเก็บในเครื่อง\nข้อมูลถูกเก็บไว้ในเครื่องของคุณ คุณมีหน้าที่ดูแลความปลอดภัยของอุปกรณ์และไฟล์สำรองที่ส่งออก\nการซิงค์\nเวอร์ชันปัจจุบันไม่ซิงค์ข้อมูลขึ้นคลาวด์และไม่ส่งคลังสินค้าของคุณโดยอัตโนมัติ\nความรับผิดชอบด้านข้อมูล\nกรุณาตรวจสอบวันหมดอายุ อาการแพ้ สภาพอาหาร และความปลอดภัยก่อนบริโภคหรือปรุงอาหารทุกครั้ง\nทรัพย์สินทางปัญญาและการเปลี่ยนแปลง\nเครื่องหมาย การออกแบบ และซอฟต์แวร์ของ Alacena เป็นกรรมสิทธิ์ของ Innovatech หรือผู้ให้สิทธิ์ Innovatech อาจอัปเดตแอปและข้อกำหนดนี้ได้",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena ไม่ได้ประมวลผลโมเดลปัญญาประดิษฐ์ และไม่ส่งข้อมูลคลังสินค้าไปยังบริการ AI คำแนะนำเมนูคำนวณในเครื่องโดยเปรียบเทียบวัตถุดิบที่มีกับช่วงเวลาของวัน\nระหว่างการพัฒนาได้มีการใช้เครื่องมือ AI เพื่อช่วยเขียนโค้ดและเรียบเรียงข้อความ ทั้งนี้ Innovatech ยังคงรับผิดชอบในการตรวจสอบซอฟต์แวร์และเนื้อหาที่เผยแพร่ สูตรอาหารมีไว้เพื่อเป็นข้อมูล โปรดตรวจสอบวัตถุดิบ อาการแพ้ วันหมดอายุ และความปลอดภัยในการปรุง",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "ไม่สามารถเปิดลิงก์: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "การแจ้งเตือน",
+  "noPendingNotifications": "ไม่มีการแจ้งเตือนวันหมดอายุที่ค้างอยู่",
+  "expiredDate": "หมดอายุ {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "ความถี่ในการสำรองข้อมูลอัตโนมัติ",
+  "backupNever": "ไม่ทำ",
+  "backupDaily": "ทุกวัน",
+  "backupWeekly": "ทุกสัปดาห์",
+  "backupMonthly": "ทุกเดือน",
+  "backupEveryThreeMonths": "ทุก 3 เดือน",
+  "backupEveryNDays": "ทุก {days} วัน",
+  "backupCustomDays": "จำนวนวันระหว่างการสำรอง",
+  "backupLast": "สำรองล่าสุด",
+  "backupNext": "สำรองถัดไป",
+  "retry": "ลองอีกครั้ง",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "คำอธิบาย",
+  "dishIngredientsTitle": "ส่วนผสม",
+  "dishRecipeTitle": "สูตรอาหาร",
+  "locrioVariantsTitle": "สูตรโลคริโอแบบต่างๆ",
+  "baseRecipeTitle": "สูตรหลัก",
+  "relatedRecipesTitle": "สูตรที่เกี่ยวข้อง",
+  "variantLabel": "สูตรย่อย",
+  "backupCustomRange": "กรอกจำนวน 1 ถึง 365",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "เมื่อถึงขีดจำกัด ระบบจะลบข้อมูลสำรองอัตโนมัติที่เก่าที่สุดโดยอัตโนมัติ",
+  "backupRetentionDeleteConfirm": "มีสำรองอัตโนมัติที่ใช้งานได้ {count} รายการเกินขีดจำกัดใหม่ ลบ {count} รายการที่เก่าที่สุดหรือไม่? การส่งออกด้วยตนเองและสำรองก่อนกู้คืนจะไม่ได้รับผลกระทบ",
+  "backupRetentionEvent": "ลบข้อมูลสำรองวันที่ {date} เนื่องจากขีดจำกัด {count} รายการ",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "แชร์สูตรอาหาร",
+  "purchaseHistory": "ประวัติการซื้อ",
+  "purchaseHistoryEmpty": "ยังไม่มีรายการซื้อในประวัติ",
+  "purchaseReversalPrompt": "ยกเลิกการซื้อนี้และเพิ่มรายการกลับไปยังรายการของคุณหรือไม่",
+  "purchaseReversalConflict": "ยกเลิกไม่ได้เนื่องจากสต็อกเปลี่ยนแปลงหลังการซื้อ ไม่มีการแก้ไขข้อมูล",
+  "purchaseReversalSuccess": "ยกเลิกการซื้อแล้ว และเพิ่มรายการกลับไปยังรายการของคุณแล้ว",
+  "deletePurchasePrompt": "ลบรายการซื้อนี้หรือไม่",
+  "newRecipe": "สูตรใหม่",
+  "recipeNameSemantic": "ชื่อสูตรอาหาร จำเป็นต้องระบุ",
+  "recipeDescriptionLimit": "ไม่เกิน 500 ตัวอักษร",
+  "recipeMealTypes": "มื้ออาหาร",
+  "recipeServings": "จำนวนที่เสิร์ฟ",
+  "recipePrepTime": "เวลาเตรียม (นาที)",
+  "recipeCookTime": "เวลาปรุง (นาที)",
+  "recipeDifficulty": "ระดับความยาก",
+  "recipeEasy": "ง่าย",
+  "recipeMedium": "ปานกลาง",
+  "recipeHard": "ยาก",
+  "favoriteRecipe": "รายการโปรด",
+  "recipeFindIngredient": "ค้นหาวัตถุดิบ",
+  "recipeIngredientQuantity": "ปริมาณ",
+  "recipeAtTaste": "ตามชอบ",
+  "recipeStepLimit": "แต่ละขั้นตอนต้องมีความยาว 1–500 ตัวอักษร",
+  "recipeNoteLimit": "ไม่เกิน 1000 ตัวอักษร",
+  "recipeBreakfast": "อาหารเช้า",
+  "recipeLunch": "อาหารกลางวัน",
+  "recipeDinner": "อาหารเย็น",
+  "recipeAnytime": "เวลาใดก็ได้",
+  "recipeDraftQuestion": "พบฉบับร่างที่บันทึกไว้ ต้องการแก้ไขต่อหรือไม่?",
+  "recipeContinueDraft": "แก้ไขต่อ",
+  "recipeDiscardDraft": "ละทิ้งฉบับร่าง",
+  "recipeDiscardChanges": "ละทิ้งการเปลี่ยนแปลงหรือไม่?",
+  "recipeSimilarPrompt": "คุณหมายถึง «{name}» ใช่หรือไม่?",
+  "recipeNameDuplicatePrompt": "คุณมีสูตรอาหารชื่อนี้อยู่แล้ว บันทึกต่อไปหรือไม่?",
+  "recipeSaveFailed": "ไม่สามารถบันทึกสูตรอาหารได้ กรุณาลองใหม่",
+  "recipeLoadFailed": "ไม่สามารถโหลดสูตรอาหารได้",
+  "recipeIngredientLimit": "สูงสุด 60 วัตถุดิบ",
+  "moveUp": "เลื่อนขึ้น",
+  "moveDown": "เลื่อนลง",
+  "recipeAliases": "ชื่อเรียกอื่น คั่นด้วยเครื่องหมายจุลภาค",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "บันทึกสูตรอาหารแล้ว",
+  "recipeDraftTitle": "ร่างสูตรอาหาร",
+  "recipeCreateIngredient": "สร้างวัตถุดิบ",
+  "recipeDefaultUnit": "หน่วยเริ่มต้น",
+  "recipeNameDuplicate": "ชื่อสูตรอาหารนี้มีอยู่แล้ว",
+  "recipeAddIngredient": "เพิ่มวัตถุดิบ",
+  "recipeAddStep": "เพิ่มขั้นตอน",
+  "recipeUnsavedQuestion": "การเปลี่ยนแปลงของคุณจะถูกบันทึกเป็นฉบับร่างในเครื่อง",
+  "recipeEdit": "แก้ไขสูตร",
+  "favoritesOnly": "เฉพาะรายการโปรด",
+  "noFavoriteDishes": "คุณยังไม่มีเมนูโปรด",
+  "allFilter": "ทั้งหมด",
+  "breakfastFilter": "อาหารเช้า",
+  "lunchFilter": "อาหารกลางวัน",
+  "snackFilter": "ของว่าง",
+  "dinnerFilter": "อาหารเย็น",
+  "drinksFilter": "เครื่องดื่ม",
+  "dessertsFilter": "ของหวาน",
+  "snacksFilter": "อาหารว่าง",
+  "close": "ปิด",
+  "edit": "แก้ไข",
+  "expirationLabel": "วันหมดอายุ",
+  "pantrySingleProduct": "บันทึกแล้ว 1 รายการ",
+  "pantryMultipleProducts": "บันทึกแล้ว {count} รายการ",
+  "pantryFilteredCount": "แสดง {shown} จาก {total}",
+  "pantrySearchHint": "ค้นหาตามชื่อ หมวดหมู่ ตำแหน่ง หรือบันทึก",
+  "clearSearch": "ล้างการค้นหา",
+  "filtersLabel": "ตัวกรอง",
+  "clearFilters": "ล้างตัวกรอง",
+  "filterExpired": "หมดอายุแล้ว",
+  "filterExpiringSoon": "ใกล้หมดอายุ",
+  "filterNoExpiration": "ไม่มีวันหมดอายุ",
+  "quantityAvailable": "มีอยู่ (> 1)",
+  "quantityLow": "เหลือน้อย (≤ 1)",
+  "quantityOut": "หมดแล้ว",
+  "noFilterResults": "ไม่พบสินค้าที่ตรงกับเงื่อนไขหรือตัวกรองปัจจุบัน",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "ดูรูปภาพ",
+  "zoomReset": "รีเซ็ตการซูม",
+  "imageLoadFailed": "ไม่สามารถโหลดรูปภาพได้",
+  "recommendedDrinkTitle": "เครื่องดื่มแนะนำ",
+  "recommendedDishTitle": "เมนูแนะนำ",
+  "pairingReasonCitrusSavory": "ความเปรี้ยวสดชื่นของซิตรัสช่วยตัดเลี่ยนและสมดุลอาหารรสเข้มและของทอด",
+  "pairingReasonCitrusSeafood": "กลิ่นหอมของซิตรัสช่วยชูความสดใหม่ของปลาและอาหารทะเล",
+  "pairingReasonWarmBreakfast": "กลิ่นหอมอุ่นๆ ของเครื่องคั่วเข้ากันดีกับอาหารเช้าและของว่าง",
+  "pairingReasonWarmDessert": "รสสัมผัสอุ่นนุ่มเข้ากันอย่างลงตัวกับของหวานแบบดั้งเดิม",
+  "pairingReasonHerbalLight": "กลิ่นสมุนไพรที่ผ่อนคลายเข้ากันดีกับอาหารจานเบาและซุปร้อน",
+  "pairingReasonSmoothieSavory": "ความหอมหวานเนื้อเนียนของผลไม้ช่วยตัดรสกับอาหารว่างรสเค็มได้อย่างลงตัว",
+  "pairingReasonEarthyBalanced": "เติมความสดชื่นตามธรรมชาติและความลงตัวอ่อนโยนให้มื้อประจำวัน",
+  "pairingReasonFestiveRoast": "กลิ่นเครื่องเทศช่วยยกระดับของหวานดั้งเดิมและเนื้ออบ",
+  "pairingReasonGeneral": "การจับคู่ที่สดชื่นและสมดุลสำหรับเมนูนี้",
+  "recipeMinutesShort": "{minutes} นาที",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "เมนูที่เหมาะที่สุด",
+  "idealDishSubtitle": "เข้ากันดีที่สุดกับคลังอาหารของคุณ",
+  "randomDishTitle": "สุ่มเมนู",
+  "randomDishSubtitle": "ให้เมนูสุ่มสร้างความประหลาดใจให้คุณ",
+  "toastMarkedBought": "ทำเครื่องหมายว่าซื้อแล้ว",
+  "toastShoppingDeleted": "ลบรายการแล้ว",
+  "toastPantryAdded": "เพิ่มลงในคลังอาหารแล้ว",
+  "toastPantryDeleted": "นำออกจากคลังอาหารแล้ว",
+  "toastChangesSaved": "บันทึกการเปลี่ยนแปลงแล้ว",
+  "toastShoppingAdded": "เพิ่มลงในรายการซื้อของแล้ว",
+  "toastIngredientsAdded": "เพิ่มวัตถุดิบลงในรายการซื้อของแล้ว",
+  "toastMarkedOutOfStock": "ทำเครื่องหมายว่าหมดแล้ว",
+  "toastRecipeDeleted": "ลบสูตรอาหารแล้ว",
+  "toastActionFailed": "ไม่สามารถดำเนินการได้",
+  "contextViewDetails": "ดูรายละเอียด",
+  "contextEditInfo": "แก้ไขข้อมูล",
+  "contextEditQuantity": "แก้ไขจำนวน",
+  "contextUpdateInfo": "อัปเดตข้อมูล",
+  "contextMarkOutOfStock": "ทำเครื่องหมายว่าหมดแล้ว",
+  "contextMarkBought": "ทำเครื่องหมายว่าซื้อแล้ว",
+  "contextAddToShopping": "เพิ่มลงในรายการซื้อของ",
+  "contextAddToPantry": "เพิ่มลงในคลังอาหาร",
+  "contextViewRecipe": "ดูสูตรฉบับเต็ม",
+  "contextAddFavorite": "เพิ่มในรายการโปรด",
+  "contextRemoveFavorite": "นำออกจากรายการโปรด",
+  "contextAddIngredientsToShopping": "เพิ่มวัตถุดิบลงในรายการซื้อของ",
+  "contextShare": "แชร์",
+  "contextViewInfo": "ดูข้อมูล",
+  "variantsTitle": "สูตรย่อย",
+  "shoppingSearchHint": "ค้นหาตามชื่อ หมวดหมู่ หน่วย หรือบันทึก",
+  "filterPending": "รอดำเนินการ",
+  "filterBought": "ซื้อแล้ว",
+  "filterToday": "วันนี้",
+  "filterLast7Days": "7 วันที่ผ่านมา",
+  "filterOlder": "เก่ากว่า",
+  "noShoppingFilterResults": "ไม่มีรายการที่ตรงกับการค้นหาหรือตัวกรองที่ใช้งาน",
+  "shoppingSingleItem": "1 รายการในลิสต์",
+  "shoppingMultipleItems": "{count} รายการในลิสต์",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "การตั้งค่าทั่วไป",
+  "legalAndSupport": "ข้อมูลทางกฎหมายและการสนับสนุน",
+  "appliancesTitle": "เครื่องใช้ในครัว",
+  "appliancesDescription": "จัดการเครื่องใช้ในครัวเพื่อรับคำแนะนำสูตรอาหารที่เหมาะกับคุณ",
+  "soundsTitle": "เสียง",
+  "creditsTitle": "กิตติกรรมประกาศ",
+  "legalHubTitle": "ศูนย์กฎหมายและกิตติกรรมประกาศ",
+  "openSourceLicensesTitle": "ใบอนุญาตโอเพนซอร์ส",
+  "usageGuideTitle": "คู่มือการใช้งาน",
+  "contactSupportTitle": "ติดต่อและสนับสนุน",
+  "backupsTitle": "การสำรองข้อมูล",
+  "innovatechTermsTitle": "ข้อกำหนด Innovatech",
+  "innovatechPrivacyTitle": "ความเป็นส่วนตัว Innovatech",
+  "deviceDataPrivacyNote": "ข้อมูลของคุณจะอยู่บนอุปกรณ์ คุณสามารถส่งออกฐานข้อมูลและรูปภาพที่เกี่ยวข้องได้",
+  "searchFoodHint": "ค้นหาอาหาร...",
+  "withPhotoFilter": "มีรูปภาพ",
+  "missingFirstSort": "ขาดก่อน",
+  "noResultsLabel": "ไม่พบผลลัพธ์",
+  "selectOptionLabel": "เลือกตัวเลือก",
+  "searchOptionHint": "ค้นหาตัวเลือก..."
+}

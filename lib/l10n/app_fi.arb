@@ -1,0 +1,513 @@
+{
+  "@@locale": "fi",
+  "appName": "Alacena",
+  "home": "Etusivu",
+  "pantry": "Ruokakomero",
+  "shopping": "Ostokset",
+  "dishes": "Ruoat",
+  "settings": "Asetukset",
+  "addItem": "Lisää tuote",
+  "emptyPantry": "Ruokakomerosi on tyhjä.",
+  "randomDish": "Satunnainen ruoka",
+  "available": "Löytyy",
+  "missing": "Puuttuu",
+  "addMissing": "Lisää puuttuvat ainekset listalle",
+  "theme": "Teema",
+  "language": "Kieli",
+  "system": "Järjestelmä",
+  "light": "Vaalea",
+  "dark": "Tumma",
+  "save": "Tallenna",
+  "cancel": "Peruuta",
+  "delete": "Poista",
+  "undo": "Kumoa",
+  "shareDiagnosticLog": "Jaa virheloki",
+  "bought": "Ostettu",
+  "itemName": "Nimi",
+  "inputNameRequired": "Anna nimi.",
+  "inputNameMin": "Nimessä on oltava vähintään {min} merkkiä.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Nimessä saa olla enintään {max} merkkiä.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Anna kelvollinen nimi, jossa on vähintään yksi kirjain.",
+  "inputQuantityRequired": "Anna määrä.",
+  "inputQuantityInvalid": "Anna kelvollinen luku, esimerkiksi 2 tai 2,5.",
+  "inputQuantityPositive": "Määrän on oltava suurempi kuin 0.",
+  "inputQuantityMax": "Määrä saa olla enintään {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Tämä yksikkö sallii enintään {n} desimaalia.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Valitse yksikkö.",
+  "inputUnitUnsupported": "Yksikkö {unit} ei sovi tälle tuotteelle.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Päivämäärä ei voi olla yli 10 vuoden päässä.",
+  "inputExpiredWarning": "Tämä tuote on jo vanhentunut.",
+  "inputIntegerRange": "Anna luku väliltä {min}–{max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Tiedostomuotoa ei tueta. Käytä JPG-, PNG- tai WebP-muotoa.",
+  "inputPhotoTooLarge": "Kuva ylittää enimmäiskoon {max} Mt.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Kuvaa ei voitu lukea. Valitse toinen kuva.",
+  "inputReviewFields": "Tarkista merkityt kentät.",
+  "duplicateTitle": "Samaa pakkausta oleva tuote on jo olemassa.",
+  "duplicateSum": "Lisää olemassa olevaan",
+  "duplicateSeparate": "Luo erillisenä",
+  "openSettings": "Avaa asetukset",
+  "inputPhotoPermission": "Käyttöoikeus ei ole käytössä. Salli käyttö asetuksista.",
+  "category": "Luokka",
+  "quantity": "Määrä",
+  "location": "Sijainti",
+  "faq": "Usein kysytyt kysymykset",
+  "terms": "Käyttöehdot",
+  "privacy": "Tietosuojakäytäntö",
+  "aboutAlacena": "Tietoja Alacenasta",
+  "aboutInnovatech": "Tietoja Innovatechista",
+  "noRecipes": "Tälle vuorokaudenajalle ei ole ruokia.",
+  "freeOffline": "Ilmainen, mainokseton ja toimii offline-tilassa.",
+  "homeSummary": "Keittiö järjestyksessä omalla tavallasi. Kotona on {count} tuotetta.",
+  "pantryDescription": "Selaa ja järjestä elintarvikkeesi.",
+  "shoppingDescription": "Kirjaa tarvitsemasi tuotteet ja lisää ne ruokakomeroon.",
+  "dishIdeasDescription": "Dominikaanisia ruokaideoita kotona olevista aineksista.",
+  "informationDescription": "Tietoja, ohjeita ja käyttöehdot.",
+  "quickRegistration": "Pikalisäys",
+  "unitOptional": "Yksikkö",
+  "chooseGallery": "Valitse galleriasta",
+  "takePhoto": "Ota kuva",
+  "addPhoto": "Lisää kuva",
+  "addPhotoOptional": "Lisää kuva (valinnainen)",
+  "photoSelected": "Kuva valittu",
+  "expirationDate": "Vanhenee {date}",
+  "addExpirationOptional": "Lisää viimeinen käyttöpäivä (valinnainen)",
+  "emptyShopping": "Ostoslistasi on tyhjä.",
+  "assumedBasicsTitle": "Oletetut perusraaka-aineet",
+  "assumedBasicsDescription": "Käyttöön otetut ainekset katsotaan saatavilla oleviksi ruokaehdotuksissa, vaikka niitä ei olisi ruokakomerossa.",
+  "dishTimeDescription": "Ainesten ja vuorokaudenajan perusteella",
+  "onlyOneMissing": "Vain yksi ainesosa puuttuu",
+  "matchPercentage": "{percent}% sopivuus",
+  "optionalIngredient": "Valinnainen",
+  "expirationNotificationTitle": "Alacena: tarkista elintarvikkeesi",
+  "expirationNotificationBody": "{name} vanhenee tänään.",
+  "expirationChannelName": "Vanhentumismuistutukset",
+  "expirationChannelDescription": "Paikalliset muistutukset elintarvikkeiden viimeisistä käyttöpäivistä.",
+  "loadingFailed": "{error, select, other{}}Tietojen lataaminen epäonnistui. Yritä uudelleen.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Ruokaostokset",
+  "categoryMeat": "Liha",
+  "categoryDairy": "Maitotuotteet",
+  "categoryGrains": "Viljat",
+  "categorySpices": "Mausteet",
+  "categoryCondiments": "Mausteseokset",
+  "categoryBeverages": "Juomat",
+  "categoryCleaning": "Siivous",
+  "categoryOther": "Muut",
+  "backupCopy": "Palauta varmuuskopio\nPäiväys: [%date%] - Rakenne: [%schema%] - [%photoSummary%] Tämä korvaa nykyiset Alacena-tiedot. Jos lopputarkistus epäonnistuu, edellinen tietokanta pyritään palauttamaan.\nMukana olevat kuvat: [%count%].\nTämä vanhempi varmuuskopio ei sisällä kuvia.\nVarmuuskopiot\nVarmuuskopiot luodaan ja tallennetaan paikallisesti. Automaattinen kopio säilytetään sovelluksen omassa muistissa; vie tiedosto talteen laitteen ulkopuolelle. Android määrittää automaattisten tehtävien ajoituksen.\nAutomaattinen varmuuskopio\nViimeisin automaattinen varmuuskopio\nVirhe: [%error%]\nAutomaattista varmuuskopiota ei ole vielä tehty.\nTiheys\nPäivittäin\nViikoittain\nSäilytettävät automaattiset kopiot\nLuo ja vie varmuuskopio\nPalauta varmuuskopio\nVarmuuskopiot sisältävät tietokannan ja sovellukseen tallennetut kuvat. Automaattiset kopiot säilytetään valitun rajan mukaan sekä lisäksi enintään viisi manuaalista vientiä. Poistaminen voi hävittää kaikki paikalliset kopiot.\nTiedosto on virheellinen tai yli 64 Mt.\nTiedostovalitsinta ei voitu avata: [%error%]\nTiedostoa ei voitu lukea: [%error%]\nVarmuuskopio on virheellinen: [%error%]\nVarmuuskopiota ei voitu palauttaa: [%error%]\nVarmuuskopio palautettu onnistuneesti.\nVarmuuskopiota ei voitu luoda: [%error%]\nVarmuuskopio luotu. Tallenna se turvalliseen paikkaan.\nAutomaattista aikataulua ei voitu päivittää: [%error%]\nPalauta\nAlacena-varmuuskopio",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Ääniasetuksia ei voitu ladata.\nÄänitehosteet\nTallennus epäonnistui: [%error%]\nTehosteiden äänenvoimakkuus",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Kehittänyt Innovatech\nAlacenan virallinen logo\nOikeudelliset tiedot\nTekoälyn käyttö\nTekijät ja lähteet\nAvoimen lähdekoodin lisenssit\nNäytä mukana olevat lisenssit\nTutustu Flutterin, Dartin ja Alacenan riippuvuuksien lisensseihin.\nNäytä lisenssit\nVersio 1.0.0 - Kehittänyt Innovatech\nRistiriitatilanteissa espanjankielinen versio on ensisijainen.\nLue täysi versio verkossa\nKiitokset ja lähteet",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Mikä Alacena on\nAlacena on ilmainen, mainokseton offline-sovellus ruokakomeron, ostosten ja dominikaanisten ruokien hallintaan suoraan laitteellasi.\nTavoite\nAuttaa perheitä seuraamaan kotivarastoa, vähentämään ruokahävikkiä sekä suunnittelemaan ostokset ja ateriat helposti.\nPääominaisuudet\nRuokakomeron inventaario, ostoslista, historia, reseptit ja ruokalajit, paikalliset ilmoitukset, paikalliset varmuuskopiot sekä kieli-, ulkoasu- ja ääniasetukset.\nEdut\nTietosi pysyvät laitteella, sovellus toimii ilman nettiä ja auttaa päättämään nopeasti mitä ostaa tai valmistaa.\nVersio\nVersio 1.0.0 - Kehittänyt Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Keitä olemme\nInnovatech kehittää sovelluksia, alustoja ja digitaalisia ratkaisuja Banísta, Peraviasta, Dominikaanisesta tasavallasta.\nMissio\nLuoda hyödyllisiä, helppokäyttöisiä ja luotettavia digitaalisia ratkaisuja arjen helpottamiseksi.\nVisio\nTuoda teknologia lähemmäs ihmisiä yksinkertaisten ja tarvelähtöisten tuotteiden avulla.\nPalvelut\nOhjelmistokehitys, mobiilisovellukset, verkkopalvelut ja digitaaliset ratkaisut.\nYhteystiedot\nSähköposti: innovatech.1801@gmail.com | Sivusto: https://innovatech1801.netlify.app/\nVersiot ja tuki\nKatso viralliselta sivustolta versiot, tuki ja yhteydenottokanavat. Linkitetty elinkeinolupa on epävirallinen kaupallinen tunniste eikä viranomaislupa tai kaupparekisteri.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Virallinen sivusto\nTietosuojakäytäntö\nEhdot\nOikeudellinen huomautus\nElinkeinolupa (epävirallinen tunniste)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Muistiinpano",
+  "noteOptional": "Valinnainen",
+  "noteSemanticLabel": "Muistiinpano, valinnainen",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Muistiinpano saa olla enintään {max} merkkiä pitkä.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Muokkaa tuotetta",
+  "shareShoppingList": "Jaa ostoslista",
+  "quickAddWithNote": "Lisää muistiinpanon kanssa",
+  "addNote": "Lisää muistiinpano",
+  "faqCopy": "Miten lisään tuotteita?\nNapauta Ruokakomero-näkymässä Lisää ja täytä nimi, kategoria, määrä ja yksikkö.\nMiten merkitsen ostokset?\nMerkitse ostetut tuotteet Ostokset-näkymässä tai tarkastele ostohistoriaa.\nMiten luon kategorioita?\nValitse tuotetta luodessasi tai muokatessasi sopivin käytettävissä oleva kategoria.\nMiten siirrän tuotteita?\nMuokkaa tuotteen sijaintia tai määrää, tai tarkastele Tapahtumia ruokakomerossa.\nMiten palautan tiedot?\nAvaa Asetukset > Varmuuskopiot ja tuo .alacena-tiedosto Palauta varmuuskopio -toiminnolla.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Varastonhallinta\nAlacena tallentaa ruokakomeron, ostokset ja muistiinpanot paikallisesti laitteellesi.\nTallennetut tiedot\nSovellus voi tallentaa laitteelle tuotenimiä, määriä, kategorioita, kuvia, muistiinpanoja ja asetuksia.\nVarmuuskopiot\nVoit luoda paikallisia .alacena-varmuuskopioita. Ne poistuvat laitteelta vain, kun itse viet ne.\nSynkronointi\nTässä versiossa ei ole automaattista pilvisynkronointia eikä tiedonsiirtoa Innovatechin palvelimille.\nInnovatechin sivusto ja tuki\nJos otat yhteyttä Innovatechiin verkon tai sähköpostin kautta, noudatetaan kyseisen kanavan tietosuojakäytäntöä.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Sovelluksen käyttö\nAlacena tarjotaan henkilökohtaiseen ja paikalliseen käyttöön varaston, ostosten ja reseptien hallintaan laillisesti ja vastuullisesti.\nPaikallinen tallennus\nTiedot tallennetaan paikallisesti laitteellesi. Vastaat laitteen ja vietyjen varmuuskopioiden suojaamisesta.\nSynkronointi\nNykyinen versio ei synkronoi tietoja pilveen eikä lähetä varastoasi automaattisesti.\nVastuu tiedoista\nTarkista päiväykset, allergiat, elintarvikkeiden kunto ja turvallisuus ennen käyttöä tai valmistusta.\nImmateriaalioikeudet ja muutokset\nAlacenan brändi, ulkoasu ja ohjelmisto kuuluvat Innovatechille tai sen lisenssinantajille. Innovatech voi päivittää sovellusta ja näitä ehtoja.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena ei käytä tekoälymalleja eikä lähetä varastotietoja tekoälypalveluihin. Ruokaehdotukset lasketaan paikallisesti vertaamalla saatavilla olevia raaka-aineita vuorokaudenaikaan.\nKehityksen aikana tekoälytyökaluja hyödynnettiin ohjelmoinnin ja tekstintuoton tukena. Innovatech vastaa ohjelmiston ja julkaistun sisällön tarkastuksesta. Reseptit ovat ohjeellisia; tarkista raaka-aineet, allergiat, päiväykset ja elintarviketurvallisuus.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Linkkiä ei voitu avata: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Ilmoitukset",
+  "noPendingNotifications": "Ei odottavia vanhenemismuistutuksia.",
+  "expiredDate": "Vanhentui {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Varmuusten tiheys",
+  "backupNever": "Ei koskaan",
+  "backupDaily": "Päivittäin",
+  "backupWeekly": "Viikoittain",
+  "backupMonthly": "Kuukausittain",
+  "backupEveryThreeMonths": "3 kuukauden välein",
+  "backupEveryNDays": "Joka {days} päivä",
+  "backupCustomDays": "Päivää varmuusten välillä",
+  "backupLast": "Viimeinen varmuus",
+  "backupNext": "Seuraava varmuus",
+  "retry": "Yritä uudelleen",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Kuvaus",
+  "dishIngredientsTitle": "Ainekset",
+  "dishRecipeTitle": "Ruokarepti",
+  "locrioVariantsTitle": "Locrio-muunnelmat",
+  "baseRecipeTitle": "Perusresepti",
+  "relatedRecipesTitle": "Aiheeseen liittyvät reseptit",
+  "variantLabel": "Muunnelma",
+  "backupCustomRange": "Anna arvo 1–365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "Kun raja täyttyy, vanhin automaattinen varmuuskopio poistetaan automaattisesti.",
+  "backupRetentionDeleteConfirm": "Uuden rajan ylittäviä kelvollisia automaattisia varmuuskopioita on {count}. Poistetaanko {count} vanhinta? Manuaaliset viennit ja palautusta edeltävät turvakopiot säilyvät.",
+  "backupRetentionEvent": "Päiväyksen {date} varmuuskopio poistettiin {count} kappaleen rajan vuoksi.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Jaa resepti",
+  "purchaseHistory": "Ostohistoria",
+  "purchaseHistoryEmpty": "Ostohistoriassa ei ole vielä ostoksia.",
+  "purchaseReversalPrompt": "Kumotaanko tämä ostos ja palautetaanko tuote listallesi?",
+  "purchaseReversalConflict": "Ostosta ei voi kumota, koska varastoa on muutettu sen jälkeen. Tietoja ei muutettu.",
+  "purchaseReversalSuccess": "Ostos kumottiin ja tuote palautettiin listalle.",
+  "deletePurchasePrompt": "Poistetaanko tämä ostotietue?",
+  "newRecipe": "Uusi resepti",
+  "recipeNameSemantic": "Reseptin nimi, pakollinen",
+  "recipeDescriptionLimit": "Enintään 500 merkkiä",
+  "recipeMealTypes": "Aterian ajankohta",
+  "recipeServings": "Annokset",
+  "recipePrepTime": "Valmistelu (min)",
+  "recipeCookTime": "Kypsennys (min)",
+  "recipeDifficulty": "Vaikeustaso",
+  "recipeEasy": "Helppo",
+  "recipeMedium": "Keskitaso",
+  "recipeHard": "Vaikea",
+  "favoriteRecipe": "Suosikki",
+  "recipeFindIngredient": "Etsi ainesosa",
+  "recipeIngredientQuantity": "Määrä",
+  "recipeAtTaste": "Maun mukaan",
+  "recipeStepLimit": "Kussakin vaiheessa on oltava 1–500 merkkiä.",
+  "recipeNoteLimit": "Enintään 1000 merkkiä",
+  "recipeBreakfast": "Aamiainen",
+  "recipeLunch": "Lounas",
+  "recipeDinner": "Illallinen",
+  "recipeAnytime": "Milloin tahansa",
+  "recipeDraftQuestion": "Tallennettu luonnos löytyi. Jatketaanko muokkausta?",
+  "recipeContinueDraft": "Jatka muokkausta",
+  "recipeDiscardDraft": "Hylkää luonnos",
+  "recipeDiscardChanges": "Hylätäänkö muutokset?",
+  "recipeSimilarPrompt": "Tarkoititko «{name}»?",
+  "recipeNameDuplicatePrompt": "Samanniminen resepti on jo olemassa. Tallennetaanko silti?",
+  "recipeSaveFailed": "Reseptiä ei voitu tallentaa. Yritä uudelleen.",
+  "recipeLoadFailed": "Reseptiä ei voitu ladata.",
+  "recipeIngredientLimit": "Enintään 60 ainesosaa.",
+  "moveUp": "Siirrä ylös",
+  "moveDown": "Siirrä alas",
+  "recipeAliases": "Muut nimet pilkulla erotettuna",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Resepti tallennettu.",
+  "recipeDraftTitle": "Reseptiluonnos",
+  "recipeCreateIngredient": "Luo ainesosa",
+  "recipeDefaultUnit": "Oletusyksikkö",
+  "recipeNameDuplicate": "Reseptin nimi on jo olemassa",
+  "recipeAddIngredient": "Lisää ainesosa",
+  "recipeAddStep": "Lisää vaihe",
+  "recipeUnsavedQuestion": "Muutoksesi tallennetaan paikallisena luonnoksena.",
+  "recipeEdit": "Muokkaa reseptiä",
+  "favoritesOnly": "Vain suosikit",
+  "noFavoriteDishes": "Sinulla ei ole vielä suosikkiruokia.",
+  "allFilter": "Kaikki",
+  "breakfastFilter": "Aamiainen",
+  "lunchFilter": "Lounas",
+  "snackFilter": "Välipala",
+  "dinnerFilter": "Illallinen",
+  "drinksFilter": "Juomat",
+  "dessertsFilter": "Jälkiruoat",
+  "snacksFilter": "Pikkupurtavat",
+  "close": "Sulje",
+  "edit": "Muokkaa",
+  "expirationLabel": "Viimeinen käyttöpäivä",
+  "pantrySingleProduct": "1 tallennettu tuote",
+  "pantryMultipleProducts": "{count} tallennettua tuotetta",
+  "pantryFilteredCount": "Näytetään {shown} / {total}",
+  "pantrySearchHint": "Hae nimellä, kategorialla, sijainnilla tai muistiinpanolla",
+  "clearSearch": "Tyhjennä haku",
+  "filtersLabel": "Suodattimet",
+  "clearFilters": "Tyhjennä suodattimet",
+  "filterExpired": "Vanhentuneet",
+  "filterExpiringSoon": "Vanhenee pian",
+  "filterNoExpiration": "Ei parasta ennen",
+  "quantityAvailable": "Saatavilla (> 1)",
+  "quantityLow": "Vähän jäljellä (≤ 1)",
+  "quantityOut": "Loppu",
+  "noFilterResults": "Nykyisillä hakuehdoilla tai suodattimilla ei löytynyt tuotteita.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Näytä kuva",
+  "zoomReset": "Palauta zoomaus",
+  "imageLoadFailed": "Kuvaa ei voitu ladata.",
+  "recommendedDrinkTitle": "Suositeltu juoma",
+  "recommendedDishTitle": "Suositeltu ruoka",
+  "pairingReasonCitrusSavory": "Raikas sitrushapokkuus tasapainottaa täyteläisiä ja paistettuja ruokia.",
+  "pairingReasonCitrusSeafood": "Raikkaat sitrusvivahteet korostavat kalan ja merenelävien makua.",
+  "pairingReasonWarmBreakfast": "Lämpimät paahdetut aromit sopivat erinomaisesti aamiaiselle ja välipaloille.",
+  "pairingReasonWarmDessert": "Lämmin ja kermainen runko sointuu perinteisiin jälkiruokiin.",
+  "pairingReasonHerbalLight": "Yrttiset ja rauhoittavat sävyt sopivat kevyille aterioille ja keitoille.",
+  "pairingReasonSmoothieSavory": "Kermainen hedelmäisyys luo miellyttävän kontrastin suolaisille herkuille.",
+  "pairingReasonEarthyBalanced": "Tuo luonnollista raikkautta ja pehmeää tasapainoa arkiruokiin.",
+  "pairingReasonFestiveRoast": "Mausteiset sävyt täydentävät perinteisiä jälkiruokia ja paistettuja lihoja.",
+  "pairingReasonGeneral": "Virkistävä ja tasapainoinen makupari tälle ruoalle.",
+  "recipeMinutesShort": "{minutes} min",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Ihanteellinen ruoka",
+  "idealDishSubtitle": "Paras osuma ruokakomeroosi",
+  "randomDishTitle": "Satunnainen ruoka",
+  "randomDishSubtitle": "Anna satunnaisen valinnan yllättää sinut",
+  "toastMarkedBought": "Tuote merkitty ostetuksi",
+  "toastShoppingDeleted": "Tuote poistettu",
+  "toastPantryAdded": "Tuote lisätty ruokakomeroon",
+  "toastPantryDeleted": "Tuote poistettu ruokakomerosta",
+  "toastChangesSaved": "Muutokset tallennettu",
+  "toastShoppingAdded": "Tuote lisätty ostoslistaan",
+  "toastIngredientsAdded": "Ainekset lisätty ostoslistaan",
+  "toastMarkedOutOfStock": "Tuote merkitty loppuneeksi",
+  "toastRecipeDeleted": "Resepti poistettu",
+  "toastActionFailed": "Toimintoa ei voitu suorittaa",
+  "contextViewDetails": "Näytä tiedot",
+  "contextEditInfo": "Muokkaa tietoja",
+  "contextEditQuantity": "Muokkaa määrää",
+  "contextUpdateInfo": "Päivitä tiedot",
+  "contextMarkOutOfStock": "Merkitse loppuneeksi",
+  "contextMarkBought": "Merkitse ostetuksi",
+  "contextAddToShopping": "Lisää ostoslistaan",
+  "contextAddToPantry": "Lisää ruokakomeroon",
+  "contextViewRecipe": "Näytä koko resepti",
+  "contextAddFavorite": "Lisää suosikkeihin",
+  "contextRemoveFavorite": "Poista suosikeista",
+  "contextAddIngredientsToShopping": "Lisää ainekset ostoslistaan",
+  "contextShare": "Jaa",
+  "contextViewInfo": "Näytä lisätiedot",
+  "variantsTitle": "Muunnelmat",
+  "shoppingSearchHint": "Hae nimellä, kategorialla, yksiköllä tai muistiinpanolla",
+  "filterPending": "Odottavat",
+  "filterBought": "Ostetut",
+  "filterToday": "Tänään",
+  "filterLast7Days": "Viimeiset 7 päivää",
+  "filterOlder": "Vanhemmat",
+  "noShoppingFilterResults": "Hakuun tai suodattimiin ei täsmää yhtään tuotetta.",
+  "shoppingSingleItem": "1 tuote listalla",
+  "shoppingMultipleItems": "{count} tuotetta listalla",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Yleiset asetukset",
+  "legalAndSupport": "Oikeudelliset tiedot ja tuki",
+  "appliancesTitle": "Keittiölaitteet",
+  "appliancesDescription": "Hallitse keittiölaitteitasi ja saa räätälöityjä resepti-ideoita.",
+  "soundsTitle": "Äänet",
+  "creditsTitle": "Tekijät ja lähteet",
+  "legalHubTitle": "Lakikeskus ja lähteet",
+  "openSourceLicensesTitle": "Avoimen lähdekoodin lisenssit",
+  "usageGuideTitle": "Käyttöopas",
+  "contactSupportTitle": "Yhteys ja tuki",
+  "backupsTitle": "Varmuuskopiot",
+  "innovatechTermsTitle": "Innovatech ehdot",
+  "innovatechPrivacyTitle": "Innovatech tietosuoja",
+  "deviceDataPrivacyNote": "Tietosi pysyvät laitteella. Voit viedä tietokannan ja siihen liittyvät kuvat.",
+  "searchFoodHint": "Hae elintarviketta...",
+  "withPhotoFilter": "Kuvan kanssa",
+  "missingFirstSort": "Puuttuvat ensin",
+  "noResultsLabel": "Ei tuloksia",
+  "selectOptionLabel": "Valitse vaihtoehto",
+  "searchOptionHint": "Hae vaihtoehtoa..."
+}

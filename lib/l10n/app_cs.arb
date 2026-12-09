@@ -1,0 +1,513 @@
+{
+  "@@locale": "cs",
+  "appName": "Alacena",
+  "home": "Domů",
+  "pantry": "Spižírna",
+  "shopping": "Nákupy",
+  "dishes": "Jídla",
+  "settings": "Nastavení",
+  "addItem": "Přidat položku",
+  "emptyPantry": "Vaše spižírna je prázdná.",
+  "randomDish": "Náhodné jídlo",
+  "available": "Mám",
+  "missing": "Chybí",
+  "addMissing": "Přidat chybějící suroviny do seznamu",
+  "theme": "Vzhled",
+  "language": "Jazyk",
+  "system": "Systémová upozornění",
+  "light": "Světlý",
+  "dark": "Tmavý",
+  "save": "Uložit",
+  "cancel": "Zrušit",
+  "delete": "Odstranit",
+  "undo": "Vrátit zpět",
+  "shareDiagnosticLog": "Sdílet protokol chyb",
+  "bought": "Zakoupeno",
+  "itemName": "Název",
+  "inputNameRequired": "Zadejte název.",
+  "inputNameMin": "Název musí mít alespoň {min} znaků.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Název nesmí přesáhnout {max} znaků.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Zadejte platný název obsahující alespoň jedno písmeno.",
+  "inputQuantityRequired": "Zadejte množství.",
+  "inputQuantityInvalid": "Zadejte platné číslo, například 2 nebo 2,5.",
+  "inputQuantityPositive": "Množství musí být větší než 0.",
+  "inputQuantityMax": "Množství nesmí přesáhnout {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Tato jednotka povoluje nejvýše {n} desetinných míst.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Vyberte jednotku.",
+  "inputUnitUnsupported": "Jednotka {unit} není pro tento produkt vhodná.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Datum nesmí být více než 10 let v budoucnosti.",
+  "inputExpiredWarning": "Tomuto produktu již vypršela doba použitelnosti.",
+  "inputIntegerRange": "Zadejte číslo od {min} do {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Nepodporovaný formát. Použijte JPG, PNG nebo WebP.",
+  "inputPhotoTooLarge": "Obrázek překračuje maximální velikost {max} MB.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Obrázek nelze přečíst. Vyberte jiný.",
+  "inputReviewFields": "Zkontrolujte označená pole.",
+  "duplicateTitle": "Produkt se stejným balením již existuje.",
+  "duplicateSum": "Přičíst k existujícímu",
+  "duplicateSeparate": "Vytvořit samostatně",
+  "openSettings": "Otevřít nastavení",
+  "inputPhotoPermission": "Oprávnění je vypnuté. Povolte přístup v nastavení.",
+  "category": "Kategorie",
+  "quantity": "Množství",
+  "location": "Umístění",
+  "faq": "Časté dotazy",
+  "terms": "Podmínky použití",
+  "privacy": "Zásady ochrany soukromí",
+  "aboutAlacena": "O aplikaci Alacena",
+  "aboutInnovatech": "O společnosti Innovatech",
+  "noRecipes": "Pro tuto denní dobu nejsou dostupná jídla.",
+  "freeOffline": "Zdarma, bez reklam a funguje offline.",
+  "homeSummary": "Kuchyň podle tvých představ. Doma máš {count} položek.",
+  "pantryDescription": "Prohlížejte a organizujte své potraviny.",
+  "shoppingDescription": "Zapište si, co potřebujete, a přidejte to do spíže.",
+  "dishIdeasDescription": "Dominikánské nápady z toho, co máte doma.",
+  "informationDescription": "Informace, nápověda a podmínky.",
+  "quickRegistration": "Rychlé zadání",
+  "unitOptional": "Jednotka",
+  "chooseGallery": "Vybrat z galerie",
+  "takePhoto": "Pořídit fotografii",
+  "addPhoto": "Přidat fotografii",
+  "addPhotoOptional": "Přidat fotografii (volitelné)",
+  "photoSelected": "Fotografie vybrána",
+  "expirationDate": "Datum spotřeby: {date}",
+  "addExpirationOptional": "Přidat datum spotřeby (volitelné)",
+  "emptyShopping": "Nákupní seznam je prázdný.",
+  "assumedBasicsTitle": "Předpokládané základní suroviny",
+  "assumedBasicsDescription": "Zapnuté suroviny se v návrzích jídel považují za dostupné, i když nejsou zapsané ve spíži.",
+  "dishTimeDescription": "Podle surovin a denní doby",
+  "onlyOneMissing": "Chybí už jen 1 surovina",
+  "matchPercentage": "{percent}% shoda",
+  "optionalIngredient": "Volitelné",
+  "expirationNotificationTitle": "Alacena: zkontrolujte potraviny",
+  "expirationNotificationBody": "Surovině {name} dnes končí trvanlivost.",
+  "expirationChannelName": "Upozornění na trvanlivost",
+  "expirationChannelDescription": "Místní upozornění na data spotřeby potravin.",
+  "loadingFailed": "{error, select, other{}}Informace se nepodařilo načíst. Zkuste to znovu.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Potraviny",
+  "categoryMeat": "Maso",
+  "categoryDairy": "Mléčné výrobky",
+  "categoryGrains": "Obiloviny",
+  "categorySpices": "Koření",
+  "categoryCondiments": "Dochucovadla",
+  "categoryBeverages": "Nápoje",
+  "categoryCleaning": "Čisticí prostředky",
+  "categoryOther": "Ostatní",
+  "backupCopy": "Obnovit zálohu\nDatum: [%date%] - Schéma: [%schema%] - [%photoSummary%] Tímto se nahradí aktuální data aplikace Alacena. Pokud závěrečné ověření selže, bude pokud možno obnovena předchozí databáze.\nPřiložené fotografie: [%count%].\nTato starší záloha neobsahuje fotografie.\nZálohy\nZálohy se vytvářejí a ukládají lokálně. Automatická záloha zůstává v soukromém úložišti aplikace; exportujte ji pro uložení mimo zařízení. Android řídí spouštění automatických úloh.\nAutomatická záloha\nPoslední automatická záloha\nChyba: [%error%]\nZatím nebyla dokončena žádná automatická záloha.\nFrekvence\nDenně\nTýdně\nUchovávané automatické zálohy\nVytvořit a exportovat zálohu\nObnovit zálohu\nZálohy obsahují databázi a uložené fotografie. Automatické zálohy se uchovávají podle zvoleného limitu spolu s až pěti ručními exporty. Odinstalace může smazat všechny místní zálohy.\nSoubor je neplatný nebo větší než 64 MB.\nNepodařilo se otevřít výběr souborů: [%error%]\nNepodařilo se přečíst soubor: [%error%]\nZáloha je neplatná: [%error%]\nNepodařilo se obnovit zálohu: [%error%]\nZáloha byla úspěšně obnovena.\nNepodařilo se vytvořit zálohu: [%error%]\nZáloha vytvořena. Uložte ji na bezpečné místo.\nNepodařilo se aktualizovat plán zálohování: [%error%]\nObnovit\nZáloha Alacena",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Nastavení zvuku se nepodařilo načíst.\nZvukové efekty\nNepodařilo se uložit: [%error%]\nHlasitost efektů",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Vyvinuto společností Innovatech\nOficiální logo Alacena\nPrávní informace\nVyužití umělé inteligence\nPoděkování\nOpen-source licence\nZobrazit zahrnuté licence\nProhlédněte si licence pro Flutter, Dart a závislosti zahrnuté v aplikaci Alacena.\nZobrazit licence\nVerze 1.0.0 - Vyvinuto společností Innovatech\nV případě rozporu má přednost španělská verze.\nPřečíst plnou verzi na webu\nPoděkování a zdroje",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Co je Alacena\nAlacena je bezplatná offline aplikace bez reklam pro správu spíže, nákupního seznamu a dominikánských jídel přímo ve vašem zařízení.\nCíl\nPomáhat rodinám hlídat zásoby, omezit plýtvání potravinami a snadno plánovat nákupy i jídla.\nHlavní funkce\nEvidence spíže, nákupní seznam, historie, recepty a pokrmy, místní oznámení, místní zálohy a nastavení jazyka, vzhledu a zvuků.\nVýhody\nVaše data zůstávají v zařízení, aplikace funguje bez internetu a pomáhá rychle rozhodnout, co koupit nebo uvařit.\nVerze\nVerze 1.0.0 - Vyvinula společnost Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Kdo jsme\nInnovatech vyvíjí aplikace, platformy a digitální řešení z Baní, Peravia, Dominikánská republika.\nMise\nVytvářet užitečná, dostupná a spolehlivá digitální řešení, která usnadňují každodenní úkoly.\nVize\nPřiblížit technologie více lidem prostřednictvím jednoduchých produktů zaměřených na jejich potřeby.\nSlužby\nVývoj softwaru, mobilní aplikace, webové platformy a digitální řešení.\nKontakt\nE-mail: innovatech.1801@gmail.com | Web: https://innovatech1801.netlify.app/\nVerze a podpora\nNavštivte oficiální web pro verze, podporu a kontaktní kanály. Připojená obchodní licence je neformální obchodní označení a nepředstavuje státní licenci ani zápis do obchodního rejstříku.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Oficiální web\nZásady ochrany soukromí\nPodmínky\nPrávní upozornění\nObchodní licence (neformální označení)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Poznámka",
+  "noteOptional": "Volitelné",
+  "noteSemanticLabel": "Poznámka, volitelné",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Poznámka nesmí překročit {max} znaků.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Upravit položku",
+  "shareShoppingList": "Sdílet nákupní seznam",
+  "quickAddWithNote": "Přidat s poznámkou",
+  "addNote": "Přidat poznámku",
+  "faqCopy": "Jak přidat produkty?\nVe Spíži klepněte na Přidat a vyplňte název, kategorii, množství a jednotku.\nJak zaznamenat nákupy?\nV Nákupu označte zakoupené položky nebo použijte historii nákupů.\nJak vytvořit kategorie?\nPři vytváření nebo úpravě produktu vyberte nejvhodnější dostupnou kategorii.\nJak přesunout produkty?\nUpravte produkt a změňte umístění či množství, nebo otevřete Pohyby ve Spíži.\nJak obnovit data?\nPřejděte do Nastavení > Zálohy a použijte Obnovit zálohu pro soubor .alacena.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Správa zásob\nAlacena ukládá vaše zásoby, nákupy a poznámky lokálně pro správu spíže.\nUložené údaje\nAplikace může ukládat do zařízení názvy produktů, množství, kategorie, fotografie, poznámky a nastavení.\nZálohy\nMůžete vytvářet místní zálohy .alacena. Zařízení opustí pouze tehdy, když je sami exportujete.\nSynchronizace\nV této verzi neprobíhá žádná automatická synchronizace ani přenos dat na servery Innovatech.\nWeb a podpora Innovatech\nPokud kontaktujete Innovatech přes web nebo e-mail, platí zásady ochrany soukromí daného kanálu.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Používání aplikace\nAlacena je poskytována pro osobní a místní správu zásob, nákupů a receptů v souladu se zákonem.\nMístní úložiště\nData jsou uložena lokálně v zařízení. Jste odpovědní za zabezpečení zařízení a exportovaných záloh.\nSynchronizace\nSoučasná verze nesynchronizuje data do cloudu ani automaticky neodesílá vaše zásoby.\nOdpovědnost za data\nPřed přípravou nebo konzumací vždy zkontrolujte trvanlivost, alergeny, stav potravin a hygienu.\nDuševní vlastnictví a změny\nZnačka, design a software Alacena patří Innovatech nebo poskytovatelům licencí. Innovatech může aplikaci i tyto podmínky aktualizovat.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena nespouští modely umělé inteligence ani neodesílá data o zásobách do služeb AI. Návrhy jídel se počítají lokálně porovnáním dostupných surovin s denní dobou.\nBěhem vývoje byly použity nástroje AI jako podpora programování a tvorby textů. Innovatech odpovídá za kontrolu softwaru a publikovaného obsahu. Recepty jsou informativní; ověřte suroviny, alergeny, trvanlivost a bezpečnou přípravu.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Odkaz se nepodařilo otevřít: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Oznámení",
+  "noPendingNotifications": "Žádná čekající upozornění na expiraci.",
+  "expiredDate": "Vypršelo {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Frekvence záloh",
+  "backupNever": "Nikdy",
+  "backupDaily": "Denně",
+  "backupWeekly": "Týdně",
+  "backupMonthly": "Měsíčně",
+  "backupEveryThreeMonths": "Každé 3 měsíce",
+  "backupEveryNDays": "Každých {days} dní",
+  "backupCustomDays": "Počet dní mezi zálohami",
+  "backupLast": "Poslední záloha",
+  "backupNext": "Další záloha",
+  "retry": "Opakovat",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Popis",
+  "dishIngredientsTitle": "Suroviny",
+  "dishRecipeTitle": "Recept",
+  "locrioVariantsTitle": "Varianty Locrio",
+  "baseRecipeTitle": "Základní recept",
+  "relatedRecipesTitle": "Související recepty",
+  "variantLabel": "Varianta",
+  "backupCustomRange": "Zadejte číslo od 1 do 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "Po dosažení limitu bude nejstarší automatická záloha automaticky smazána.",
+  "backupRetentionDeleteConfirm": "Nad novým limitem je {count} platných automatických záloh. Smazat {count} nejstarších? Ruční exporty a zálohy před obnovením zůstanou nedotčeny.",
+  "backupRetentionEvent": "Záloha ze dne {date} byla smazána kvůli limitu {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Sdílet recept",
+  "purchaseHistory": "Historie nákupů",
+  "purchaseHistoryEmpty": "V historii zatím nejsou žádné nákupy.",
+  "purchaseReversalPrompt": "Chcete tento nákup vrátit a přidat položku zpět do seznamu?",
+  "purchaseReversalConflict": "Nákup nelze vrátit: zásoby se od nákupu změnily. Žádná data nebyla změněna.",
+  "purchaseReversalSuccess": "Nákup byl vrácen a položka je zpět v seznamu.",
+  "deletePurchasePrompt": "Opravdu chcete tento záznam nákupu odstranit?",
+  "newRecipe": "Nový recept",
+  "recipeNameSemantic": "Název receptu, povinné",
+  "recipeDescriptionLimit": "Maximálně 500 znaků",
+  "recipeMealTypes": "Čas jídla",
+  "recipeServings": "Porce",
+  "recipePrepTime": "Příprava (min)",
+  "recipeCookTime": "Vaření (min)",
+  "recipeDifficulty": "Obtížnost",
+  "recipeEasy": "Snadná",
+  "recipeMedium": "Střední",
+  "recipeHard": "Náročná",
+  "favoriteRecipe": "Oblíbený",
+  "recipeFindIngredient": "Najít surovinu",
+  "recipeIngredientQuantity": "Množství",
+  "recipeAtTaste": "Podle chuti",
+  "recipeStepLimit": "Každý krok musí mít 1–500 znaků.",
+  "recipeNoteLimit": "Maximálně 1000 znaků",
+  "recipeBreakfast": "Snídaně",
+  "recipeLunch": "Oběd",
+  "recipeDinner": "Večeře",
+  "recipeAnytime": "Kdykoli",
+  "recipeDraftQuestion": "Byl nalezen uložený koncept. Pokračovat v úpravách?",
+  "recipeContinueDraft": "Pokračovat v úpravách",
+  "recipeDiscardDraft": "Zahodit koncept",
+  "recipeDiscardChanges": "Zahodit změny?",
+  "recipeSimilarPrompt": "Měli jste na mysli «{name}»?",
+  "recipeNameDuplicatePrompt": "Recept s tímto názvem již máte. Přesto uložit?",
+  "recipeSaveFailed": "Recept se nepodařilo uložit. Zkuste to znovu.",
+  "recipeLoadFailed": "Recept se nepodařilo načíst.",
+  "recipeIngredientLimit": "Maximálně 60 surovin.",
+  "moveUp": "Posunout nahoru",
+  "moveDown": "Posunout dolů",
+  "recipeAliases": "Alternativní názvy oddělené čárkou",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Recept uložen.",
+  "recipeDraftTitle": "Koncept receptu",
+  "recipeCreateIngredient": "Vytvořit surovinu",
+  "recipeDefaultUnit": "Výchozí jednotka",
+  "recipeNameDuplicate": "Název receptu již existuje",
+  "recipeAddIngredient": "Přidat surovinu",
+  "recipeAddStep": "Přidat krok",
+  "recipeUnsavedQuestion": "Změny budou uloženy jako místní koncept.",
+  "recipeEdit": "Upravit recept",
+  "favoritesOnly": "Pouze oblíbené",
+  "noFavoriteDishes": "Zatím nemáte žádná oblíbená jídla.",
+  "allFilter": "Vše",
+  "breakfastFilter": "Snídaně",
+  "lunchFilter": "Oběd",
+  "snackFilter": "Svačina",
+  "dinnerFilter": "Večeře",
+  "drinksFilter": "Nápoje",
+  "dessertsFilter": "Dezerty",
+  "snacksFilter": "Svačiny",
+  "close": "Zavřít",
+  "edit": "Upravit",
+  "expirationLabel": "Datum spotřeby",
+  "pantrySingleProduct": "1 uložený produkt",
+  "pantryMultipleProducts": "Uložené produkty: {count}",
+  "pantryFilteredCount": "Zobrazeno {shown} z {total}",
+  "pantrySearchHint": "Hledat podle názvu, kategorie, místa nebo poznámky",
+  "clearSearch": "Vymazat hledání",
+  "filtersLabel": "Filtry",
+  "clearFilters": "Vymazat filtry",
+  "filterExpired": "Prošlé",
+  "filterExpiringSoon": "Brzy vyprší",
+  "filterNoExpiration": "Bez trvanlivosti",
+  "quantityAvailable": "Dostupné (> 1)",
+  "quantityLow": "Nízké zásoby (≤ 1)",
+  "quantityOut": "Vyprodáno",
+  "noFilterResults": "Aktuálním filtrům neodpovídají žádné produkty.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Zobrazit fotografii",
+  "zoomReset": "Obnovit přiblížení",
+  "imageLoadFailed": "Obrázek se nepodařilo načíst.",
+  "recommendedDrinkTitle": "Doporučený nápoj",
+  "recommendedDishTitle": "Doporučené jídlo",
+  "pairingReasonCitrusSavory": "Svěží citrusová kyselost vyvažuje výrazné a smažené pokrmy.",
+  "pairingReasonCitrusSeafood": "Svěží citrusové tóny podtrhují chuť ryb a mořských plodů.",
+  "pairingReasonWarmBreakfast": "Hřejivé pražené tóny se přirozeně hodí ke snídaním a svačinám.",
+  "pairingReasonWarmDessert": "Hřejivý a krémový charakter ladí s tradičními dezerty.",
+  "pairingReasonHerbalLight": "Bylinné a zklidňující tóny doplňují lehká jídla a teplé polévky.",
+  "pairingReasonSmoothieSavory": "Krémová ovocná sladkost příjemně kontrastuje se slanými sousty.",
+  "pairingReasonEarthyBalanced": "Přináší přirozenou svěžest a jemný kontrast k vyváženým jídlům.",
+  "pairingReasonFestiveRoast": "Kořeněné tóny skvěle doplňují tradiční dezerty a pečená masa.",
+  "pairingReasonGeneral": "Osvěžující a vyvážená kombinace k tomuto jídlu.",
+  "recipeMinutesShort": "{minutes} min",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Ideální jídlo",
+  "idealDishSubtitle": "Nejlepší shoda s vaší spíží",
+  "randomDishTitle": "Náhodné jídlo",
+  "randomDishSubtitle": "Nechte se překvapit náhodným výběrem",
+  "toastMarkedBought": "Položka označena jako koupená",
+  "toastShoppingDeleted": "Položka smazána",
+  "toastPantryAdded": "Položka přidána do spíže",
+  "toastPantryDeleted": "Položka odebrána ze spíže",
+  "toastChangesSaved": "Změny uloženy",
+  "toastShoppingAdded": "Položka přidána na nákupní seznam",
+  "toastIngredientsAdded": "Suroviny přidány na nákupní seznam",
+  "toastMarkedOutOfStock": "Položka označena jako vyprodaná",
+  "toastRecipeDeleted": "Recept smazán",
+  "toastActionFailed": "Akci se nepodařilo dokončit",
+  "contextViewDetails": "Zobrazit podrobnosti",
+  "contextEditInfo": "Upravit informace",
+  "contextEditQuantity": "Upravit množství",
+  "contextUpdateInfo": "Aktualizovat informace",
+  "contextMarkOutOfStock": "Označit jako vyprodané",
+  "contextMarkBought": "Označit jako koupené",
+  "contextAddToShopping": "Přidat na nákupní seznam",
+  "contextAddToPantry": "Přidat do spíže",
+  "contextViewRecipe": "Zobrazit celý recept",
+  "contextAddFavorite": "Přidat k oblíbeným",
+  "contextRemoveFavorite": "Odebrat z oblíbených",
+  "contextAddIngredientsToShopping": "Přidat suroviny na seznam",
+  "contextShare": "Sdílet",
+  "contextViewInfo": "Zobrazit informace",
+  "variantsTitle": "Varianty",
+  "shoppingSearchHint": "Hledat podle názvu, kategorie, jednotky nebo poznámky",
+  "filterPending": "Nevyřízené",
+  "filterBought": "Koupené",
+  "filterToday": "Dnes",
+  "filterLast7Days": "Posledních 7 dní",
+  "filterOlder": "Starší",
+  "noShoppingFilterResults": "Hledání nebo filtrům neodpovídají žádné položky.",
+  "shoppingSingleItem": "1 položka na seznamu",
+  "shoppingMultipleItems": "{count} položek na seznamu",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Obecná nastavení",
+  "legalAndSupport": "Právní informace a podpora",
+  "appliancesTitle": "Kuchyňské spotřebiče",
+  "appliancesDescription": "Spravujte kuchyňské spotřebiče a získejte recepty na míru.",
+  "soundsTitle": "Zvuky",
+  "creditsTitle": "Poděkování",
+  "legalHubTitle": "Právní centrum a poděkování",
+  "openSourceLicensesTitle": "Open-source licence",
+  "usageGuideTitle": "Návod k použití",
+  "contactSupportTitle": "Kontakt a podpora",
+  "backupsTitle": "Zálohy",
+  "innovatechTermsTitle": "Podmínky Innovatech",
+  "innovatechPrivacyTitle": "Soukromí Innovatech",
+  "deviceDataPrivacyNote": "Vaše data zůstávají v zařízení. Databázi a přiložené fotografie můžete exportovat.",
+  "searchFoodHint": "Hledat potravinu...",
+  "withPhotoFilter": "S fotografií",
+  "missingFirstSort": "Chybějící nejdříve",
+  "noResultsLabel": "Žádné výsledky",
+  "selectOptionLabel": "Vybrat možnost",
+  "searchOptionHint": "Hledat možnost..."
+}

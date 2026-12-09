@@ -1,0 +1,5 @@
+# Ejemplo de rutas locales de SDK para desarrollo en Android.
+# Copia o deja que `flutter pub get` genere `android/local.properties` (ignorado por Git).
+
+sdk.dir=/ruta/al/Android/Sdk
+flutter.sdk=/ruta/al/flutter

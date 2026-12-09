@@ -1,0 +1,513 @@
+{
+  "@@locale": "pl",
+  "appName": "Alacena",
+  "home": "Start",
+  "pantry": "Spiżarnia",
+  "shopping": "Zakupy",
+  "dishes": "Potrawy",
+  "settings": "Ustawienia",
+  "addItem": "Dodaj produkt",
+  "emptyPantry": "Twoja spiżarnia jest pusta.",
+  "randomDish": "Losowe danie",
+  "available": "Mam",
+  "missing": "Brakuje",
+  "addMissing": "Dodaj brakujące składniki do listy",
+  "theme": "Motyw",
+  "language": "Język",
+  "system": "Systemowe",
+  "light": "Jasny",
+  "dark": "Ciemny",
+  "save": "Zapisz",
+  "cancel": "Anuluj",
+  "delete": "Usuń",
+  "undo": "Cofnij",
+  "shareDiagnosticLog": "Udostępnij dziennik błędów",
+  "bought": "Kupiono",
+  "itemName": "Nazwa",
+  "inputNameRequired": "Wpisz nazwę.",
+  "inputNameMin": "Nazwa musi mieć co najmniej {min} znaki.",
+  "@inputNameMin": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameMax": "Nazwa nie może przekraczać {max} znaków.",
+  "@inputNameMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputNameNeedsLetter": "Wpisz prawidłową nazwę zawierającą co najmniej jedną literę.",
+  "inputQuantityRequired": "Wpisz ilość.",
+  "inputQuantityInvalid": "Wpisz prawidłową liczbę, na przykład 2 lub 2,5.",
+  "inputQuantityPositive": "Ilość musi być większa niż 0.",
+  "inputQuantityMax": "Ilość nie może przekraczać {max}.",
+  "@inputQuantityMax": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputQuantityPrecision": "Ta jednostka pozwala na maksymalnie {n} miejsc dziesiętnych.",
+  "@inputQuantityPrecision": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "inputUnitRequired": "Wybierz jednostkę.",
+  "inputUnitUnsupported": "Jednostka {unit} nie pasuje do tego produktu.",
+  "@inputUnitUnsupported": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inputDateTooFar": "Data nie może przekraczać 10 lat w przyszłość.",
+  "inputExpiredWarning": "Ten produkt jest już przeterminowany.",
+  "inputIntegerRange": "Wpisz liczbę od {min} do {max}.",
+  "@inputIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnsupported": "Nieobsługiwany format. Użyj JPG, PNG lub WebP.",
+  "inputPhotoTooLarge": "Obraz przekracza maksymalny rozmiar {max} MB.",
+  "@inputPhotoTooLarge": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inputPhotoUnreadable": "Nie można odczytać obrazu. Wybierz inny.",
+  "inputReviewFields": "Sprawdź wyróżnione pola.",
+  "duplicateTitle": "Produkt o takim samym opakowaniu już istnieje.",
+  "duplicateSum": "Dodaj do istniejącego",
+  "duplicateSeparate": "Utwórz osobno",
+  "openSettings": "Otwórz ustawienia",
+  "inputPhotoPermission": "Uprawnienie jest wyłączone. Zezwól na dostęp w ustawieniach.",
+  "category": "Kategoria",
+  "quantity": "Ilość",
+  "location": "Lokalizacja",
+  "faq": "Często zadawane pytania",
+  "terms": "Warunki korzystania",
+  "privacy": "Polityka prywatności",
+  "aboutAlacena": "Informacje o Alacena",
+  "aboutInnovatech": "Informacje o Innovatech",
+  "noRecipes": "Brak dań na tę porę dnia.",
+  "freeOffline": "Bezpłatna, bez reklam i działa offline.",
+  "homeSummary": "Kuchnia uporządkowana po Twojemu. W domu: {count} produktów.",
+  "pantryDescription": "Przeglądaj i organizuj swoje produkty.",
+  "shoppingDescription": "Zapisz, czego potrzebujesz, i dodaj to do spiżarni.",
+  "dishIdeasDescription": "Dominikańskie pomysły z tego, co masz w domu.",
+  "informationDescription": "Informacje, pomoc i warunki.",
+  "quickRegistration": "Szybkie dodawanie",
+  "unitOptional": "Jednostka",
+  "chooseGallery": "Wybierz z galerii",
+  "takePhoto": "Zrób zdjęcie",
+  "addPhoto": "Dodaj zdjęcie",
+  "addPhotoOptional": "Dodaj zdjęcie (opcjonalnie)",
+  "photoSelected": "Wybrano zdjęcie",
+  "expirationDate": "Termin ważności: {date}",
+  "addExpirationOptional": "Dodaj termin ważności (opcjonalnie)",
+  "emptyShopping": "Lista zakupów jest pusta.",
+  "assumedBasicsTitle": "Podstawowe składniki uznawane za dostępne",
+  "assumedBasicsDescription": "Włączone składniki są uznawane za dostępne w sugestiach dań, nawet jeśli nie ma ich w spiżarni.",
+  "dishTimeDescription": "Na podstawie składników i pory dnia",
+  "onlyOneMissing": "Brakuje tylko 1 składnika",
+  "matchPercentage": "{percent}% dopasowania",
+  "optionalIngredient": "Opcjonalnie",
+  "expirationNotificationTitle": "Alacena: sprawdź swoje produkty",
+  "expirationNotificationBody": "Termin ważności produktu {name} upływa dziś.",
+  "expirationChannelName": "Przypomnienia o terminie ważności",
+  "expirationChannelDescription": "Lokalne przypomnienia o terminach ważności produktów.",
+  "loadingFailed": "{error, select, other{}}Nie udało się wczytać tych informacji. Spróbuj ponownie.",
+  "@homeSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "@expirationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@expirationNotificationBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@loadingFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryGroceries": "Artykuły spożywcze",
+  "categoryMeat": "Mięso",
+  "categoryDairy": "Nabiał",
+  "categoryGrains": "Zboża",
+  "categorySpices": "Przyprawy",
+  "categoryCondiments": "Dodatki",
+  "categoryBeverages": "Napoje",
+  "categoryCleaning": "Środki czystości",
+  "categoryOther": "Inne",
+  "backupCopy": "Przywróć kopię\nData: [%date%] - Schemat: [%schema%] - [%photoSummary%] Zastąpi to bieżące dane Alacena. Jeśli końcowa weryfikacja się nie powiedzie, w miarę możliwości przywrócona zostanie poprzednia baza danych.\nDołączone zdjęcia: [%count%].\nTa starsza kopia nie zawiera zdjęć.\nKopie zapasowe\nKopie są tworzone i zapisywane lokalnie. Automatyczna kopia pozostaje w prywatnej pamięci aplikacji; wyeksportuj ją, aby zapisać poza urządzeniem. Android decyduje o czasie wykonywania zadań automatycznych.\nKopia automatyczna\nOstatnia kopia automatyczna\nBłąd: [%error%]\nNie ukończono jeszcze żadnej kopii automatycznej.\nCzęstotliwość\nCodziennie\nCo tydzień\nZachowywane kopie automatyczne\nUtwórz i eksportuj kopię\nPrzywróć kopię\nKopie obejmują bazę danych i zdjęcia zapisane w aplikacji. Kopie automatyczne są przechowywane do wybranego limitu, a ponadto do pięciu eksportów ręcznych. Odinstalowanie może usunąć wszystkie lokalne kopie.\nPlik jest nieprawidłowy lub większy niż 64 MB.\nNie udało się otworzyć wyboru pliku: [%error%]\nNie udało się odczytać pliku: [%error%]\nKopia zapasowa jest nieprawidłowa: [%error%]\nNie udało się przywrócić kopii: [%error%]\nKopia zapasowa została przywrócona.\nNie udało się utworzyć kopii: [%error%]\nUtworzono kopię. Zapisz ją w bezpiecznym miejscu.\nNie udało się zaktualizować harmonogramu kopii: [%error%]\nPrzywróć\nKopia zapasowa Alacena",
+  "@backupCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;  The final line is the short restore dialog action. The final line is the share-sheet subject."
+  },
+  "soundCopy": "Nie udało się wczytać ustawień dźwięku.\nEfekty dźwiękowe\nNie udało się zapisać: [%error%]\nGłośność efektów",
+  "@soundCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order; placeholders must be preserved. Translation pending for this locale;"
+  },
+  "infoCopy": "Stworzona przez Innovatech\nOficjalne logo Alacena\nInformacje prawne\nWykorzystanie sztucznej inteligencji\nPodziękowania\nLicencje open source\nZobacz dołączone licencje\nSprawdź licencje Flutter, Dart oraz bibliotek użytych w aplikacji Alacena.\nPokaż licencje\nWersja 1.0.0 - Stworzona przez Innovatech\nW razie rozbieżności wiążąca jest wersja hiszpańska.\nPrzeczytaj pełną wersję w sieci\nPodziękowania i źródła",
+  "@infoCopy": {
+    "description": "Each newline-delimited line is a translated UI string in a stable order. Translation pending for this locale;  The final line is the audio credits navigation label."
+  },
+  "aboutAlacenaCopy": "Czym jest Alacena\nAlacena to darmowa aplikacja offline bez reklam do porządkowania spiżarni, zakupów i dań dominikańskich bezpośrednio na urządzeniu.\nCel\nPomagać rodzinom kontrolować zapasy, ograniczać marnowanie żywności oraz łatwo planować zakupy i posiłki.\nGłówne funkcje\nInwentarz spiżarni, lista zakupów, historia, przepisy i dania, powiadomienia lokalne, lokalne kopie zapasowe oraz ustawienia języka, wyglądu i dźwięków.\nKorzyści\nTwoje dane pozostają na urządzeniu, aplikacja działa bez internetu i pomaga szybko zdecydować, co kupić lub ugotować.\nWersja\nWersja 1.0.0 - Stworzona przez Innovatech",
+  "@aboutAlacenaCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "aboutInnovatechCopy": "Kim jesteśmy\nInnovatech tworzy aplikacje, platformy i rozwiązania cyfrowe w Baní, Peravia, Republika Dominikańska.\nMisja\nTworzenie przydatnych, dostępnych i niezawodnych rozwiązań cyfrowych ułatwiających codzienne zadania.\nWizja\nPrzybliżanie technologii większej liczbie osób dzięki prostym produktom dopasowanym do ich potrzeb.\nUsługi\nTworzenie oprogramowania, aplikacje mobilne, platformy webowe i rozwiązania cyfrowe.\nKontakt\nE-mail: innovatech.1801@gmail.com | Strona: https://innovatech1801.netlify.app/\nWersje i wsparcie\nOdwiedź oficjalną stronę, aby sprawdzić wersje, wsparcie i kanały kontaktu. Powiązana licencja handlowa jest nieformalną identyfikacją gospodarczą i nie stanowi licencji rządowej ani rejestru handlowego.",
+  "@aboutInnovatechCopy": {
+    "description": "Each newline-delimited line is a translated paragraph in a stable order. Translation pending for this locale;"
+  },
+  "innovatechLinkLabels": "Oficjalna strona\nPolityka prywatności\nWarunki\nNota prawna\nLicencja handlowa (identyfikacja nieformalna)",
+  "@innovatechLinkLabels": {
+    "description": "Link labels, one per line, in the same order as the links. Translation pending for this locale;"
+  },
+  "noteLabel": "Notatka",
+  "noteOptional": "Opcjonalnie",
+  "noteSemanticLabel": "Notatka, opcjonalnie",
+  "noteCounter": "{count}/{limit}",
+  "@noteCounter": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "noteTooLong": "Notatka nie może przekraczać {max} znaków.",
+  "@noteTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "editItem": "Edytuj produkt",
+  "shareShoppingList": "Udostępnij listę zakupów",
+  "quickAddWithNote": "Dodaj z notatką",
+  "addNote": "Dodaj notatkę",
+  "faqCopy": "Jak dodać produkty?\nW Spiżarni dotknij Dodaj i uzupełnij nazwę, kategorię, ilość oraz jednostkę.\nJak zapisać zakupy?\nW Zakupach zaznacz kupione artykuły lub użyj historii do sprawdzenia zapisanych zakupów.\nJak utworzyć kategorie?\nPodczas tworzenia lub edycji produktu wybierz dostępną kategorię najlepiej go opisującą.\nJak przenieść produkty?\nEdytuj produkt i zmień lokalizację lub ilość albo sprawdź Ruchy w Spiżarni.\nJak przywrócić dane?\nPrzejdź do Ustawienia > Kopie zapasowe i użyj Przywróć kopię dla pliku .alacena.",
+  "@faqCopy": {
+    "description": "Twelve FAQ entries, alternating question and answer, one per line. Translation pending for this locale;"
+  },
+  "privacyCopy": "Zarządzanie zapasami\nAlacena przechowuje zapasy, zakupy i notatki lokalnie, aby ułatwić zarządzanie spiżarnią.\nPrzechowywane dane\nAplikacja może zapisywać na urządzeniu nazwy produktów, ilości, kategorie, zdjęcia, notatki i ustawienia.\nKopie zapasowe\nMożesz tworzyć lokalne kopie .alacena. Opuszczają one urządzenie tylko wtedy, gdy zdecydujesz się je wyeksportować.\nSynchronizacja\nTa wersja nie synchronizuje danych w chmurze ani nie przesyła ich na serwery Innovatech.\nStrona i wsparcie Innovatech\nJeśli kontaktujesz się z Innovatech przez stronę lub e-mail, obowiązuje polityka prywatności tego kanału.",
+  "@privacyCopy": {
+    "description": "Privacy policy paragraphs, one per line. Translation pending for this locale;"
+  },
+  "termsCopy": "Korzystanie z aplikacji\nAlacena jest udostępniana do osobistego, lokalnego zarządzania zapasami, zakupami i przepisami w sposób zgodny z prawem i odpowiedzialny.\nPamięć lokalna\nDane są zapisywane lokalnie na urządzeniu. Użytkownik odpowiada za bezpieczeństwo urządzenia i wyeksportowanych kopii.\nSynchronizacja\nObecna wersja nie synchronizuje danych w chmurze ani nie wysyła automatycznie stanu spiżarni.\nOdpowiedzialność za dane\nPrzed przygotowaniem lub spożyciem zawsze sprawdzaj terminy ważności, alergeny i świeżość żywności.\nWłasność intelektualna i zmiany\nMarka, projekt i oprogramowanie Alacena należą do Innovatech lub licencjodawców. Innovatech może aktualizować aplikację oraz niniejsze warunki.",
+  "@termsCopy": {
+    "description": "Terms paragraphs, one per line. Translation pending for this locale;"
+  },
+  "aiDisclosureCopy": "Alacena nie uruchamia modeli sztucznej inteligencji ani nie wysyła danych zapasów do usług AI. Propozycje dań są obliczane lokalnie poprzez porównanie dostępnych składników z porą dnia.\nPodczas tworzenia aplikacji wykorzystano narzędzia AI do pomocy przy programowaniu i redagowaniu treści. Innovatech odpowiada za weryfikację oprogramowania i publikowanych treści. Przepisy mają charakter informacyjny; sprawdzaj składniki, alergeny, daty ważności i zasady bezpiecznego przygotowania.",
+  "@aiDisclosureCopy": {
+    "description": "AI disclosure paragraphs, one per line. Translation pending for this locale;"
+  },
+  "externalLinkFailed": "Nie udało się otworzyć linku: {url}",
+  "@externalLinkFailed": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    },
+    "description": "Shown if an external website cannot be opened."
+  },
+  "notifications": "Powiadomienia",
+  "noPendingNotifications": "Brak oczekujących przypomnień o ważności.",
+  "expiredDate": "Wygasło {date}",
+  "@expiredDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    },
+    "description": "Expiration date shown for an item that has already expired. English fallback shown temporarily; translation pending."
+  },
+  "@notifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "@noPendingNotifications": {
+    "description": "English fallback shown temporarily; translation pending."
+  },
+  "backupFrequency": "Częstotliwość automatycznych kopii",
+  "backupNever": "Nigdy",
+  "backupDaily": "Codziennie",
+  "backupWeekly": "Co tydzień",
+  "backupMonthly": "Co miesiąc",
+  "backupEveryThreeMonths": "Co 3 miesiące",
+  "backupEveryNDays": "Co {days} dni",
+  "backupCustomDays": "Liczba dni między kopiami",
+  "backupLast": "Ostatnia kopia",
+  "backupNext": "Następna kopia",
+  "retry": "Ponów próbę",
+  "@retry": {
+    "description": "Retry action for an operation that failed."
+  },
+  "dishDescriptionTitle": "Opis",
+  "dishIngredientsTitle": "Składniki",
+  "dishRecipeTitle": "Przepis",
+  "locrioVariantsTitle": "Warianty Locrio",
+  "baseRecipeTitle": "Przepis bazowy",
+  "relatedRecipesTitle": "Powiązane przepisy",
+  "variantLabel": "Wariant",
+  "backupCustomRange": "Podaj liczbę od 1 do 365.",
+  "@backupEveryNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    },
+    "description": "Selected backup interval measured in calendar days."
+  },
+  "backupRetentionWarning": "Po osiągnięciu limitu najstarsza kopia automatyczna zostanie usunięta automatycznie.",
+  "backupRetentionDeleteConfirm": "Powyżej nowego limitu jest {count} prawidłowych kopii automatycznych. Usunąć {count} najstarszych? Eksporty ręczne i kopie sprzed przywracania pozostaną nienaruszone.",
+  "backupRetentionEvent": "Kopia z dnia {date} została usunięta z powodu limitu {count}.",
+  "@backupRetentionDeleteConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Confirmation message before lowering the automatic backup retention limit."
+  },
+  "@backupRetentionEvent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Local notification for an automatic backup deleted by retention."
+  },
+  "shareRecipe": "Udostępnij przepis",
+  "purchaseHistory": "Historia zakupów",
+  "purchaseHistoryEmpty": "Brak zakupów w historii.",
+  "purchaseReversalPrompt": "Cofnąć ten zakup i przywrócić produkt na listę?",
+  "purchaseReversalConflict": "Nie można cofnąć zakupu, ponieważ stan zapasów uległ zmianie. Dane nie zostały zmienione.",
+  "purchaseReversalSuccess": "Zakup cofnięto, a produkt wrócił na listę.",
+  "deletePurchasePrompt": "Czy usunąć ten wpis zakupu?",
+  "newRecipe": "Nowy przepis",
+  "recipeNameSemantic": "Nazwa przepisu, wymagana",
+  "recipeDescriptionLimit": "Maksymalnie 500 znaków",
+  "recipeMealTypes": "Pora posiłku",
+  "recipeServings": "Porcje",
+  "recipePrepTime": "Przygotowanie (min)",
+  "recipeCookTime": "Gotowanie (min)",
+  "recipeDifficulty": "Poziom trudności",
+  "recipeEasy": "Łatwy",
+  "recipeMedium": "Średni",
+  "recipeHard": "Trudny",
+  "favoriteRecipe": "Ulubiony",
+  "recipeFindIngredient": "Znajdź składnik",
+  "recipeIngredientQuantity": "Ilość",
+  "recipeAtTaste": "Do smaku",
+  "recipeStepLimit": "Każdy krok musi mieć od 1 do 500 znaków.",
+  "recipeNoteLimit": "Maksymalnie 1000 znaków",
+  "recipeBreakfast": "Śniadanie",
+  "recipeLunch": "Obiad",
+  "recipeDinner": "Kolacja",
+  "recipeAnytime": "Dowolna pora",
+  "recipeDraftQuestion": "Znaleziono zapisany szkic. Kontynuować edycję?",
+  "recipeContinueDraft": "Kontynuuj edycję",
+  "recipeDiscardDraft": "Odrzuć szkic",
+  "recipeDiscardChanges": "Odrzucić zmiany?",
+  "recipeSimilarPrompt": "Czy chodziło o «{name}»?",
+  "recipeNameDuplicatePrompt": "Masz już przepis o tej nazwie. Zapisać mimo to?",
+  "recipeSaveFailed": "Nie udało się zapisać przepisu. Spróbuj ponownie.",
+  "recipeLoadFailed": "Nie udało się wczytać przepisu.",
+  "recipeIngredientLimit": "Maksymalnie 60 składników.",
+  "moveUp": "Przesuń w górę",
+  "moveDown": "Przesuń w dół",
+  "recipeAliases": "Inne nazwy, rozdzielone przecinkami",
+  "@recipeSimilarPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeSaved": "Przepis zapisany.",
+  "recipeDraftTitle": "Szkic przepisu",
+  "recipeCreateIngredient": "Utwórz składnik",
+  "recipeDefaultUnit": "Domyślna jednostka",
+  "recipeNameDuplicate": "Taka nazwa przepisu już istnieje",
+  "recipeAddIngredient": "Dodaj składnik",
+  "recipeAddStep": "Dodaj krok",
+  "recipeUnsavedQuestion": "Zmiany zostaną zapisane jako lokalny szkic.",
+  "recipeEdit": "Edytuj przepis",
+  "favoritesOnly": "Tylko ulubione",
+  "noFavoriteDishes": "Nie masz jeszcze ulubionych dań.",
+  "allFilter": "Wszystkie",
+  "breakfastFilter": "Śniadanie",
+  "lunchFilter": "Obiad",
+  "snackFilter": "Przekąska",
+  "dinnerFilter": "Kolacja",
+  "drinksFilter": "Napoje",
+  "dessertsFilter": "Desery",
+  "snacksFilter": "Przekąski",
+  "close": "Zamknij",
+  "edit": "Edytuj",
+  "expirationLabel": "Termin ważności",
+  "pantrySingleProduct": "1 zapisany produkt",
+  "pantryMultipleProducts": "Zapisane produkty: {count}",
+  "pantryFilteredCount": "Wyświetlono {shown} z {total}",
+  "pantrySearchHint": "Szukaj po nazwie, kategorii, miejscu lub notatce",
+  "clearSearch": "Wyczyść wyszukiwanie",
+  "filtersLabel": "Filtry",
+  "clearFilters": "Wyczyść filtry",
+  "filterExpired": "Przeterminowane",
+  "filterExpiringSoon": "Wkrótce wygasa",
+  "filterNoExpiration": "Bez terminu ważności",
+  "quantityAvailable": "Dostępne (> 1)",
+  "quantityLow": "Niski stan (≤ 1)",
+  "quantityOut": "Brak",
+  "noFilterResults": "Żaden produkt nie spełnia bieżących kryteriów.",
+  "@pantryMultipleProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@pantryFilteredCount": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewPhoto": "Zobacz zdjęcie",
+  "zoomReset": "Resetuj powiększenie",
+  "imageLoadFailed": "Nie udało się wczytać obrazu.",
+  "recommendedDrinkTitle": "Polecany napój",
+  "recommendedDishTitle": "Polecane danie",
+  "pairingReasonCitrusSavory": "Cytrusowa kwasowość i świeżość równoważą wyraziste i smażone dania.",
+  "pairingReasonCitrusSeafood": "Cytrusowe nuty podkreślają świeżość ryb i owoców morza.",
+  "pairingReasonWarmBreakfast": "Ciepłe, prażone nuty świetnie komponują się ze śniadaniem i przekąskami.",
+  "pairingReasonWarmDessert": "Rozgrzewający, kremowy charakter harmonizuje z tradycyjnymi deserami.",
+  "pairingReasonHerbalLight": "Ziołowe, łagodne nuty uzupełniają lekkie dania i ciepłe zupy.",
+  "pairingReasonSmoothieSavory": "Kremowa słodycz owoców przyjemnie kontrastuje ze słonymi przekąskami.",
+  "pairingReasonEarthyBalanced": "Wnosi naturalną świeżość i łagodny kontrast do zbilansowanych posiłków.",
+  "pairingReasonFestiveRoast": "Korzenne nuty wzbogacają tradycyjne desery i pieczone mięsa.",
+  "pairingReasonGeneral": "Orzeźwiające i wyważone połączenie do tego dania.",
+  "recipeMinutesShort": "{minutes} min",
+  "@recipeMinutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "idealDish": "Idealne danie",
+  "idealDishSubtitle": "Najlepsze dopasowanie do Twojej spiżarni",
+  "randomDishTitle": "Losowe danie",
+  "randomDishSubtitle": "Zaskocz się losową propozycją",
+  "toastMarkedBought": "Oznaczono jako kupione",
+  "toastShoppingDeleted": "Artykuł usunięty",
+  "toastPantryAdded": "Dodano artykuł do spiżarni",
+  "toastPantryDeleted": "Usunięto artykuł ze spiżarni",
+  "toastChangesSaved": "Zmiany zapisane",
+  "toastShoppingAdded": "Dodano artykuł do listy zakupów",
+  "toastIngredientsAdded": "Składniki dodane do listy zakupów",
+  "toastMarkedOutOfStock": "Oznaczono jako wyczerpane",
+  "toastRecipeDeleted": "Przepis usunięty",
+  "toastActionFailed": "Nie udało się ukończyć akcji",
+  "contextViewDetails": "Zobacz szczegóły",
+  "contextEditInfo": "Edytuj informacje",
+  "contextEditQuantity": "Edytuj ilość",
+  "contextUpdateInfo": "Aktualizuj informacje",
+  "contextMarkOutOfStock": "Oznacz jako wyczerpane",
+  "contextMarkBought": "Oznacz jako kupione",
+  "contextAddToShopping": "Dodaj do listy zakupów",
+  "contextAddToPantry": "Dodaj do spiżarni",
+  "contextViewRecipe": "Zobacz pełny przepis",
+  "contextAddFavorite": "Dodaj do ulubionych",
+  "contextRemoveFavorite": "Usuń z ulubionych",
+  "contextAddIngredientsToShopping": "Dodaj składniki do listy",
+  "contextShare": "Udostępnij",
+  "contextViewInfo": "Zobacz informacje",
+  "variantsTitle": "Warianty",
+  "shoppingSearchHint": "Szukaj po nazwie, kategorii, jednostce lub notatce",
+  "filterPending": "Oczekujące",
+  "filterBought": "Kupione",
+  "filterToday": "Dzisiaj",
+  "filterLast7Days": "Ostatnie 7 dni",
+  "filterOlder": "Starsze",
+  "noShoppingFilterResults": "Żaden artykuł nie pasuje do wyszukiwania ani filtrów.",
+  "shoppingSingleItem": "1 pozycja na liście",
+  "shoppingMultipleItems": "{count} pozycji na liście",
+  "@shoppingMultipleItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "generalSettings": "Ustawienia ogólne",
+  "legalAndSupport": "Informacje prawne i wsparcie",
+  "appliancesTitle": "Sprzęt kuchenny",
+  "appliancesDescription": "Zarządzaj sprzętem kuchennym i otrzymuj dopasowane propozycje przepisów.",
+  "soundsTitle": "Dźwięki",
+  "creditsTitle": "Podziękowania",
+  "legalHubTitle": "Centrum prawne i podziękowania",
+  "openSourceLicensesTitle": "Licencje open source",
+  "usageGuideTitle": "Przewodnik użytkownika",
+  "contactSupportTitle": "Kontakt i wsparcie",
+  "backupsTitle": "Kopie zapasowe",
+  "innovatechTermsTitle": "Warunki Innovatech",
+  "innovatechPrivacyTitle": "Prywatność Innovatech",
+  "deviceDataPrivacyNote": "Twoje dane pozostają na urządzeniu. Możesz wyeksportować bazę danych i powiązane zdjęcia.",
+  "searchFoodHint": "Szukaj produktu...",
+  "withPhotoFilter": "Ze zdjęciem",
+  "missingFirstSort": "Brakujące najpierw",
+  "noResultsLabel": "Brak wyników",
+  "selectOptionLabel": "Wybierz opcję",
+  "searchOptionHint": "Szukaj opcji..."
+}
